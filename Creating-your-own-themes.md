@@ -1,5 +1,3 @@
-# Creating your own themes
-
 To create your own themes you only need the change the color variables in each theme. You dont need the edit the `app-base.css`. 
 
 You can either fork the repo and setup a [Github pages](https://pages.github.com/) site or clone it to your web server and serve the files that way.
