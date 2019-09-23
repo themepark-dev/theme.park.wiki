@@ -2,7 +2,7 @@
 
 ### Methods:
 <ul>
-<li><a href="t#subfilter-method">Subfilter Method</a>
+<li><a href="#subfilter-method">Subfilter Method</a>
 <ul>
 <li><a href="#nginx">Nginx</a></li>
 <li><a href="#apache-untested">Apache</a></li>
