@@ -1,10 +1,18 @@
-## Setup
-## Current themes in the repo:
+# Setup
+
+### Methods:
 <ul>
-<li><a href="t#subfilter-method">Subfilter Method</a></li>
+<li><a href="t#subfilter-method">Subfilter Method</a>
+<ul>
+<li><a href="#nginx">Nginx</a></li>
+<li><a href="#apache-untested">Apache</a></li>
+</ul>
+</li>
 <li><a href="#stylus-method">Stylus Method</a></li>
 <li><a href="#blackberry-theme-installer-method">Blackberry Theme Installer</a></li>
 </ul>
+
+***
 
 All apps have 5 themes to choose from.
 `https://gilbn.github.io/theme.park/CSS/themes/<APP_NAME>/<THEME_NAME>.css`
