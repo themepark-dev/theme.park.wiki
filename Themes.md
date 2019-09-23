@@ -50,6 +50,7 @@ All themes are highly customizable in regards of which radial gradient color com
 <img src="https://raw.githubusercontent.com/gilbN/theme.park/master/Screenshots/organizr-themes/organizr-hotline-theme-login.png"></img>
 <img src="https://raw.githubusercontent.com/gilbN/theme.park/master/Screenshots/organizr-themes/organizr-marine-theme.png"></img>
 <img src="https://raw.githubusercontent.com/gilbN/theme.park/master/Screenshots/organizr-themes/organizr-marine-theme-login.png"></img>
+<img src="https://raw.githubusercontent.com/gilbN/theme.park/master/Screenshots/organizr-themes/space-gray.jpg"></img>
 </p>
 </details>
 
@@ -59,6 +60,7 @@ All themes are highly customizable in regards of which radial gradient color com
 Custom [Ombi](https://github.com/tidusjar/Ombi) CSS.
 
 **Install by adding `@import "https://gilbn.github.io/theme.park/CSS/themes/ombi/THEME_NAME.css";` in custom css**
+![](https://raw.githubusercontent.com/gilbN/theme.park/master/Screenshots/ombi/ombi.gif)
 
 ```
 https://gilbn.github.io/theme.park/CSS/themes/ombi/XXX.css
@@ -68,12 +70,23 @@ dark.css
 plex.css
 space-gray.css
 ```
-![](https://raw.githubusercontent.com/gilbN/theme.park/master/Screenshots/ombi/ombi.gif)
+
+### Screenshots
+<details><summary>Expand</summary>
+<p>
+<img src="https://raw.githubusercontent.com/gilbN/theme.park/master/Screenshots/ombi/dark.png"></img>
+<img src="https://raw.githubusercontent.com/gilbN/theme.park/master/Screenshots/ombi/space-gray.png"></img>
+<img src="https://raw.githubusercontent.com/gilbN/theme.park/master/Screenshots/ombi/plex.jpg"></img>
+<img src="https://raw.githubusercontent.com/gilbN/theme.park/master/Screenshots/ombi/hotline.png"></img>
+<img src="https://raw.githubusercontent.com/gilbN/theme.park/master/Screenshots/ombi/aquamarine.png"></img>
+</p>
+</details>
+
 ***
 # Jackett Themes
 
 Custom [Jackett](https://github.com/Jackett/Jackett) CSS.
-
+![](https://raw.githubusercontent.com/gilbN/theme.park/master/Screenshots/jackett/jackett.gif)
 ```
 https://gilbn.github.io/theme.park/CSS/themes/jackett/XXX.css
 aquamarine.css
@@ -82,7 +95,18 @@ dark.css
 plex.css
 space-gray.css
 ```
-![](https://raw.githubusercontent.com/gilbN/theme.park/master/Screenshots/jackett/jackett.gif)
+
+### Screenshots
+<details><summary>Expand</summary>
+<p>
+<img src="https://raw.githubusercontent.com/gilbN/theme.park/master/Screenshots/jackett/dark.png"></img>
+<img src="https://raw.githubusercontent.com/gilbN/theme.park/master/Screenshots/jackett/space-gray.png"></img>
+<img src="https://raw.githubusercontent.com/gilbN/theme.park/master/Screenshots/jackett/plex.jpg"></img>
+<img src="https://raw.githubusercontent.com/gilbN/theme.park/master/Screenshots/jackett/hotline.png"></img>
+<img src="https://raw.githubusercontent.com/gilbN/theme.park/master/Screenshots/jackett/aquamarine.png"></img>
+</p>
+</details>
+
 ***
 # PHP Library Presenter Themes
 
@@ -99,12 +123,23 @@ plex.css
 space-gray.css
 ```
 
+### Screenshots
+<details><summary>Expand</summary>
+<p>
+<img src="https://raw.githubusercontent.com/gilbN/theme.park/master/Screenshots/plpp/dark.png"></img>
+<img src="https://raw.githubusercontent.com/gilbN/theme.park/master/Screenshots/plpp/space-gray.jpg"></img>
+<img src="https://raw.githubusercontent.com/gilbN/theme.park/master/Screenshots/plpp/plex.jpg"></img>
+<img src="https://raw.githubusercontent.com/gilbN/theme.park/master/Screenshots/plpp/hotline.jpg"></img>
+<img src="https://raw.githubusercontent.com/gilbN/theme.park/master/Screenshots/plpp/aquamarine.jpg"></img>
+</p>
+</details>
+
 ***
 # Guacamole Themes
 
 Custom [Guacamole](https://guacamole.apache.org/) CSS.
 
-![](https://raw.githubusercontent.com/gilbN/theme.park/master/Screenshots/guacorg/guacamole.gif)
+![](https://raw.githubusercontent.com/gilbN/theme.park/master/Screenshots/guacamole/guacamole.gif)
 
 ```
 https://gilbn.github.io/theme.park/CSS/themes/guacamole/XXX.css
@@ -118,8 +153,11 @@ space-gray.css
 ### Screenshots
 <details><summary>Expand</summary>
 <p>
-<img src="https://raw.githubusercontent.com/gilbN/theme.park/master/Screenshots/guacorg/guac-1.png"></img>
-<img src="https://raw.githubusercontent.com/gilbN/theme.park/master/Screenshots/guacorg/guac-2.png"></img>
+<img src="https://raw.githubusercontent.com/gilbN/theme.park/master/Screenshots/guacamole/dark.png"></img>
+<img src="https://raw.githubusercontent.com/gilbN/theme.park/master/Screenshots/guacamole/space-gray.png"></img>
+<img src="https://raw.githubusercontent.com/gilbN/theme.park/master/Screenshots/guacamole/plex.jpg"></img>
+<img src="https://raw.githubusercontent.com/gilbN/theme.park/master/Screenshots/guacamole/hotline.png"></img>
+<img src="https://raw.githubusercontent.com/gilbN/theme.park/master/Screenshots/guacamole/aquamarine.png"></img>
 </p>
 </details>
 
@@ -129,7 +167,7 @@ space-gray.css
 
 Custom [Plex](https://plex.tv) CSS.
 
-![](https://raw.githubusercontent.com/gilbN/theme.park/master/Screenshots/plexorg/plex.gif)
+![](https://raw.githubusercontent.com/gilbN/theme.park/master/Screenshots/plex/plex.gif)
 
 ```
 https://gilbn.github.io/theme.park/CSS/themes/plex/XXX.css
@@ -138,6 +176,16 @@ hotline.css
 dark.css
 space-gray.css
 ```
+
+### Screenshots
+<details><summary>Expand</summary>
+<p>
+<img src="https://raw.githubusercontent.com/gilbN/theme.park/master/Screenshots/plex/dark.png"></img>
+<img src="https://raw.githubusercontent.com/gilbN/theme.park/master/Screenshots/plex/space-gray.png"></img>
+<img src="https://raw.githubusercontent.com/gilbN/theme.park/master/Screenshots/plex/hotline.jpg"></img>
+<img src="https://raw.githubusercontent.com/gilbN/theme.park/master/Screenshots/plex/aquamarine.png"></img>
+</p>
+</details>
 
 ***
 
@@ -159,11 +207,11 @@ space-gray.css
 ### Screenshots
 <details><summary>Expand</summary>
 <p>
-<img src="https://raw.githubusercontent.com/gilbN/theme.park/master/Screenshots/jellyfin/jellyfin1.jpg"></img>
-<img src="https://raw.githubusercontent.com/gilbN/theme.park/master/Screenshots/jellyfin/jellyfin2.png"></img>
-<img src="https://raw.githubusercontent.com/gilbN/theme.park/master/Screenshots/jellyfin/jellyfin3.jpg"></img>
-<img src="https://raw.githubusercontent.com/gilbN/theme.park/master/Screenshots/jellyfin/jellyfin4.png"></img>
-<img src="https://raw.githubusercontent.com/gilbN/theme.park/master/Screenshots/jellyfin/jellyfin5.png"></img>
+<img src="https://raw.githubusercontent.com/gilbN/theme.park/master/Screenshots/jellyfin/dark.png"></img>
+<img src="https://raw.githubusercontent.com/gilbN/theme.park/master/Screenshots/jellyfin/space-gray.png"></img>
+<img src="https://raw.githubusercontent.com/gilbN/theme.park/master/Screenshots/jellyfin/plex.jpg"></img>
+<img src="https://raw.githubusercontent.com/gilbN/theme.park/master/Screenshots/jellyfin/hotline.png"></img>
+<img src="https://raw.githubusercontent.com/gilbN/theme.park/master/Screenshots/jellyfin/aquamarine.png"></img>
 </p>
 </details>
 
@@ -192,12 +240,11 @@ Thank you iFelix18 for doing all the hard work on v2! :)
 ### Screenshots
 <details><summary>Expand</summary>
 <p>
-<img src="https://raw.githubusercontent.com/gilbN/theme.park/master/Screenshots/orgarr/sonarrv3-2.png"></img>
-<img src="https://raw.githubusercontent.com/gilbN/theme.park/master/Screenshots/orgarr/sonarrv3-3.png"></img>
-<img src="https://raw.githubusercontent.com/gilbN/theme.park/master/Screenshots/orgarr/1.jpg"></img>
-<img src="https://raw.githubusercontent.com/gilbN/theme.park/master/Screenshots/orgarr/2.jpg"></img>
-<img src="https://raw.githubusercontent.com/gilbN/theme.park/master/Screenshots/orgarr/3.jpg"></img>
-
+<img src="https://raw.githubusercontent.com/gilbN/theme.park/master/Screenshots/sonarr/dark.jpg"></img>
+<img src="https://raw.githubusercontent.com/gilbN/theme.park/master/Screenshots/radarr/space-gray.png"></img>
+<img src="https://raw.githubusercontent.com/gilbN/theme.park/master/Screenshots/lidarr/plex.jpg"></img>
+<img src="https://raw.githubusercontent.com/gilbN/theme.park/master/Screenshots/bazarr/hotline.png"></img>
+<img src="https://raw.githubusercontent.com/gilbN/theme.park/master/Screenshots/sonarr/aquamarine.jpg"></img>
 </p>
 </details>
 
@@ -223,10 +270,11 @@ Thank you [ydkmlt84](https://github.com/ydkmlt84) for making the job easier :)
 ### Screenshots
 <details><summary>Expand</summary>
 <p>
-<img src="https://raw.githubusercontent.com/gilbN/theme.park/master/Screenshots/nzbget/nzbget1.jpg"></img>
-<img src="https://raw.githubusercontent.com/gilbN/theme.park/master/Screenshots/nzbget/nzbget2.jpg"></img>
-<img src="https://raw.githubusercontent.com/gilbN/theme.park/master/Screenshots/nzbget/nzbget-split-2.png"></img>
-<img src="https://raw.githubusercontent.com/gilbN/theme.park/master/Screenshots/nzbget/nzbget3.png"></img>
+<img src="https://raw.githubusercontent.com/gilbN/theme.park/master/Screenshots/nzbget/dark.png"></img>
+<img src="https://raw.githubusercontent.com/gilbN/theme.park/master/Screenshots/nzbget/space-gray.png"></img>
+<img src="https://raw.githubusercontent.com/gilbN/theme.park/master/Screenshots/nzbget/plex.jpg"></img>
+<img src="https://raw.githubusercontent.com/gilbN/theme.park/master/Screenshots/nzbget/hotline.png"></img>
+<img src="https://raw.githubusercontent.com/gilbN/theme.park/master/Screenshots/nzbget/aquamarine.png"></img>
 </p>
 </details>
 
@@ -252,8 +300,11 @@ space-gray.css
 ### Screenshots
 <details><summary>Expand</summary>
 <p>
-<img src="https://raw.githubusercontent.com/gilbN/theme.park/master/Screenshots/sabnzbd/sabnzbd_dark_2.png"></img>
-<img src="https://raw.githubusercontent.com/gilbN/theme.park/master/Screenshots/sabnzbd/sabnzbd_dark_3.png"></img>
+<img src="https://raw.githubusercontent.com/gilbN/theme.park/master/Screenshots/sabnzbd/dark.png"></img>
+<img src="https://raw.githubusercontent.com/gilbN/theme.park/master/Screenshots/sabnzbd/space-gray.png"></img>
+<img src="https://raw.githubusercontent.com/gilbN/theme.park/master/Screenshots/sabnzbd/plex.jpg"></img>
+<img src="https://raw.githubusercontent.com/gilbN/theme.park/master/Screenshots/sabnzbd/hotline.png"></img>
+<img src="https://raw.githubusercontent.com/gilbN/theme.park/master/Screenshots/sabnzbd/aquamarine.png"></img>
 </p>
 </details>
 
@@ -263,7 +314,7 @@ space-gray.css
 
 Custom [Grafana](https://github.com/grafana/grafana) CSS for [Organizr](https://github.com/causefx/Organizr) homepage integration and consistent UI.
 
-![](https://raw.githubusercontent.com/gilbN/theme.park/master/Screenshots/graforg/grafana.gif)
+![](https://raw.githubusercontent.com/gilbN/theme.park/master/Screenshots/grafana/grafana.gif)
 
 ```
 https://gilbn.github.io/theme.park/CSS/themes/grafana/XXX.css
@@ -292,7 +343,11 @@ Check out my Varken dashboard here: https://grafana.com/dashboards/9558
 ### Screenshots
 <details><summary>Expand</summary>
 <p>
-<img src="https://raw.githubusercontent.com/gilbN/theme.park/master/Screenshots/graforg/1.jpg"></img>
+<img src="https://raw.githubusercontent.com/gilbN/theme.park/master/Screenshots/grafana/aquamarine.png"></img>
+<img src="https://raw.githubusercontent.com/gilbN/theme.park/master/Screenshots/grafana/hotline.png"></img>
+<img src="https://raw.githubusercontent.com/gilbN/theme.park/master/Screenshots/grafana/space-gray.png"></img>
+<img src="https://raw.githubusercontent.com/gilbN/theme.park/master/Screenshots/grafana/plex.jpg"></img>
+<img src="https://raw.githubusercontent.com/gilbN/theme.park/master/Screenshots/grafana/dark.png"></img>
 <img src="https://raw.githubusercontent.com/gilbN/theme.park/master/Screenshots/graforg/2.jpg"></img>
 </p>
 </details>
@@ -422,7 +477,7 @@ If you dont want the ***Panel name*** text, just remove the `<h5><span>` line en
 
 Custom [Netdata](https://github.com/firehol/netdata) CSS.
 
-![](https://raw.githubusercontent.com/gilbN/theme.park/master/Screenshots/netorg/netdata.gif)
+![](https://raw.githubusercontent.com/gilbN/theme.park/master/Screenshots/netdata/netdata.gif)
 
 ```
 https://gilbn.github.io/theme.park/CSS/themes/netdata/XXX.css
@@ -439,8 +494,12 @@ organizr-dashboard.css
 ### Screenshots
 <details><summary>Expand</summary>
 <p>
-<img src="https://raw.githubusercontent.com/gilbN/theme.park/master/Screenshots/netorg/1.jpg"></img>
-<img src="https://raw.githubusercontent.com/gilbN/theme.park/master/Screenshots/netorg/2.jpg"></img>
+<img src="https://raw.githubusercontent.com/gilbN/theme.park/master/Screenshots/netdata/aquamarine.png"></img>
+<img src="https://raw.githubusercontent.com/gilbN/theme.park/master/Screenshots/netdata/hotline.png"></img>
+<img src="https://raw.githubusercontent.com/gilbN/theme.park/master/Screenshots/netdata/space-gray.png"></img>
+<img src="https://raw.githubusercontent.com/gilbN/theme.park/master/Screenshots/netdata/plex.jpg"></img>
+<img src="https://raw.githubusercontent.com/gilbN/theme.park/master/Screenshots/netdata/dark.png"></img>
+
 </p>
 </details>
 
@@ -452,7 +511,7 @@ organizr-dashboard.css
 
 Custom [Monitorr](https://github.com/Monitorr/Monitorr) CSS for [Organizr](https://github.com/causefx/Organizr) homepage integration.
 
-![](https://raw.githubusercontent.com/gilbN/theme.park/master/Screenshots/monitorg/monitorr.gif)
+![](https://raw.githubusercontent.com/gilbN/theme.park/master/Screenshots/monitorr/monitorr.gif)
 
 ```
 https://gilbn.github.io/theme.park/CSS/themes/monitorr/XXX.css
@@ -472,9 +531,11 @@ When viewing monitorr in Organizr iframe using `organizr-dashboard.css` it will 
 ### Screenshots
 <details><summary>Expand</summary>
 <p>
-<img src="https://raw.githubusercontent.com/gilbN/theme.park/master/Screenshots/monitorg/2.jpg"></img>
-<img src="https://raw.githubusercontent.com/gilbN/theme.park/master/Screenshots/monitorg/3.jpg"></img>
-<img src="https://raw.githubusercontent.com/gilbN/theme.park/master/Screenshots/monitorg/4.jpg"></img>
+<img src="https://raw.githubusercontent.com/gilbN/theme.park/master/Screenshots/monitorr/aquamarine.png"></img>
+<img src="https://raw.githubusercontent.com/gilbN/theme.park/master/Screenshots/monitorr/hotline.png"></img>
+<img src="https://raw.githubusercontent.com/gilbN/theme.park/master/Screenshots/monitorr/space-gray.png"></img>
+<img src="https://raw.githubusercontent.com/gilbN/theme.park/master/Screenshots/monitorr/plex.jpg"></img>
+<img src="https://raw.githubusercontent.com/gilbN/theme.park/master/Screenshots/monitorr/dark.png"></img>
 </p>
 </details>
 
@@ -507,6 +568,17 @@ plex.css
 space-gray.css
 ```
 
+### Screenshots
+<details><summary>Expand</summary>
+<p>
+<img src="https://raw.githubusercontent.com/gilbN/theme.park/master/Screenshots/logarr/dark.png"></img>
+<img src="https://raw.githubusercontent.com/gilbN/theme.park/master/Screenshots/logarr/space-gray.png"></img>
+<img src="https://raw.githubusercontent.com/gilbN/theme.park/master/Screenshots/logarr/plex.jpg"></img>
+<img src="https://raw.githubusercontent.com/gilbN/theme.park/master/Screenshots/logarr/hotline.png"></img>
+<img src="https://raw.githubusercontent.com/gilbN/theme.park/master/Screenshots/logarr/aquamarine.png"></img>
+</p>
+</details>
+
 ***
 
 # Filebrowser Themes
@@ -531,11 +603,14 @@ plex.css
 space-gray.css
 ```
 
-
 ### Screenshots
 <details><summary>Expand</summary>
 <p>
-<img src="https://raw.githubusercontent.com/gilbN/theme.park/master/Screenshots/filebrowser/filebrowser2.png"></img>
+<img src="https://raw.githubusercontent.com/gilbN/theme.park/master/Screenshots/filebrowser/dark.png"></img>
+<img src="https://raw.githubusercontent.com/gilbN/theme.park/master/Screenshots/filebrowser/space-gray.png"></img>
+<img src="https://raw.githubusercontent.com/gilbN/theme.park/master/Screenshots/filebrowser/plex.jpg"></img>
+<img src="https://raw.githubusercontent.com/gilbN/theme.park/master/Screenshots/filebrowser/hotline.png"></img>
+<img src="https://raw.githubusercontent.com/gilbN/theme.park/master/Screenshots/filebrowser/aquamarine.png"></img>
 </p>
 </details>
 
@@ -559,8 +634,11 @@ space-gray.css
 ### Screenshots
 <details><summary>Expand</summary>
 <p>
-<img src="https://raw.githubusercontent.com/gilbN/theme.park/master/Screenshots/html5speedtest/html5speedtest_dark.png"></img>
-<img src="https://raw.githubusercontent.com/gilbN/theme.park/master/Screenshots/html5speedtest/html5speedtest_plex.png"></img>
+<img src="https://raw.githubusercontent.com/gilbN/theme.park/master/Screenshots/html5speedtest/dark.png"></img>
+<img src="https://raw.githubusercontent.com/gilbN/theme.park/master/Screenshots/html5speedtest/space-gray.png"></img>
+<img src="https://raw.githubusercontent.com/gilbN/theme.park/master/Screenshots/html5speedtest/plex.jpg"></img>
+<img src="https://raw.githubusercontent.com/gilbN/theme.park/master/Screenshots/html5speedtest/hotline.png"></img>
+<img src="https://raw.githubusercontent.com/gilbN/theme.park/master/Screenshots/html5speedtest/aquamarine.png"></img>
 </p>
 </details>
 
@@ -579,6 +657,18 @@ dark.css
 plex.css
 space-gray.css
 ```
+
+### Screenshots
+<details><summary>Expand</summary>
+<p>
+<img src="https://raw.githubusercontent.com/gilbN/theme.park/master/Screenshots/tautulli/dark.png"></img>
+<img src="https://raw.githubusercontent.com/gilbN/theme.park/master/Screenshots/tautulli/space-gray.png"></img>
+<img src="https://raw.githubusercontent.com/gilbN/theme.park/master/Screenshots/tautulli/plex.jpg"></img>
+<img src="https://raw.githubusercontent.com/gilbN/theme.park/master/Screenshots/tautulli/hotline.png"></img>
+<img src="https://raw.githubusercontent.com/gilbN/theme.park/master/Screenshots/tautulli/aquamarine.png"></img>
+</p>
+</details>
+
 ***
 # Deluge Themes
 
@@ -595,6 +685,18 @@ dark.css
 plex.css
 space-gray.css
 ```
+
+### Screenshots
+<details><summary>Expand</summary>
+<p>
+<img src="https://raw.githubusercontent.com/gilbN/theme.park/master/Screenshots/deluge/dark.png"></img>
+<img src="https://raw.githubusercontent.com/gilbN/theme.park/master/Screenshots/deluge/space-gray.png"></img>
+<img src="https://raw.githubusercontent.com/gilbN/theme.park/master/Screenshots/deluge/plex.jpg"></img>
+<img src="https://raw.githubusercontent.com/gilbN/theme.park/master/Screenshots/deluge/hotline.png"></img>
+<img src="https://raw.githubusercontent.com/gilbN/theme.park/master/Screenshots/deluge/aquamarine.png"></img>
+</p>
+</details>
+
 ***
 # qBittorrent Themes
 
@@ -618,14 +720,15 @@ dark.css
 plex.css
 space-gray.css
 ```
+
 ### Screenshots
 <details><summary>Expand</summary>
 <p>
-<img src="https://raw.githubusercontent.com/gilbN/theme.park/master/Screenshots/qbittorrent/qbit1.png"></img>
-<img src="https://raw.githubusercontent.com/gilbN/theme.park/master/Screenshots/qbittorrent/qbit2.png"></img>
-<img src="https://raw.githubusercontent.com/gilbN/theme.park/master/Screenshots/qbittorrent/qbit3.png"></img>
-<img src="https://raw.githubusercontent.com/gilbN/theme.park/master/Screenshots/qbittorrent/qbit4.png"></img>
-<img src="https://raw.githubusercontent.com/gilbN/theme.park/master/Screenshots/qbittorrent/qbit5.png"></img>
+<img src="https://raw.githubusercontent.com/gilbN/theme.park/master/Screenshots/qbittorrent/dark.png"></img>
+<img src="https://raw.githubusercontent.com/gilbN/theme.park/master/Screenshots/qbittorrent/space-gray.png"></img>
+<img src="https://raw.githubusercontent.com/gilbN/theme.park/master/Screenshots/qbittorrent/plex.jpg"></img>
+<img src="https://raw.githubusercontent.com/gilbN/theme.park/master/Screenshots/qbittorrent/hotline.png"></img>
+<img src="https://raw.githubusercontent.com/gilbN/theme.park/master/Screenshots/qbittorrent/aquamarine.png"></img>
 </p>
 </details>
 
@@ -647,14 +750,15 @@ dark.css
 plex.css
 space-gray.css
 ```
+
 ### Screenshots
 <details><summary>Expand</summary>
 <p>
-<img src="https://raw.githubusercontent.com/gilbN/theme.park/master/Screenshots/rutorrent/rutorrent1.png"></img>
-<img src="https://raw.githubusercontent.com/gilbN/theme.park/master/Screenshots/rutorrent/rutorrent2.png"></img>
-<img src="https://raw.githubusercontent.com/gilbN/theme.park/master/Screenshots/rutorrent/rutorrent3.png"></img>
-<img src="https://raw.githubusercontent.com/gilbN/theme.park/master/Screenshots/rutorrent/rutorrent4.png"></img>
-<img src="https://raw.githubusercontent.com/gilbN/theme.park/master/Screenshots/rutorrent/rutorrent5.png"></img>
+<img src="https://raw.githubusercontent.com/gilbN/theme.park/master/Screenshots/rutorrent/dark.png"></img>
+<img src="https://raw.githubusercontent.com/gilbN/theme.park/master/Screenshots/rutorrent/space-gray.png"></img>
+<img src="https://raw.githubusercontent.com/gilbN/theme.park/master/Screenshots/rutorrent/plex.jpg"></img>
+<img src="https://raw.githubusercontent.com/gilbN/theme.park/master/Screenshots/rutorrent/hotline.png"></img>
+<img src="https://raw.githubusercontent.com/gilbN/theme.park/master/Screenshots/rutorrent/aquamarine.png"></img>
 </p>
 </details>
 
@@ -674,14 +778,15 @@ dark.css
 plex.css
 space-gray.css
 ```
+
 ### Screenshots
 <details><summary>Expand</summary>
 <p>
-<img src="https://raw.githubusercontent.com/gilbN/theme.park/master/Screenshots/nzbhydra2/nzbhydra1.png"></img>
-<img src="https://raw.githubusercontent.com/gilbN/theme.park/master/Screenshots/nzbhydra2/nzbhydra2.png"></img>
-<img src="https://raw.githubusercontent.com/gilbN/theme.park/master/Screenshots/nzbhydra2/nzbhydra3.png"></img>
-<img src="https://raw.githubusercontent.com/gilbN/theme.park/master/Screenshots/nzbhydra2/nzbhydra4.png"></img>
-<img src="https://raw.githubusercontent.com/gilbN/theme.park/master/Screenshots/nzbhydra2/nzbhydra5.png"></img>
+<img src="https://raw.githubusercontent.com/gilbN/theme.park/master/Screenshots/nzbhydra2/dark.png"></img>
+<img src="https://raw.githubusercontent.com/gilbN/theme.park/master/Screenshots/nzbhydra2/space-gray.png"></img>
+<img src="https://raw.githubusercontent.com/gilbN/theme.park/master/Screenshots/nzbhydra2/plex.jpg"></img>
+<img src="https://raw.githubusercontent.com/gilbN/theme.park/master/Screenshots/nzbhydra2/hotline.png"></img>
+<img src="https://raw.githubusercontent.com/gilbN/theme.park/master/Screenshots/nzbhydra2/aquamarine.png"></img>
 </p>
 </details>
 
@@ -701,14 +806,15 @@ dark.css
 plex.css
 space-gray.css
 ```
+
 ### Screenshots
 <details><summary>Expand</summary>
 <p>
-<img src="https://raw.githubusercontent.com/gilbN/theme.park/master/Screenshots/synclounge/synclounge1.png"></img>
-<img src="https://raw.githubusercontent.com/gilbN/theme.park/master/Screenshots/synclounge/synclounge2.png"></img>
-<img src="https://raw.githubusercontent.com/gilbN/theme.park/master/Screenshots/synclounge/synclounge3.png"></img>
-<img src="https://raw.githubusercontent.com/gilbN/theme.park/master/Screenshots/synclounge/synclounge4.png"></img>
-<img src="https://raw.githubusercontent.com/gilbN/theme.park/master/Screenshots/synclounge/synclounge5.png"></img>
+<img src="https://raw.githubusercontent.com/gilbN/theme.park/master/Screenshots/synclounge/dark.png"></img>
+<img src="https://raw.githubusercontent.com/gilbN/theme.park/master/Screenshots/synclounge/space-gray.png"></img>
+<img src="https://raw.githubusercontent.com/gilbN/theme.park/master/Screenshots/synclounge/plex.jpg"></img>
+<img src="https://raw.githubusercontent.com/gilbN/theme.park/master/Screenshots/synclounge/hotline.png"></img>
+<img src="https://raw.githubusercontent.com/gilbN/theme.park/master/Screenshots/synclounge/aquamarine.png"></img>
 </p>
 </details>
 
@@ -728,13 +834,14 @@ dark.css
 plex.css
 space-gray.css
 ```
+
 ### Screenshots
 <details><summary>Expand</summary>
 <p>
-<img src="https://raw.githubusercontent.com/gilbN/theme.park/master/Screenshots/thelounge/thelounge1.png"></img>
-<img src="https://raw.githubusercontent.com/gilbN/theme.park/master/Screenshots/thelounge/thelounge2.png"></img>
-<img src="https://raw.githubusercontent.com/gilbN/theme.park/master/Screenshots/thelounge/thelounge3.png"></img>
-<img src="https://raw.githubusercontent.com/gilbN/theme.park/master/Screenshots/thelounge/thelounge4.png"></img>
-<img src="https://raw.githubusercontent.com/gilbN/theme.park/master/Screenshots/thelounge/thelounge5.png"></img>
+<img src="https://raw.githubusercontent.com/gilbN/theme.park/master/Screenshots/thelounge/dark.png"></img>
+<img src="https://raw.githubusercontent.com/gilbN/theme.park/master/Screenshots/thelounge/space-gray.png"></img>
+<img src="https://raw.githubusercontent.com/gilbN/theme.park/master/Screenshots/thelounge/plex.jpg"></img>
+<img src="https://raw.githubusercontent.com/gilbN/theme.park/master/Screenshots/thelounge/hotline.png"></img>
+<img src="https://raw.githubusercontent.com/gilbN/theme.park/master/Screenshots/thelounge/aquamarine.png"></img>
 </p>
 </details>
