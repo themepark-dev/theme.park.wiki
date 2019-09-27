@@ -5,7 +5,7 @@
 <li><a href="#sonarr-v2v3---radarr---lidarr---bazarr-themes">Lidarr</a></li>
 <li><a href="#sonarr-v2v3---radarr---lidarr---bazarr-themes">Bazarr</a></li>
 <li><a href="#plex-themes">Plex</a></li>
-<li><a href="#jellyfin-themes">Jellyfin</a></li>
+<li><a href="#jellyfinemby-themes">Jellyfin/Emby</a></li>
 <li><a href="#ombi-themes">Ombi</a></li>
 <li><a href="#tautulli-themes">Tautulli</a></li>
 <li><a href="#organizr-hotline-and-marine-theme">Organizr</a></li>
@@ -189,9 +189,9 @@ space-gray.css
 
 ***
 
-# Jellyfin Themes
+# Jellyfin/Emby Themes
 
-Custom [Jellyfin](https://github.com/jellyfin/jellyfin) CSS.
+Custom [Jellyfin](https://github.com/jellyfin/jellyfin) [Emby](https://github.com/MediaBrowser/Emby) CSS.
 
 ![](https://raw.githubusercontent.com/gilbN/theme.park/master/Screenshots/jellyfin/jellyfin.gif)
 
