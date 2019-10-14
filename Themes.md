@@ -41,8 +41,8 @@ Custom [Organizr](https://github.com/causefx/Organizr/) themes.
 Aquamarine are the colors from https://heimdall.site that I fell in love with.
 All themes are highly customizable in regards of which radial gradient color combination you want.
 
-#### Installation: Themes can be found in the "Theme Marketplace" in Organizr.
-Space gray theme can be added in custom css. Copy and paste the contents from [space-gray.css](https://raw.githubusercontent.com/gilbN/theme.park/master/CSS/themes/organizr/space-gray.css)
+#### Installation: Aqua and Hotline Themes can be found in the "Theme Marketplace" in Organizr.
+The Space gray theme can be added in custom css. Copy and paste the contents from [space-gray.css](https://raw.githubusercontent.com/gilbN/theme.park/master/CSS/themes/organizr/space-gray.css) The default theme must be set to `Organizr`. 
 
 ### Screenshots
 <details><summary>Expand</summary>
