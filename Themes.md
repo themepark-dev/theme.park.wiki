@@ -28,13 +28,13 @@
 <li><a href="#the-lounge-themes">The Lounge</a></li>
 </ul>
 
-# Organizr Hotline and Marine theme
+# Organizr themes
 Custom [Organizr](https://github.com/causefx/Organizr/) themes.
 <p align="center">
     <img src="https://raw.githubusercontent.com/gilbN/theme.park/master/Screenshots/organizr-themes/organizr-hotline-theme2.png" alt="Screen Shot 1" width="49.15%" />
     <img src="https://raw.githubusercontent.com/gilbN/theme.park/master/Screenshots/organizr-themes/organizr-marine-theme2.png" alt="Screen Shot 2" width="49.15%" />
     <img src="https://raw.githubusercontent.com/gilbN/theme.park/master/Screenshots/organizr-themes/organizr-hotline-theme-login.png" alt="Screen Shot 3" width="49.15%" />
-    <img src="https://raw.githubusercontent.com/gilbN/theme.park/master/Screenshots/organizr-themes/organizr-marine-theme-login.png" alt="Screen Shot 4" width="49.15%" />
+    <img src="https://raw.githubusercontent.com/gilbN/theme.park/master/Screenshots/organizr-themes/space-gray.jpg" alt="Screen Shot 4" width="49.15%" />
 </p>
 
 
@@ -42,6 +42,7 @@ Aquamarine are the colors from https://heimdall.site that I fell in love with.
 All themes are highly customizable in regards of which radial gradient color combination you want.
 
 #### Installation: Themes can be found in the "Theme Marketplace" in Organizr.
+Space gray theme can be added in custom css. Copy and paste the contents from [space-gray.css](https://raw.githubusercontent.com/gilbN/theme.park/master/CSS/themes/organizr/space-gray.css)
 
 ### Screenshots
 <details><summary>Expand</summary>
