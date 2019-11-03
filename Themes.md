@@ -42,6 +42,7 @@ Aquamarine are the colors from https://heimdall.site that I fell in love with.
 All themes are highly customizable in regards of which radial gradient color combination you want.
 
 #### Installation: Aqua and Hotline Themes can be found in the "Theme Marketplace" in Organizr.
+
 The Space gray theme can be added in custom css. Add 
 ```css
 @import url(https://gilbn.github.io/theme.park/CSS/themes/organizr/space-gray.css);
@@ -58,6 +59,17 @@ The default theme must be set to `Organizr`.
 <img src="https://raw.githubusercontent.com/gilbN/theme.park/master/Screenshots/organizr-themes/space-gray.jpg"></img>
 </p>
 </details>
+
+## Glass addon
+
+### [Glass](https://github.com/gilbN/theme.park/tree/master/CSS/addons/organizr/glass)
+
+<p align="center">
+    <img src="https://raw.githubusercontent.com/gilbN/theme.park/master/CSS/addons/organizr/glass/screenshots/login.png" alt="Screen Shot 1" width="49.15%" />
+    <img src="https://raw.githubusercontent.com/gilbN/theme.park/master/CSS/addons/organizr/glass/screenshots/lockscreen.png" alt="Screen Shot 2" width="49.15%" />
+    <img src="https://raw.githubusercontent.com/gilbN/theme.park/master/CSS/addons/organizr/glass/screenshots/homepage.jpg" alt="Screen Shot 3" width="49.15%" />
+    <img src="https://raw.githubusercontent.com/gilbN/theme.park/master/CSS/addons/organizr/glass/screenshots/settings.jpg" alt="Screen Shot 4" width="49.15%" />
+</p>
 
 ***
 # Ombi Themes
