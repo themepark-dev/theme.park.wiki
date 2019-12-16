@@ -67,7 +67,7 @@ You can also setup Nginx to use variables to change the themes. This will update
 
 #### http block
 
-In you http block add the following:
+In your http block add the following:
 
 ```nginx
 # THEME.PARK
