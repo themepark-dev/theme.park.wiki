@@ -120,7 +120,7 @@ location /sonarr {
     proxy_no_cache $cookie_session;
     set $app sonarr;
     include /config/nginx/theme-park.conf;
-	}
+}
 ```
 
 Now when you change the variable in the http block and restart nginx, it will update the theme for all your apps!
