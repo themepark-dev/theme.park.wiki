@@ -27,6 +27,7 @@
 <li><a href="#synclounge-themes">Synclounge</a></li>
 <li><a href="#the-lounge-themes">The Lounge</a></li>
 <li><a href="#portainer-themes">Portainer</a></li>
+<li><a href="#lazylibrarian-themes">Lazylibrarian</a></li>
 
 </ul>
 
@@ -890,5 +891,33 @@ space-gray.css
 <img src="https://raw.githubusercontent.com/gilbN/theme.park/master/Screenshots/portainer/plex.jpg"></img>
 <img src="https://raw.githubusercontent.com/gilbN/theme.park/master/Screenshots/portainer/hotline.png"></img>
 <img src="https://raw.githubusercontent.com/gilbN/theme.park/master/Screenshots/portainer/aquamarine.png"></img>
+</p>
+</details>
+
+***
+# Lazylibrarian Themes
+
+Custom [Lazylibrarian ](https://github.com/Lexis/LazyLibrarian) CSS.
+
+![](https://raw.githubusercontent.com/gilbN/theme.park/master/Screenshots/lazylibrarian/lazylibrarian.gif)
+
+
+```
+https://gilbn.github.io/theme.park/CSS/themes/lazylibrarian/XXX.css
+aquamarine.css
+hotline.css
+dark.css
+plex.css
+space-gray.css
+```
+
+### Screenshots
+<details><summary>Expand</summary>
+<p>
+<img src="https://raw.githubusercontent.com/gilbN/theme.park/master/Screenshots/lazylibrarian/dark.png"></img>
+<img src="https://raw.githubusercontent.com/gilbN/theme.park/master/Screenshots/lazylibrarian/space-gray.png"></img>
+<img src="https://raw.githubusercontent.com/gilbN/theme.park/master/Screenshots/lazylibrarian/plex.jpg"></img>
+<img src="https://raw.githubusercontent.com/gilbN/theme.park/master/Screenshots/lazylibrarian/hotline.png"></img>
+<img src="https://raw.githubusercontent.com/gilbN/theme.park/master/Screenshots/lazylibrarian/aquamarine.png"></img>
 </p>
 </details>
