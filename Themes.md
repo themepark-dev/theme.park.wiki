@@ -8,7 +8,7 @@
 <li><a href="#jellyfinemby-themes">Jellyfin/Emby</a></li>
 <li><a href="#ombi-themes">Ombi</a></li>
 <li><a href="#tautulli-themes">Tautulli</a></li>
-<li><a href="#organizr-hotline-and-marine-theme">Organizr</a></li>
+<li><a href="#organizr-themes">Organizr</a></li>
 <li><a href="#grafana-themes">Grafana</a></li>
 <li><a href="#sabnzbd-themes">Sabnzbd</a></li>
 <li><a href="#nzbget-themes">Nzbget</a></li>
