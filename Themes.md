@@ -719,7 +719,8 @@ Custom [qBitorrent](https://github.com/qbittorrent/qBittorrent) CSS.
 
 ![](https://raw.githubusercontent.com/gilbN/theme.park/master/Screenshots/qbittorrent/qbittorrent.gif)
 
-NOTE: You need to change or remove the CSP header.
+### NOTE: 
+You need to change or remove the CSP header.
 
 Add this in your reverse proxy:
 ```nginx
