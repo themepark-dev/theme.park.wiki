@@ -942,9 +942,8 @@ space-gray.css
 <details><summary>Expand</summary>
 <p>
 <img src="https://raw.githubusercontent.com/gilbN/theme.park/master/Screenshots/calibreweb/dark.png"></img>
-<img src="https://raw.githubusercontent.com/gilbN/theme.park/master/Screenshots/calibreweb/space-gray.png"></img>
-<img src="https://raw.githubusercontent.com/gilbN/theme.park/master/Screenshots/calibreweb/plex.jpg"></img>
-<img src="https://raw.githubusercontent.com/gilbN/theme.park/master/Screenshots/calibreweb/hotline.png"></img>
-<img src="https://raw.githubusercontent.com/gilbN/theme.park/master/Screenshots/calibreweb/aquamarine.png"></img>
+<img src="https://raw.githubusercontent.com/gilbN/theme.park/master/Screenshots/calibreweb/space-gray.jpg"></img>
+<img src="https://raw.githubusercontent.com/gilbN/theme.park/master/Screenshots/calibreweb/hotline.jpg"></img>
+<img src="https://raw.githubusercontent.com/gilbN/theme.park/master/Screenshots/calibreweb/aquamarine.jpg"></img>
 </p>
 </details>
