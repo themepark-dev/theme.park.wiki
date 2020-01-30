@@ -28,6 +28,7 @@
 <li><a href="#the-lounge-themes">The Lounge</a></li>
 <li><a href="#portainer-themes">Portainer</a></li>
 <li><a href="#lazylibrarian-themes">Lazylibrarian</a></li>
+<li><a href="#calibreweb-themes">Calibre-Web</a></li>
 
 </ul>
 
@@ -915,5 +916,35 @@ space-gray.css
 <img src="https://raw.githubusercontent.com/gilbN/theme.park/master/Screenshots/lazylibrarian/plex.jpg"></img>
 <img src="https://raw.githubusercontent.com/gilbN/theme.park/master/Screenshots/lazylibrarian/hotline.png"></img>
 <img src="https://raw.githubusercontent.com/gilbN/theme.park/master/Screenshots/lazylibrarian/aquamarine.png"></img>
+</p>
+</details>
+
+***
+# Calibre-Web Themes
+
+Custom [Calibre-Web](https://github.com/janeczku/calibre-web) CSS.
+
+![](https://raw.githubusercontent.com/gilbN/theme.park/master/Screenshots/calibreweb/calibreweb.gif)
+
+## This is a reskin of the awesome [CaliBlur](https://github.com/leram84/layer.Cake/tree/master/caliBlur) theme made by leram84 and hexeth.
+Set theme to CaliBlur in `UI Configuration` -> `View Configuration` -> `Theme` -> `CaliBlur` -> `Submit`
+
+```
+https://gilbn.github.io/theme.park/CSS/themes/calibreweb/XXX.css
+aquamarine.css
+hotline.css
+dark.css
+plex.css
+space-gray.css
+```
+
+### Screenshots
+<details><summary>Expand</summary>
+<p>
+<img src="https://raw.githubusercontent.com/gilbN/theme.park/master/Screenshots/calibreweb/dark.png"></img>
+<img src="https://raw.githubusercontent.com/gilbN/theme.park/master/Screenshots/calibreweb/space-gray.png"></img>
+<img src="https://raw.githubusercontent.com/gilbN/theme.park/master/Screenshots/calibreweb/plex.jpg"></img>
+<img src="https://raw.githubusercontent.com/gilbN/theme.park/master/Screenshots/calibreweb/hotline.png"></img>
+<img src="https://raw.githubusercontent.com/gilbN/theme.park/master/Screenshots/calibreweb/aquamarine.png"></img>
 </p>
 </details>
