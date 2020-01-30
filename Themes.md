@@ -28,7 +28,7 @@
 <li><a href="#the-lounge-themes">The Lounge</a></li>
 <li><a href="#portainer-themes">Portainer</a></li>
 <li><a href="#lazylibrarian-themes">Lazylibrarian</a></li>
-<li><a href="#calibreweb-themes">Calibre-Web</a></li>
+<li><a href="#calibre-web-themes">Calibre-Web</a></li>
 
 </ul>
 
