@@ -926,7 +926,7 @@ Custom [Calibre-Web](https://github.com/janeczku/calibre-web) CSS.
 
 ![](https://raw.githubusercontent.com/gilbN/theme.park/master/Screenshots/calibreweb/calibreweb.gif)
 
-## This is a reskin of the awesome [CaliBlur](https://github.com/leram84/layer.Cake/tree/master/caliBlur) theme made by leram84 and hexeth.
+## This is a "re-skin" of the awesome [CaliBlur](https://github.com/leram84/layer.Cake/tree/master/caliBlur) theme made by leram84 and hexeth.
 Set theme to CaliBlur in `UI Configuration` -> `View Configuration` -> `Theme` -> `CaliBlur` -> `Submit`
 
 ```
