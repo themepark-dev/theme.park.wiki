@@ -11,7 +11,7 @@
 </li>
 <li><a href="#stylus-method">Stylus Method</a></li>
 <li><a href="#blackberry-theme-installer-method">Blackberry Theme Installer</a></li>
-<li><a href="#qbittorrent">Qbittorrent</a></li>
+<li><a href="#qbittorrent">Qbittorrent CSP workaround</a></li>
 
 </ul>
 
