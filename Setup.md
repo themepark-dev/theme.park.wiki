@@ -7,6 +7,7 @@
 <li><a href="#nginx">Nginx</a></li>
 <li><a href="#nginx-variable">Nginx Variable</a></li>
 <li><a href="#apache-untested">Apache</a></li>
+<li><a href="#caddy-untested">Caddy</a></li>
 </ul>
 </li>
 <li><a href="#stylus-method">Stylus Method</a></li>
