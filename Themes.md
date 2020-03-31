@@ -1,7 +1,7 @@
 ## Current themes in the repo:
 <ul>
-<li><a href="#sonarr-v2v3---radarr---lidarr---bazarr-themes">Sonarr</a></li>
-<li><a href="#sonarr-v2v3---radarr---lidarr---bazarr-themes">Radarr</a></li>
+<li><a href="#sonarr-v2v3---radarr---lidarr---bazarr-themes">Sonarr v2/v3</a></li>
+<li><a href="#sonarr-v2v3---radarr---lidarr---bazarr-themes">Radarr v2/v3</a></li>
 <li><a href="#sonarr-v2v3---radarr---lidarr---bazarr-themes">Lidarr</a></li>
 <li><a href="#sonarr-v2v3---radarr---lidarr---bazarr-themes">Bazarr</a></li>
 <li><a href="#plex-themes">Plex</a></li>
