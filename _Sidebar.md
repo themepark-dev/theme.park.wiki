@@ -13,15 +13,27 @@
   - [Tautulli][tautulli]
   - [Organizr][organizr]
   - [Grafana][grafana]
-  - [][]
-  - [][]
-  - [][]
-  - [][]
-  - [][]
-  - [][]
-  - [][]
-  - [][]
-  - [][]
+  - [SABnzbd][sabnzbd]
+  - [NZBGet][nzbget]
+  - [NZBHydra 2][nzbhydra2]
+  - [Deluge][deluge]
+  - [qBittorrent][qbit]
+  - [Guacamole][guacamole]
+  - [ruTorrent][rutorrent]
+  - [Netdata][netdata]
+  - [Jackett][jackett]
+  - [html5speedtest][html5speedtest]
+  - [Filebrowser][filebrowser]
+  - [Monitorr][monitorr]
+  - [Logarr][logarr]
+  - [PLPP][plpp]
+  - [Synclounge][synclounge]
+  - [The Lounge][thelounge]
+  - [Portainer][portainer]
+  - [Lazylibrarian][lazylibrarian]
+  - [Calibre-web][calibreweb]
+  - [Transmission][transmission]
+  - [Requestrr][requestrr]
 
 
 [home]: https://github.com/gilbN/theme.park
@@ -36,17 +48,22 @@
 [tautulli]: https://github.com/gilbN/theme.park/wiki/Tautulli
 [organizr]: https://github.com/gilbN/theme.park/wiki/Organizr
 [grafana]: https://github.com/gilbN/theme.park/wiki/Grafana
-[]:
-[]:
-[]:
-[]:
-[]:
-[]:
-[]:
-[]:
-[]:
-[]:
-[]:
-[]:
-[]:
-[]:
+[sabnzbd]: https://github.com/gilbN/theme.park/wiki/SABnzbd
+[nzbget]: https://github.com/gilbN/theme.park/wiki/NZBGet
+[nzbhydra2]: https://github.com/gilbN/theme.park/wiki/NZBHydra-2
+[deluge]: https://github.com/gilbN/theme.park/wiki/Deluge
+[qbit]: https://github.com/gilbN/theme.park/wiki/qBittorrent
+[guacamole]: https://github.com/gilbN/theme.park/wiki/Guacamole
+[rutorrent]: https://github.com/gilbN/theme.park/wiki/ruTorrent
+[netdata]: https://github.com/gilbN/theme.park/wiki/Netdata
+[jackett]: https://github.com/gilbN/theme.park/wiki/Jackett
+[html5speedtest]: https://github.com/gilbN/theme.park/wiki/html5speedtest
+[filebrowser]: https://github.com/gilbN/theme.park/wiki/Filebrowser
+[monitorr]: https://github.com/gilbN/theme.park/wiki/Monitorr
+[logarr]: https://github.com/gilbN/theme.park/wiki/Logarr
+[plpp]: https://github.com/gilbN/theme.park/wiki/PLPP
+[portainer]: https://github.com/gilbN/theme.park/wiki/Portainer
+[lazylibrarian]: https://github.com/gilbN/theme.park/wiki/Lazylibrarian
+[calibreweb]: https://github.com/gilbN/theme.park/wiki/Calibre-Web
+[transmission]: https://github.com/gilbN/theme.park/wiki/Transmission
+[requestrr]: https://github.com/gilbN/theme.park/wiki/Requestrr
