@@ -1,0 +1,24 @@
+# NZBHydra2 Themes
+
+Custom [NZBHydra](https://github.com/theotherp/nzbhydra2) CSS.
+
+![](https://raw.githubusercontent.com/gilbN/theme.park/master/Screenshots/nzbhydra2/nzbhydra2.gif)
+
+
+```
+https://gilbn.github.io/theme.park/CSS/themes/nzbhydra2/XXX.css
+aquamarine.css
+hotline.css
+dark.css
+plex.css
+space-gray.css
+```
+
+### Screenshots
+<p>
+<img src="https://raw.githubusercontent.com/gilbN/theme.park/master/Screenshots/nzbhydra2/dark.png"></img>
+<img src="https://raw.githubusercontent.com/gilbN/theme.park/master/Screenshots/nzbhydra2/space-gray.png"></img>
+<img src="https://raw.githubusercontent.com/gilbN/theme.park/master/Screenshots/nzbhydra2/plex.jpg"></img>
+<img src="https://raw.githubusercontent.com/gilbN/theme.park/master/Screenshots/nzbhydra2/hotline.png"></img>
+<img src="https://raw.githubusercontent.com/gilbN/theme.park/master/Screenshots/nzbhydra2/aquamarine.png"></img>
+</p>
