@@ -2,6 +2,7 @@
 * [Home][home]
 * [Setup][techdocs]
 * [Create your own themes][ownthemes]
+* [Addons][addons]
 * [Themes][themes]
   - [Sonarr][arr]
   - [Radarr][arr]
@@ -40,6 +41,7 @@
 [techdocs]: https://github.com/gilbN/theme.park/wiki/Setup
 [ownthemes]: https://github.com/gilbN/theme.park/wiki/Creating-your-own-themes
 [themes]: https://github.com/gilbN/theme.park/wiki/Themes
+[addons]: https://github.com/gilbN/theme.park/tree/master/CSS/addons
 
 [arr]: https://github.com/gilbN/theme.park/wiki/Sonarr---Radarr---Lidarr---Bazarr-Themes
 [plex]: https://github.com/gilbN/theme.park/wiki/Plex
