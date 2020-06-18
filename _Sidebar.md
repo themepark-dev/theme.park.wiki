@@ -62,6 +62,8 @@
 [monitorr]: https://github.com/gilbN/theme.park/wiki/Monitorr
 [logarr]: https://github.com/gilbN/theme.park/wiki/Logarr
 [plpp]: https://github.com/gilbN/theme.park/wiki/PLPP
+[Synclounge]: https://github.com/gilbN/theme.park/wiki/Synclounge
+[The Lounge]: https://github.com/gilbN/theme.park/wiki/The-Lounge
 [portainer]: https://github.com/gilbN/theme.park/wiki/Portainer
 [lazylibrarian]: https://github.com/gilbN/theme.park/wiki/Lazylibrarian
 [calibreweb]: https://github.com/gilbN/theme.park/wiki/Calibre-Web
