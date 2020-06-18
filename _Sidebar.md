@@ -3,6 +3,8 @@
 * [Setup][techdocs]
 * [Create your own themes][ownthemes]
 * [Addons][addons]
+  - [Organizr Glass][orgaddon]
+  - [Radarr 4K][radarraddon]
 * [Themes][themes]
   - [Sonarr][arr]
   - [Radarr][arr]
@@ -42,6 +44,8 @@
 [ownthemes]: https://github.com/gilbN/theme.park/wiki/Creating-your-own-themes
 [themes]: https://github.com/gilbN/theme.park/wiki/Themes
 [addons]: https://github.com/gilbN/theme.park/tree/master/CSS/addons
+[orgaddon]: https://github.com/gilbN/theme.park/tree/master/CSS/addons/organizr/glass
+[radarraddon]: https://github.com/gilbN/theme.park/tree/master/CSS/addons/radarr
 
 [arr]: https://github.com/gilbN/theme.park/wiki/Sonarr---Radarr---Lidarr---Bazarr-Themes
 [plex]: https://github.com/gilbN/theme.park/wiki/Plex
