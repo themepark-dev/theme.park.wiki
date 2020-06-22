@@ -1,5 +1,5 @@
 # Organizr themes
-### [Click here for the Glass Addon](https://github.com/gilbN/theme.park/wiki/_new#glass-addon)
+### [Click here for the Glass Addon](https://github.com/gilbN/theme.park/tree/master/CSS/addons/organizr/glass)
 Custom [Organizr](https://github.com/causefx/Organizr/) themes.
 <p align="center">
     <img src="https://raw.githubusercontent.com/gilbN/theme.park/master/Screenshots/organizr-themes/organizr-hotline-theme2.png" alt="Screen Shot 1" width="49.15%" />
