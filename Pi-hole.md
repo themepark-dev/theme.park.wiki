@@ -21,7 +21,9 @@ proxy_hide_header "content-security-policy";
 ```
 But Pi-hole still blocks it. So for now [Stylus](https://github.com/gilbN/theme.park/wiki/Setup#stylus-method) or [Blackberry installer](https://github.com/gilbN/theme.park/wiki/Setup#blackberry-theme-installer-method) is the only way I know you can add it. 
 
-I will add the correct Nginx config when I figure it out. If you have a working CSP config, please share it :)
+I will add the correct Nginx config when I figure it out. 
+
+### If you have a working CSP config, please share it :)
 
 ### plex.css
 Pi-hole also uses https://api.github.com in their CSP directive, so that will block loading the backgrounds even when using Stylus.
