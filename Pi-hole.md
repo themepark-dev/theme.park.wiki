@@ -32,6 +32,6 @@ Pi-hole also uses https://api.github.com in their CSP directive, so that will bl
 <p>
 <img src="https://raw.githubusercontent.com/gilbN/theme.park/master/Screenshots/pihole/dark.png"></img>
 <img src="https://raw.githubusercontent.com/gilbN/theme.park/master/Screenshots/pihole/space-gray.png"></img>
-<img src="https://raw.githubusercontent.com/gilbN/theme.park/master/Screenshots/pihole/hotline.jpg"></img>
+<img src="https://raw.githubusercontent.com/gilbN/theme.park/master/Screenshots/pihole/hotline.png"></img>
 <img src="https://raw.githubusercontent.com/gilbN/theme.park/master/Screenshots/pihole/aquamarine.png"></img>
 </p>
