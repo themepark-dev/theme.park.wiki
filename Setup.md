@@ -13,6 +13,7 @@
 <li><a href="#stylus-method">Stylus Method</a></li>
 <li><a href="#blackberry-theme-installer-method">Blackberry Theme Installer</a></li>
 <li><a href="#qbittorrent">Qbittorrent CSP workaround</a></li>
+<li><a href="#pi-hole">Pi-hole CSP workaround</a></li>
 
 </ul>
 
@@ -217,3 +218,6 @@ proxy_hide_header   "x-webkit-csp";
 proxy_hide_header   "content-security-policy";
 ```
 
+# Pi-hole
+
+See: https://github.com/gilbN/theme.park/wiki/Pi-hole#csp
