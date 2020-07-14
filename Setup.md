@@ -212,6 +212,8 @@ $.getScript('https://archmonger.github.io/Blackberry-Themes/Extras/theme_install
 
 ### Caddy v2
 
+>Thank you [jef](https://github.com/jef) for the write up!
+
 We rely on sjtug's [caddy2-filter](https://github.com/sjtug/caddy2-filter) as Caddy v2 does not have filtering as of now.
 
 There are two ways to [extend Caddy](https://caddyserver.com/docs/extending-caddy):
