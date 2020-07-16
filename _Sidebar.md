@@ -37,6 +37,7 @@
   - [Calibre-web][calibreweb]
   - [Transmission][transmission]
   - [Requestrr][requestrr]
+  - [Pi-hole][pihole]
 
 
 [home]: https://github.com/gilbN/theme.park
@@ -75,3 +76,4 @@
 [calibreweb]: https://github.com/gilbN/theme.park/wiki/Calibre-Web
 [transmission]: https://github.com/gilbN/theme.park/wiki/Transmission
 [requestrr]: https://github.com/gilbN/theme.park/wiki/Requestrr
+[pihole]: https://github.com/gilbN/theme.park/wiki/Pi-hole
