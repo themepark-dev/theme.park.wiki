@@ -2,6 +2,8 @@
 
 Custom [Pi-hole](https://github.com/pi-hole/pi-hole) CSS.
 
+> Tested on Web Interface v5.1
+
 ![](https://raw.githubusercontent.com/gilbN/theme.park/master/Screenshots/pihole/pihole.gif)
 
 ```
@@ -28,8 +30,6 @@ sub_filter
 '<link rel="stylesheet" type="text/css" href="https://gilbn.github.io/theme.park/CSS/themes/pihole/<THEME>.css">
 </head>';
 sub_filter_once on;
-
-
 ```
 
 
