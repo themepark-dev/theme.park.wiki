@@ -3,7 +3,7 @@
 Custom [Pi-hole](https://github.com/pi-hole/pi-hole) CSS.
 
 > Tested on Web Interface v5.1
-### Set theme to dark in the Web  interface menu. 
+### Note: Set theme to dark in the Web  interface menu. 
 
 ![](https://raw.githubusercontent.com/gilbN/theme.park/master/Screenshots/pihole/pihole.gif)
 
