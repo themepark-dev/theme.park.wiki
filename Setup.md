@@ -21,7 +21,7 @@
 
 ***
 
-All apps have 5 themes to choose from.
+All apps have 6 themes to choose from.
 `https://gilbn.github.io/theme.park/CSS/themes/<APP_NAME>/<THEME_NAME>.css`
 ```css
 aquamarine.css
@@ -29,6 +29,7 @@ hotline.css
 dark.css
 plex.css
 space-gray.css
+organizr-dark.css
 ```
 Example: `https://gilbn.github.io/theme.park/CSS/themes/sonarr/dark.css`
 
