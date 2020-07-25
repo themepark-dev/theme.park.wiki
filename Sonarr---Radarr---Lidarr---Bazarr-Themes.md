@@ -1,4 +1,4 @@
-# Sonarr v2/v3 - Radarr - Lidarr - Bazarr Themes
+# Sonarr - Radarr - Lidarr - Bazarr Themes
 
 Custom [Sonarr V2 and V3](https://github.com/Sonarr/Sonarr)/[Radarr](https://github.com/Radarr/Radarr)/[Lidarr](https://github.com/Lidarr/Lidarr)/[Bazarr](https://github.com/morpheus65535/bazarr) CSS.
 
