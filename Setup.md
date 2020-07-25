@@ -5,7 +5,7 @@
 <li><a href="#subfilter-method">Subfilter Method</a>
 <ul>
 <li><a href="#nginx">Nginx</a></li>
-<li><a href="#nginx-variable">Nginx Variable</a></li>
+<li><a href="#nginx-variable">Nginx Variable (Recommended for easy switching)</a></li>
 <li><a href="#apache">Apache</a></li>
 <li><a href="#caddy">Caddy</a></li>
 <li><a href="#caddy-v2">Caddy V2</a></li>
