@@ -10,6 +10,7 @@ aquamarine.css
 hotline.css
 dark.css
 space-gray.css
+organizr-dark.css
 ```
 
 ### Screenshots
