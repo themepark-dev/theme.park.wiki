@@ -11,6 +11,7 @@ hotline.css
 dark.css
 plex.css
 space-gray.css
+organizr-dark.css
 ```
 
 **Note: SABnzbd theme must be set to `Glitter`**
