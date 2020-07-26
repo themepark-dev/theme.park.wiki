@@ -12,6 +12,7 @@ dark.css
 plex.css
 space-gray.css
 organizr-dashboard.css
+organizr-dark.css
 ```
 
 ### Organizr
