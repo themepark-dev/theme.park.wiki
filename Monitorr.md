@@ -12,6 +12,7 @@ dark.css
 plex.css
 space-gray.css
 organizr-dashboard.css
+organizr-dark.css
 ```
 
 #### The `organizr-dashboard.css` theme will mess with your Monitorr base theme. And it will hide the settings button. Go to /monitorr/settings.php for settings.  It is created purely for use with "minimum" version of the index.php `https://domain.com/monitorr/index.min.php` for Organizr homepage integration.
