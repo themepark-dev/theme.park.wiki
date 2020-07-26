@@ -35,7 +35,7 @@ Example: `https://gilbn.github.io/theme.park/CSS/themes/sonarr/dark.css`
 
 ## Subfilter method
 
-As  most of these apps doesn't have support for custom CSS you can get around that by using [subfilter](http://nginx.org/en/docs/http/ngx_http_sub_module.html) in Nginx.
+As  most of these apps doesn't have support for custom CSS, exception being [Ombi](https://github.com/gilbN/theme.park/wiki/Ombi), [Monitorr](https://github.com/gilbN/theme.park/wiki/Monitorr) and [Organizr](https://github.com/gilbN/theme.park/wiki/Organizr); You can get around that by using [subfilter](http://nginx.org/en/docs/http/ngx_http_sub_module.html) in Nginx.
 
 **If you don't know how to reverse proxy an application, please read this first. It's a really great article and will help you understand all the pieces!**
 
