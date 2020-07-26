@@ -13,6 +13,7 @@ hotline.css
 plex.css
 dark.css
 space-gray.css
+organizr-dark.css
 ```
 
 ### Screenshots
