@@ -14,6 +14,7 @@ hotline.css
 dark.css
 space-gray.css
 plex.css
+organizr-dark.css
 ```
 
 ### CSP
