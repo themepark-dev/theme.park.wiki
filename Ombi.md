@@ -22,6 +22,7 @@ hotline.css
 dark.css
 plex.css
 space-gray.css
+organizr-dark.css
 ```
 
 ![](https://raw.githubusercontent.com/gilbN/theme.park/master/Screenshots/ombi/ombi.gif)
