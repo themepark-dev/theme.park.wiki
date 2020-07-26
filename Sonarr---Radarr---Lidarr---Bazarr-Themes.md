@@ -14,6 +14,7 @@ hotline.css
 plex.css
 dark.css
 space-gray.css
+organizr-dark.css
 ```
 
 Thank you iFelix18 for doing all the hard work on v2! :)
