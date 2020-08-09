@@ -9,6 +9,7 @@ https://gilbn.github.io/theme.park/CSS/themes/sonarr/XXX.css
 https://gilbn.github.io/theme.park/CSS/themes/radarr/XXX.css
 https://gilbn.github.io/theme.park/CSS/themes/lidarr/XXX.css
 https://gilbn.github.io/theme.park/CSS/themes/bazarr/XXX.css
+https://gilbn.github.io/theme.park/CSS/themes/readarr/XXX.css
 aquamarine.css
 hotline.css
 plex.css
@@ -16,8 +17,6 @@ dark.css
 space-gray.css
 organizr-dark.css
 ```
-
-Thank you iFelix18 for doing all the hard work on v2! :)
 
 ### Screenshots
 
