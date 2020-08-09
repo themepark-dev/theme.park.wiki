@@ -27,6 +27,6 @@ organizr-dark.css
 <img src="https://raw.githubusercontent.com/gilbN/theme.park/master/Screenshots/bazarr/organizr-dark.png"></img>
 <img src="https://raw.githubusercontent.com/gilbN/theme.park/master/Screenshots/bazarr/hotline.png"></img>
 <img src="https://raw.githubusercontent.com/gilbN/theme.park/master/Screenshots/sonarr/aquamarine.jpg"></img>
-<img src="https://raw.githubusercontent.com/gilbN/theme.park/master/Screenshots/readarr/aquamarine.jpg"></img>
+<img src="https://raw.githubusercontent.com/gilbN/theme.park/master/Screenshots/readarr/aquamarine.png"></img>
 <img src="https://raw.githubusercontent.com/gilbN/theme.park/master/Screenshots/readarr/organizr-dark.png"></img>
 </p>
