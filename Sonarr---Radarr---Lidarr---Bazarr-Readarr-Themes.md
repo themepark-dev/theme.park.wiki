@@ -1,6 +1,6 @@
 # Sonarr - Radarr - Lidarr - Bazarr - Readarr Themes
 
-Custom [Sonarr V2 and V3](https://github.com/Sonarr/Sonarr)/[Radarr V1 and V3](https://github.com/Radarr/Radarr)/[Lidarr](https://github.com/Lidarr/Lidarr)/[Bazarr V.9](https://github.com/morpheus65535/bazarr) CSS.
+Custom [Sonarr V2 and V3](https://github.com/Sonarr/Sonarr)/[Radarr V1 and V3](https://github.com/Radarr/Radarr)/[Lidarr](https://github.com/Lidarr/Lidarr)/[Bazarr V.9](https://github.com/morpheus65535/bazarr) and [Readarr](https://github.com/Readarr/Readarr) CSS.
 
 ![](https://raw.githubusercontent.com/gilbN/theme.park/master/Screenshots/orgarr/orgarr.gif)
 
