@@ -10,6 +10,7 @@
   - [Radarr][arr]
   - [Lidarr][arr]
   - [Bazarr][arr]
+  - [Readarr][arr]
   - [Plex][plex]
   - [Jellyfin/Emby][jelly]
   - [Ombi][ombi]
@@ -48,7 +49,7 @@
 [orgaddon]: https://github.com/gilbN/theme.park/tree/master/CSS/addons/organizr/glass
 [radarraddon]: https://github.com/gilbN/theme.park/tree/master/CSS/addons/radarr
 
-[arr]: https://github.com/gilbN/theme.park/wiki/Sonarr---Radarr---Lidarr---Bazarr-Themes
+[arr]: https://github.com/gilbN/theme.park/wiki/Sonarr---Radarr---Lidarr---Bazarr-Readarr-Themes
 [plex]: https://github.com/gilbN/theme.park/wiki/Plex
 [jelly]: https://github.com/gilbN/theme.park/wiki/Jellyfin-Emby
 [ombi]: https://github.com/gilbN/theme.park/wiki/Ombi
