@@ -3,6 +3,7 @@
   - [Radarr][arr]
   - [Lidarr][arr]
   - [Bazarr][arr]
+  - [Readarr][arr]
   - [Plex][plex]
   - [Jellyfin/Emby][jelly]
   - [Ombi][ombi]
@@ -33,7 +34,7 @@
   - [Pi-hole][pihole]
 
 
-[arr]: https://github.com/gilbN/theme.park/wiki/Sonarr---Radarr---Lidarr---Bazarr-Themes
+[arr]: https://github.com/gilbN/theme.park/wiki/Sonarr---Radarr---Lidarr---Bazarr-Readarr-Themes
 [plex]: https://github.com/gilbN/theme.park/wiki/Plex
 [jelly]: https://github.com/gilbN/theme.park/wiki/Jellyfin-Emby
 [ombi]: https://github.com/gilbN/theme.park/wiki/Ombi
