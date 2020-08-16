@@ -48,4 +48,4 @@ If you find a particular colored theme you feel should be added to the repo let 
 
 [https://gradienthunt.com/](https://gradienthunt.com/)
 
-[https://www.gradientmagic.com/browse](https://www.gradientmagic.com/browse)
+[https://www.gradientmagic.com](https://www.gradientmagic.com)
