@@ -39,6 +39,7 @@
   - [Transmission][transmission]
   - [Requestrr][requestrr]
   - [Pi-hole][pihole]
+  -[Adguard][adguard]
 
 
 [home]: https://github.com/gilbN/theme.park
@@ -78,3 +79,4 @@
 [transmission]: https://github.com/gilbN/theme.park/wiki/Transmission
 [requestrr]: https://github.com/gilbN/theme.park/wiki/Requestrr
 [pihole]: https://github.com/gilbN/theme.park/wiki/Pi-hole
+[adguard]: https://github.com/gilbN/theme.park/wiki/Adguard
