@@ -39,7 +39,7 @@
   - [Transmission][transmission]
   - [Requestrr][requestrr]
   - [Pi-hole][pihole]
-  -[Adguard][adguard]
+  - [Adguard][adguard]
 
 
 [home]: https://github.com/gilbN/theme.park
