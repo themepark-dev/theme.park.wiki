@@ -32,6 +32,7 @@
   - [Transmission][transmission]
   - [Requestrr][requestrr]
   - [Pi-hole][pihole]
+  - [Adguard][adguard]
 
 
 [arr]: https://github.com/gilbN/theme.park/wiki/Sonarr---Radarr---Lidarr---Bazarr-Readarr-Themes
@@ -63,3 +64,4 @@
 [transmission]: https://github.com/gilbN/theme.park/wiki/Transmission
 [requestrr]: https://github.com/gilbN/theme.park/wiki/Requestrr
 [pihole]: https://github.com/gilbN/theme.park/wiki/Pi-hole
+[adguard]: https://github.com/gilbN/theme.park/wiki/Adguard
