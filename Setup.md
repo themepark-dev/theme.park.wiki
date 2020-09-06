@@ -90,6 +90,7 @@ Available themes are:
     `plex`
     `dark`
     `space-gray`
+    `organizr-dark`
 
 #### theme-park.conf
 Next create a new file called `theme-park.conf` and add the following code: (Note: It's not really necessary to create the conf file but I think it looks cleaner in the location blocks)
