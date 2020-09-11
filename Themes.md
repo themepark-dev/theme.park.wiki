@@ -33,6 +33,7 @@
   - [Requestrr][requestrr]
   - [Pi-hole][pihole]
   - [Adguard][adguard]
+  - [Gaps][gaps]
 
 
 [arr]: https://github.com/gilbN/theme.park/wiki/Sonarr---Radarr---Lidarr---Bazarr-Readarr-Themes
@@ -65,3 +66,4 @@
 [requestrr]: https://github.com/gilbN/theme.park/wiki/Requestrr
 [pihole]: https://github.com/gilbN/theme.park/wiki/Pi-hole
 [adguard]: https://github.com/gilbN/theme.park/wiki/Adguard
+[gaps]: https://github.com/gilbN/theme.park/wiki/Gaps
