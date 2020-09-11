@@ -40,6 +40,7 @@
   - [Requestrr][requestrr]
   - [Pi-hole][pihole]
   - [Adguard][adguard]
+  - [Gaps][gaps]
 
 
 [home]: https://github.com/gilbN/theme.park
@@ -80,3 +81,4 @@
 [requestrr]: https://github.com/gilbN/theme.park/wiki/Requestrr
 [pihole]: https://github.com/gilbN/theme.park/wiki/Pi-hole
 [adguard]: https://github.com/gilbN/theme.park/wiki/Adguard
+[gaps]: https://github.com/gilbN/theme.park/wiki/Gaps
