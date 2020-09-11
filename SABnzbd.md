@@ -14,7 +14,7 @@ space-gray.css
 organizr-dark.css
 ```
 
-**Note: SABnzbd theme must be set to `Glitter`**
+**Note: SABnzbd theme must be set to `Glitter Default`!**
 
 ### Screenshots
 
