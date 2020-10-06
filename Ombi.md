@@ -14,7 +14,7 @@ E.g.
 ```css
 @import "https://gilbn.github.io/theme.park/CSS/themes/ombi/plex.css";
 ```
-
+![](https://imgur.com/WAPPsgT.png)
 ```
 https://gilbn.github.io/theme.park/CSS/themes/ombi/XXX.css
 aquamarine.css
