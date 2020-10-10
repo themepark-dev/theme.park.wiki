@@ -34,6 +34,8 @@
   - [Pi-hole][pihole]
   - [Adguard][adguard]
   - [Gaps][gaps]
+  - [Bitwarden][bitwarden]
+  - [Duplicacy][duplicacy]
 
 
 [arr]: https://github.com/gilbN/theme.park/wiki/Sonarr---Radarr---Lidarr---Bazarr-Readarr-Themes
@@ -67,3 +69,5 @@
 [pihole]: https://github.com/gilbN/theme.park/wiki/Pi-hole
 [adguard]: https://github.com/gilbN/theme.park/wiki/Adguard
 [gaps]: https://github.com/gilbN/theme.park/wiki/Gaps
+[bitwarden]: https://github.com/gilbN/theme.park/wiki/Bitwarden
+[duplicacy]: https://github.com/gilbN/theme.park/wiki/Duplicacy
