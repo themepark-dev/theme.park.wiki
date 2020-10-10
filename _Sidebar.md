@@ -41,6 +41,8 @@
   - [Pi-hole][pihole]
   - [Adguard][adguard]
   - [Gaps][gaps]
+  - [Bitwarden][bitwarden]
+  - [Duplicacy][duplicacy]
 
 
 [home]: https://github.com/gilbN/theme.park
@@ -82,3 +84,5 @@
 [pihole]: https://github.com/gilbN/theme.park/wiki/Pi-hole
 [adguard]: https://github.com/gilbN/theme.park/wiki/Adguard
 [gaps]: https://github.com/gilbN/theme.park/wiki/Gaps
+[bitwarden]: https://github.com/gilbN/theme.park/wiki/Bitwarden
+[duplicacy]: https://github.com/gilbN/theme.park/wiki/Duplicacy
