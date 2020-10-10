@@ -1,4 +1,4 @@
-# BitwardenThemes
+# Bitwarden Themes
 
 Custom [Bitwarden](https://github.com/bitwarden/server) CSS.
 
