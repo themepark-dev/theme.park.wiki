@@ -37,6 +37,7 @@
   - [Bitwarden][bitwarden]
   - [Duplicacy][duplicacy]
   - [Kitana][kitana]
+  - [Webtools][webtools]
 
 
 [arr]: https://github.com/gilbN/theme.park/wiki/Sonarr---Radarr---Lidarr---Bazarr-Readarr-Themes
@@ -73,3 +74,4 @@
 [bitwarden]: https://github.com/gilbN/theme.park/wiki/Bitwarden
 [duplicacy]: https://github.com/gilbN/theme.park/wiki/Duplicacy
 [kitana]: https://github.com/gilbN/theme.park/wiki/Kitana
+[webtools]: https://github.com/gilbN/theme.park/wiki/Webtools
