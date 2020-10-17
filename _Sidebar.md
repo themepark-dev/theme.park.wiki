@@ -44,6 +44,7 @@
   - [Bitwarden][bitwarden]
   - [Duplicacy][duplicacy]
   - [Kitana][kitana]
+  - [Webtools][webtools]
 
 
 [home]: https://github.com/gilbN/theme.park
@@ -88,3 +89,4 @@
 [bitwarden]: https://github.com/gilbN/theme.park/wiki/Bitwarden
 [duplicacy]: https://github.com/gilbN/theme.park/wiki/Duplicacy
 [kitana]: https://github.com/gilbN/theme.park/wiki/Kitana
+[webtools]: https://github.com/gilbN/theme.park/wiki/Webtools
