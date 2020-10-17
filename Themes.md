@@ -36,6 +36,7 @@
   - [Gaps][gaps]
   - [Bitwarden][bitwarden]
   - [Duplicacy][duplicacy]
+  - [Kitana][kitana]
 
 
 [arr]: https://github.com/gilbN/theme.park/wiki/Sonarr---Radarr---Lidarr---Bazarr-Readarr-Themes
@@ -71,3 +72,4 @@
 [gaps]: https://github.com/gilbN/theme.park/wiki/Gaps
 [bitwarden]: https://github.com/gilbN/theme.park/wiki/Bitwarden
 [duplicacy]: https://github.com/gilbN/theme.park/wiki/Duplicacy
+[kitana]: https://github.com/gilbN/theme.park/wiki/Kitana
