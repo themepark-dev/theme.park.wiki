@@ -38,6 +38,7 @@
   - [Duplicacy][duplicacy]
   - [Kitana][kitana]
   - [Webtools][webtools]
+  - [Resilio-Sync][resilio-sync]
 
 
 [arr]: https://github.com/gilbN/theme.park/wiki/Sonarr---Radarr---Lidarr---Bazarr-Readarr-Themes
@@ -75,3 +76,4 @@
 [duplicacy]: https://github.com/gilbN/theme.park/wiki/Duplicacy
 [kitana]: https://github.com/gilbN/theme.park/wiki/Kitana
 [webtools]: https://github.com/gilbN/theme.park/wiki/Webtools
+[resilio-sync]: https://github.com/gilbN/theme.park/wiki/Resilio-Sync
