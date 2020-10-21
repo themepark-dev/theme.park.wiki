@@ -9,6 +9,8 @@
 <li><a href="#apache">Apache</a></li>
 <li><a href="#caddy">Caddy</a></li>
 <li><a href="#caddy-v2">Caddy V2</a></li>
+<li><a href="https://github.com/traefik/plugin-rewritebody">Traefik</a></li>
+
 
 </ul>
 </li>
