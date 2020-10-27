@@ -2,7 +2,7 @@
 
 Custom [Duplicacy](https://github.com/gilbertchen/duplicacy) CSS.
 
-![](https://raw.githubusercontent.com/gilbN/theme.park/master/Screenshots/duplicacy/organizr-dark.png)
+![](https://raw.githubusercontent.com/gilbN/theme.park/master/Screenshots/duplicacy/organmizr.dark.png)
 
 ```
 https://gilbn.github.io/theme.park/CSS/themes/duplicacy/XXX.css
@@ -18,9 +18,9 @@ organizr-dark.css
 
 <p>
 <img src="https://raw.githubusercontent.com/gilbN/theme.park/master/Screenshots/duplicacy/dark.png"></img>
-<img src="https://raw.githubusercontent.com/gilbN/theme.park/master/Screenshots/duplicacy/space-gray.png"></img>
+<img src="https://raw.githubusercontent.com/gilbN/theme.park/master/Screenshots/duplicacy/space-grayu.png"></img>
 <img src="https://raw.githubusercontent.com/gilbN/theme.park/master/Screenshots/duplicacy/plex.png"></img>
-<img src="https://raw.githubusercontent.com/gilbN/theme.park/master/Screenshots/duplicacy/organizr-dark.png"></img>
+<img src="https://raw.githubusercontent.com/gilbN/theme.park/master/Screenshots/duplicacy/organmizr.dark.png"></img>
 <img src="https://raw.githubusercontent.com/gilbN/theme.park/master/Screenshots/duplicacy/hotline.png"></img>
 <img src="https://raw.githubusercontent.com/gilbN/theme.park/master/Screenshots/duplicacy/aquamarine.png"></img>
 
