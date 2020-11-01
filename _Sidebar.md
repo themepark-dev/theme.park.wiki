@@ -38,7 +38,7 @@
   - [Calibre-web][calibreweb]
   - [Transmission][transmission]
   - [Requestrr][requestrr]
-  - [Pi-hole][pihole] 🛠️
+  - [Pi-hole][pihole] ⚠️
   - [Adguard][adguard]
   - [Gaps][gaps]
   - [Bitwarden][bitwarden]
