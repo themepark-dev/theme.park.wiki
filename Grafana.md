@@ -15,6 +15,10 @@ organizr-dashboard.css
 organizr-dark.css
 ```
 
+### Installation
+Can be installed with reverse-proxy/ Stylus ect. (See wiki) 
+Or use the theme plugin: [https://grafana.com/grafana/plugins/yesoreyeram-boomtheme-panel](https://grafana.com/grafana/plugins/yesoreyeram-boomtheme-panel)
+
 ### Organizr
 
 For panel integration on the Organizr homepage you can use `organizr-dashboard.css`. The theme is an "internal" theme that is meant to be used in an Organizr iframe as the background is set to transparent.
