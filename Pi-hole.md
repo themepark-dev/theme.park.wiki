@@ -17,8 +17,8 @@ plex.css
 organizr-dark.css
 ```
 
-### CSP
-> ⚠️ Because Pi-hole uses CSP it will block any attempts to inject stylesheets.
+### ⚠️ CSP
+> Because Pi-hole uses CSP it will block any attempts to inject stylesheets.
 
 This will add `https://raw.githubusercontent.com` and `https://gilbn.github.io` to the CSP meta tag in the HTML. Allowing you to load the custom css.
 
