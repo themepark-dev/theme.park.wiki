@@ -13,7 +13,8 @@ Aquamarine are the colors from https://heimdall.site that I fell in love with.
 All themes are highly customizable in regards of which radial gradient color combination you want.
 
 
-#### 🛠️ Installation: Themes can be found in the "Theme Marketplace" in Organizr.
+### 🛠️ Installation: 
+Themes can be found in the "Theme Marketplace" in Organizr.
 
 
 ### Screenshots
