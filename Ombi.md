@@ -2,7 +2,7 @@
 
 Custom [Ombi](https://github.com/tidusjar/Ombi) CSS.
 
-**Installation**
+### 🛠️ Installation
 
 Add
 ```css
