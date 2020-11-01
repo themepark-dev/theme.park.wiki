@@ -1,3 +1,6 @@
+🛠️ = Applications that support custom css.
+
+⚠️ = Applications that require special setup. 
 ## Current themes in the repo:
   - [Sonarr][arr]
   - [Radarr][arr]
