@@ -4,7 +4,7 @@ Custom [qBitorrent](https://github.com/qbittorrent/qBittorrent) CSS.
 
 ![](https://raw.githubusercontent.com/gilbN/theme.park/master/Screenshots/qbittorrent/qbittorrent.gif)
 
-### NOTE: 
+### ⚠️ CSP NOTE: 
 As Qbittorrent will block the theme with its content security policy you need to change or remove the CSP header.
 
 Add this in your reverse proxy to remove the headers:
