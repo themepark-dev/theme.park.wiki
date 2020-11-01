@@ -17,7 +17,7 @@ organizr-dark.css
 ### 🛠️ Installation: 
 Add this in the Logarr custom css box:
 ```css
-@import "https://gilbn.github.io/theme.park/CSS/themes/monitorr/THEME_NAME.css";
+@import "https://gilbn.github.io/theme.park/CSS/themes/logarr/THEME_NAME.css";
 ```
 
 ### Screenshots
