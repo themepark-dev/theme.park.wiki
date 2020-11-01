@@ -46,6 +46,7 @@
   - [Kitana][kitana]
   - [Webtools][webtools]
   - [Resilio-Sync][resilio-sync]
+  - [Gitea][gitea]
 
 
 [home]: https://github.com/gilbN/theme.park
@@ -92,3 +93,4 @@
 [kitana]: https://github.com/gilbN/theme.park/wiki/Kitana
 [webtools]: https://github.com/gilbN/theme.park/wiki/Webtools
 [resilio-sync]: https://github.com/gilbN/theme.park/wiki/Resilio-sync
+[gitea]: https://github.com/gilbN/theme.park/wiki/Gitea
