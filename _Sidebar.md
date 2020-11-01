@@ -13,23 +13,23 @@
   - [Readarr][arr]
   - [Plex][plex]
   - [Jellyfin/Emby][jelly]
-  - [Ombi][ombi]
+  - [Ombi][ombi] 🛠️
   - [Tautulli][tautulli]
-  - [Organizr][organizr]
-  - [Grafana][grafana]
+  - [Organizr][organizr] 🛠️
+  - [Grafana][grafana] 🛠️
   - [SABnzbd][sabnzbd]
   - [NZBGet][nzbget]
   - [NZBHydra 2][nzbhydra2]
   - [Deluge][deluge]
-  - [qBittorrent][qbit]
+  - [qBittorrent][qbit] 🛠️
   - [Guacamole][guacamole]
   - [ruTorrent][rutorrent]
   - [Netdata][netdata]
   - [Jackett][jackett]
   - [html5speedtest][html5speedtest]
-  - [Filebrowser][filebrowser]
-  - [Monitorr][monitorr]
-  - [Logarr][logarr]
+  - [Filebrowser][filebrowser] 🛠️
+  - [Monitorr][monitorr] 🛠️
+  - [Logarr][logarr] 🛠️
   - [PLPP][plpp]
   - [Synclounge][synclounge]
   - [The Lounge][thelounge]
@@ -38,7 +38,7 @@
   - [Calibre-web][calibreweb]
   - [Transmission][transmission]
   - [Requestrr][requestrr]
-  - [Pi-hole][pihole]
+  - [Pi-hole][pihole] 🛠️
   - [Adguard][adguard]
   - [Gaps][gaps]
   - [Bitwarden][bitwarden]
@@ -46,7 +46,7 @@
   - [Kitana][kitana]
   - [Webtools][webtools]
   - [Resilio-Sync][resilio-sync]
-  - [Gitea][gitea]
+  - [Gitea][gitea] 🛠️
 
 
 [home]: https://github.com/gilbN/theme.park
