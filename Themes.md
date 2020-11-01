@@ -14,7 +14,7 @@
   - [NZBGet][nzbget]
   - [NZBHydra 2][nzbhydra2]
   - [Deluge][deluge]
-  - [qBittorrent][qbit] 🛠️
+  - [qBittorrent][qbit] ⚠️
   - [Guacamole][guacamole]
   - [ruTorrent][rutorrent]
   - [Netdata][netdata]
@@ -31,7 +31,7 @@
   - [Calibre-web][calibreweb]
   - [Transmission][transmission]
   - [Requestrr][requestrr]
-  - [Pi-hole][pihole] 🛠️
+  - [Pi-hole][pihole] ⚠️
   - [Adguard][adguard]
   - [Gaps][gaps]
   - [Bitwarden][bitwarden]
