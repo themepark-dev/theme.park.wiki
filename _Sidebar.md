@@ -21,7 +21,7 @@
   - [NZBGet][nzbget]
   - [NZBHydra 2][nzbhydra2]
   - [Deluge][deluge]
-  - [qBittorrent][qbit] 🛠️
+  - [qBittorrent][qbit] ⚠️
   - [Guacamole][guacamole]
   - [ruTorrent][rutorrent]
   - [Netdata][netdata]
