@@ -13,7 +13,7 @@ dark.css
 space-gray.css
 organizr-dark.css
 ```
-### Installation
+### 🛠️ Installation
 (If you want to add the theme with subfilter ect, click here: [https://github.com/gilbN/theme.park/wiki/Setup#methods](https://github.com/gilbN/theme.park/wiki/Setup#methods)
 
 The theme is built on top of the `Gitea` theme, so make sure that is selected in user settings.
