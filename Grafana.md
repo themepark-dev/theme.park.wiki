@@ -15,7 +15,7 @@ organizr-dashboard.css
 organizr-dark.css
 ```
 
-### Installation
+### 🛠️ Installation
 Can be installed with reverse-proxy/ Stylus ect. (See wiki) 
 Or use the theme plugin: [https://grafana.com/grafana/plugins/yesoreyeram-boomtheme-panel](https://grafana.com/grafana/plugins/yesoreyeram-boomtheme-panel)
 
