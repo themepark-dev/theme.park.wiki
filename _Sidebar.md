@@ -1,4 +1,7 @@
 # Wiki
+🛠️ = Applications that support custom css.
+
+⚠️ = Applications that require special setup.
 * [Home][home]
 * [Setup][techdocs]
 * [Create your own themes][ownthemes]
