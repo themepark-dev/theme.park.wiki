@@ -1,12 +1,12 @@
-Add a 4K logo to your Radarr css. 
+Adds a 4K logo to your Radarr css. 
 
 ### Desktop
-![](desktop.png)
-![](v3-desktop.png)
+![](https://raw.githubusercontent.com/gilbN/theme.park/master/CSS/addons/radarr/desktop.png)
+![](https://raw.githubusercontent.com/gilbN/theme.park/master/CSS/addons/radarr/v3-desktop.png)
 
 ### Mobile
-![](mobile.png)
-![](v3-mobile.png)
+![](https://raw.githubusercontent.com/gilbN/theme.park/master/CSS/addons/radarr/mobile.png)
+![](https://raw.githubusercontent.com/gilbN/theme.park/master/CSS/addons/radarr/v3-mobile.png)
 
 
 ## Setup
