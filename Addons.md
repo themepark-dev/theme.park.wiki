@@ -1,7 +1,7 @@
 # CSS Addons
 
-## [Organizr](https://github.com/gilbN/theme.park/tree/master/CSS/addons/organizr/)
+## [[Organizr glass addon|Organizr glass addon]]
 
-## [Radarr](https://github.com/gilbN/theme.park/tree/master/CSS/addons/radarr)
+## [[Radarr 4k logo|Radarr 4k logo]]
 
-## [Sonarr](https://github.com/gilbN/theme.park/tree/master/CSS/addons/sonarr)
+## [[Sonarr 4K logo|Sonarr 4K logo]]
