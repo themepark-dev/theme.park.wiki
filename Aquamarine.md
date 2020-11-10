@@ -1,0 +1,15 @@
+<p align="center">
+
+<img src="https://raw.githubusercontent.com/gilbN/theme.park/master/Screenshots/aquamarine_banner.png"/>
+<p align="center">
+    <a href="https://raw.githubusercontent.com/gilbN/theme.park/master/Screenshots/sonarr/aquamarine.jpg" rel="noopener"><img src="https://raw.githubusercontent.com/gilbN/theme.park/master/Screenshots/sonarr/aquamarine.jpg" alt="Screen Shot 1" width="49.15%" /></a>
+    <a href="https://raw.githubusercontent.com/gilbN/theme.park/master/Screenshots/radarr/aquamarine.png" rel="noopener"><img src="https://raw.githubusercontent.com/gilbN/theme.park/master/Screenshots/radarr/aquamarine.png" alt="Screen Shot 2" width="49.15%" /></a>
+    <a href="https://raw.githubusercontent.com/gilbN/theme.park/master/Screenshots/lidarr/aquamarine.png" rel="noopener"><img src="https://raw.githubusercontent.com/gilbN/theme.park/master/Screenshots/lidarr/aquamarine.png" alt="Screen Shot 3" width="49.15%" /></a>
+    <a href="https://raw.githubusercontent.com/gilbN/theme.park/master/Screenshots/bazarr/aquamarine.png" rel="noopener"><img src="https://raw.githubusercontent.com/gilbN/theme.park/master/Screenshots/bazarr/aquamarine.png" alt="Screen Shot 4" width="49.15%" /></a>
+    <a href="https://raw.githubusercontent.com/gilbN/theme.park/master/Screenshots/ombi/aquamarine.png" rel="noopener"><img src="https://raw.githubusercontent.com/gilbN/theme.park/master/Screenshots/ombi/aquamarine.png" alt="Screen Shot 4" width="49.15%" /></a>
+    <a href="https://raw.githubusercontent.com/gilbN/theme.park/master/Screenshots/gitea/aquamarine.png" rel="noopener"><img src="https://raw.githubusercontent.com/gilbN/theme.park/master/Screenshots/gitea/aquamarine.png" alt="Screen Shot 4" width="49.15%" /></a>
+    <a href="https://raw.githubusercontent.com/gilbN/theme.park/master/Screenshots/nzbget/aquamarine.png" rel="noopener"><img src="https://raw.githubusercontent.com/gilbN/theme.park/master/Screenshots/nzbget/aquamarine.png" alt="Screen Shot 4" width="49.15%" /></a>
+    <a href="https://raw.githubusercontent.com/gilbN/theme.park/master/Screenshots/deluge/aquamarine.png" rel="noopener"><img src="https://raw.githubusercontent.com/gilbN/theme.park/master/Screenshots/deluge/aquamarine.png" alt="Screen Shot 4" width="49.15%" /></a>
+    <a href="https://raw.githubusercontent.com/gilbN/theme.park/master/Screenshots/plex/aquamarine.png" rel="noopener"><img src="https://raw.githubusercontent.com/gilbN/theme.park/master/Screenshots/plex/aquamarine.png" alt="Screen Shot 4" width="49.15%" /></a>
+    <a href="https://raw.githubusercontent.com/gilbN/theme.park/master/Screenshots/duplicacy/aquamarine.png" rel="noopener"><img src="https://raw.githubusercontent.com/gilbN/theme.park/master/Screenshots/duplicacy/aquamarine.png" alt="Screen Shot 4" width="49.15%" /></a>
+</p>
