@@ -26,6 +26,6 @@ organizr-dark.css
 <img src="https://raw.githubusercontent.com/gilbN/theme.park/master/Screenshots/jellyfin/dark.png"></img>
 <img src="https://raw.githubusercontent.com/gilbN/theme.park/master/Screenshots/jellyfin/space-gray.png"></img>
 <img src="https://raw.githubusercontent.com/gilbN/theme.park/master/Screenshots/jellyfin/plex.jpg"></img>
-<img src="https://raw.githubusercontent.com/gilbN/theme.park/master/Screenshots/jellyfin/hotline.png"></img>
+<img src="https://raw.githubusercontent.com/gilbN/theme.park/master/Screenshots/jellyfin/hotline.jpg"></img>
 <img src="https://raw.githubusercontent.com/gilbN/theme.park/master/Screenshots/jellyfin/aquamarine.png"></img>
 </p>
