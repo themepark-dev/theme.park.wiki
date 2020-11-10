@@ -16,6 +16,11 @@ organizr-dark.css
 
 **Note: SABnzbd theme must be set to `Glitter Default`!**
 
+## Installation
+
+### [[Setup|Setup]]
+
+
 ### Screenshots
 
 <p>
