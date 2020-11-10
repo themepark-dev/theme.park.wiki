@@ -6,8 +6,9 @@
 * [Setup][techdocs]
 * [Create your own themes][ownthemes]
 * [Addons][addons]
-  - [Organizr Glass][orgaddon]
-  - [Radarr 4K][radarraddon]
+  - [Organizr Glass][orgglass]
+  - [Radarr 4K logo][radarr4k]
+  - [Sonarr 4K logo][sonarr4k]
 * [Themes][themes]
   - [Sonarr][arr]
   - [Radarr][arr]
@@ -56,9 +57,10 @@
 [techdocs]: https://github.com/gilbN/theme.park/wiki/Setup
 [ownthemes]: https://github.com/gilbN/theme.park/wiki/Creating-your-own-themes
 [themes]: https://github.com/gilbN/theme.park/wiki/Themes
-[addons]: https://github.com/gilbN/theme.park/tree/master/CSS/addons
-[orgaddon]: https://github.com/gilbN/theme.park/tree/master/CSS/addons/organizr/glass
-[radarraddon]: https://github.com/gilbN/theme.park/tree/master/CSS/addons/radarr
+[addons]: https://github.com/gilbN/theme.park/wiki/Addons
+[orgglass]: https://github.com/gilbN/theme.park/wiki/Organizr-glass-addon
+[radarr4k]: https://github.com/gilbN/theme.park/wiki/Radarr-4K-logo
+[sonarr4k]: https://github.com/gilbN/theme.park/wiki/Sonarr-4K-logo
 
 [arr]: https://github.com/gilbN/theme.park/wiki/Sonarr---Radarr---Lidarr---Bazarr-Readarr-Themes
 [plex]: https://github.com/gilbN/theme.park/wiki/Plex
