@@ -15,6 +15,10 @@ organizr-dashboard.css
 organizr-dark.css
 ```
 
+## Installation
+
+### [[Setup|Setup]]
+
 #### The `organizr-dashboard.css` theme is an "internal" theme that is meant to be used in an Organizr iframe as the background is set to transparent. [The theme can be used to integrate Netadata on the Organizr Homepage](https://technicalramblings.com/blog/spice-up-your-homepage/)
 
 ### Screenshots
