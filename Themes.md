@@ -1,7 +1,4 @@
-⚙️ = Applications that support custom css.
-
-⚠️ = Applications that require special setup. 
-# [Themes](https://github.com/gilbN/theme.park/wiki/Themes)
+# Themes
 
 <img src="https://raw.githubusercontent.com/gilbN/theme.park/master/Screenshots/organizr_dark_banner.png" width="400px" />
 <img src="https://raw.githubusercontent.com/gilbN/theme.park/master/Screenshots/aquamarine_banner.png" width="400px" />
@@ -11,6 +8,8 @@
 <img src="https://raw.githubusercontent.com/gilbN/theme.park/master/Screenshots/plex_banner.png" width="400px" />
 
 ### Current themes available
+⚙️ = Applications that support custom css.\
+⚠️ = Applications that require special setup. 
 | | | |||
 |------------------------|----------------------------------|--------------------------------|------------------------------|------------------------------|
 | [Sonarr][arr]          | [qBittorrent][qbit] ⚠️            | [Gitea][gitea] ⚙️               | [Transmission][transmission] | [Bitwarden][bitwarden]      |
