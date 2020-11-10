@@ -17,6 +17,10 @@ space-gray.css
 organizr-dark.css
 ```
 
+## Installation
+
+### [[Setup|Setup]]
+
 ### Screenshots
 <p>
 <img src="https://raw.githubusercontent.com/gilbN/theme.park/master/Screenshots/rutorrent/dark.png"></img>
