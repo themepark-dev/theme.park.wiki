@@ -1,5 +1,3 @@
-# Radarr 4K logo
-
 Add a 4K logo to your Radarr css. 
 
 ### Desktop
