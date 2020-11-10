@@ -14,6 +14,9 @@ plex.css
 space-gray.css
 organizr-dark.css
 ```
+## ⚙️ Installation
+
+### [[Setup|Setup]]
 
 ### Screenshots
 <p>
