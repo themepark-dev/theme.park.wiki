@@ -1,4 +1,3 @@
-![](https://raw.githubusercontent.com/causefx/Organizr/v2-master/plugins/images/organizr/logo-wide.png)
 ## Installation
 
 * [Full](https://github.com/gilbN/theme.park/tree/master/CSS/addons/organizr/glass#Full)
