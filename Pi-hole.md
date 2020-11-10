@@ -33,7 +33,9 @@ sub_filter
 </head>';
 sub_filter_once on;
 ```
+## ⚙️ Installation
 
+### [[Setup|Setup]]
 
 ### Screenshots
 
