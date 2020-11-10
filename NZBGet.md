@@ -14,6 +14,10 @@ space-gray.css
 organizr-dark.css
 ```
 
+## Installation
+
+### [[Setup|Setup]]
+
 Thank you [ydkmlt84](https://github.com/ydkmlt84) for making the job easier :)
 
 ### Screenshots
