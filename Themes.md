@@ -1,48 +1,27 @@
 ⚙️ = Applications that support custom css.
 
 ⚠️ = Applications that require special setup. 
-## Current themes available:
-  - [Sonarr][arr]
-  - [Radarr][arr]
-  - [Lidarr][arr]
-  - [Bazarr][arr]
-  - [Readarr][arr]
-  - [Plex][plex]
-  - [Jellyfin/Emby][jelly]
-  - [Ombi][ombi] ⚙️
-  - [Tautulli][tautulli]
-  - [Organizr][organizr] ⚙️
-  - [Grafana][grafana] ⚙️
-  - [SABnzbd][sabnzbd]
-  - [NZBGet][nzbget]
-  - [NZBHydra 2][nzbhydra2]
-  - [Deluge][deluge]
-  - [qBittorrent][qbit] ⚠️
-  - [Guacamole][guacamole]
-  - [ruTorrent][rutorrent]
-  - [Netdata][netdata]
-  - [Jackett][jackett]
-  - [html5speedtest][html5speedtest]
-  - [Filebrowser][filebrowser] ⚙️
-  - [Monitorr][monitorr] ⚙️
-  - [Logarr][logarr] ⚙️
-  - [PLPP][plpp]
-  - [Synclounge][synclounge]
-  - [The Lounge][thelounge]
-  - [Portainer][portainer]
-  - [Lazylibrarian][lazylibrarian]
-  - [Calibre-web][calibreweb]
-  - [Transmission][transmission]
-  - [Requestrr][requestrr]
-  - [Pi-hole][pihole] ⚠️
-  - [Adguard][adguard]
-  - [Gaps][gaps]
-  - [Bitwarden][bitwarden]
-  - [Duplicacy][duplicacy]
-  - [Kitana][kitana]
-  - [Webtools][webtools]
-  - [Resilio-Sync][resilio-sync]
-  - [Gitea][gitea] ⚙️
+# [Themes](https://github.com/gilbN/theme.park/wiki/Themes)
+
+<img src="https://raw.githubusercontent.com/gilbN/theme.park/master/Screenshots/organizr_dark_banner.png" width="600px" />
+<img src="https://raw.githubusercontent.com/gilbN/theme.park/master/Screenshots/aquamarine_banner.png" width="600px" />
+<img src="https://raw.githubusercontent.com/gilbN/theme.park/master/Screenshots/hotline_banner.png" width="600px" />
+<img src="https://raw.githubusercontent.com/gilbN/theme.park/master/Screenshots/spacegray_banner.png" width="600px" />
+<img src="https://raw.githubusercontent.com/gilbN/theme.park/master/Screenshots/dark_banner.png" width="600px" />
+<img src="https://raw.githubusercontent.com/gilbN/theme.park/master/Screenshots/plex_banner.png" width="600px" />
+
+### Current themes available
+| | | |||
+|------------------------|----------------------------------|--------------------------------|------------------------------|------------------------------|
+| [Sonarr][arr]          | [qBittorrent][qbit] ⚠️            | [Gitea][gitea] ⚙️               | [Transmission][transmission] | [Bitwarden][bitwarden]      |
+| [Radarr][arr]          | [Guacamole][guacamole]           | [The Lounge][thelounge]        | [Requestrr][requestrr]       | [Duplicacy][duplicacy]       |
+| [Lidarr][arr]          | [ruTorrent][rutorrent]           | [Portainer][portainer]         | [Pi-hole][pihole] ⚠️          | [Kitana][kitana]             |
+| [Bazarr][arr]          | [Netdata][netdata]               | [Lazylibrarian][lazylibrarian] | [Adguard][adguard]           | [Webtools][webtools]         |
+| [Readarr][arr]         | [Jackett][jackett]               | [Calibre-web][calibreweb]      | [Gaps][gaps]                 | [Resilio-Sync][resilio-sync] |
+| [Plex][plex]           | [html5speedtest][html5speedtest] | [Monitorr][monitorr] ⚙️         | [PLPP][plpp]                 | [NZBHydra 2][nzbhydra2]      |
+| [Jellyfin/Emby][jelly] | [Filebrowser][filebrowser] ⚙️     | [Logarr][logarr] ⚙️             | [Synclounge][synclounge]     | [Deluge][deluge]             |
+| [Ombi][ombi] ⚙️         | [NZBGet][nzbget]                 | [SABnzbd][sabnzbd]             | [Grafana][grafana] ⚙️         | [Organizr][organizr] ⚙️       |
+| [Tautulli][tautulli]   |                                  |                                |                              |                              |
 
 [arr]: https://github.com/gilbN/theme.park/wiki/Sonarr---Radarr---Lidarr---Bazarr-Readarr-Themes
 [plex]: https://github.com/gilbN/theme.park/wiki/Plex
