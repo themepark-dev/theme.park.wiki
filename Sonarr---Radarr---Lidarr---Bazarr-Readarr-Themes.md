@@ -26,7 +26,7 @@ organizr-dark.css
 ### Screenshots
 
 <p>
-<img src="https://raw.githubusercontent.com/gilbN/theme.park/master/Screenshots/sonarr/dark.jpg"></img>
+<img src="https://raw.githubusercontent.com/gilbN/theme.park/master/Screenshots/sonarr/dark.png"></img>
 <img src="https://raw.githubusercontent.com/gilbN/theme.park/master/Screenshots/radarr/space-gray.png"></img>
 <img src="https://raw.githubusercontent.com/gilbN/theme.park/master/Screenshots/lidarr/plex.jpg"></img>
 <img src="https://raw.githubusercontent.com/gilbN/theme.park/master/Screenshots/bazarr/organizr-dark.png"></img>
