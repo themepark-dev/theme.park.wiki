@@ -6,7 +6,7 @@
 <ul>
 <li><a href="#nginx">Nginx</a></li>
 <ul>
-<li><a href="#nginx-variable">Nginx Variable (Recommended for easy switching) 🔥</a></li>
+<li><a href="#nginx-variable">Nginx Variable (Recommended for easy switching) ⭐</a></li>
 <li><a href="#nginx-proxy-manager">Nginx Proxy Manager</a></li>
 </ul>
 <li><a href="#apache">Apache</a></li>
