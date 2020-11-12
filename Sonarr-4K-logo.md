@@ -1,13 +1,12 @@
 Add a 4K logo to your Sonarr css. 
-
-### Desktop
-![](https://raw.githubusercontent.com/gilbN/theme.park/master/CSS/addons/sonarr/desktop.png)
-![](https://raw.githubusercontent.com/gilbN/theme.park/master/CSS/addons/sonarr/v3-desktop.png)
-
-### Mobile
-![](https://raw.githubusercontent.com/gilbN/theme.park/master/CSS/addons/sonarr/mobile.png)
-![](https://raw.githubusercontent.com/gilbN/theme.park/master/CSS/addons/sonarr/v3-mobile.png)
-
+<p>
+<a href="https://raw.githubusercontent.com/gilbN/theme.park/master/CSS/addons/sonarr/desktop.png" rel="noopener"><img src="https://raw.githubusercontent.com/gilbN/theme.park/master/CSS/addons/sonarr/desktop.png" alt="Screen Shot 1" width="33%" /></a>
+<a href="https://raw.githubusercontent.com/gilbN/theme.park/master/CSS/addons/sonarr/v3-desktop.png" rel="noopener"><img src="https://raw.githubusercontent.com/gilbN/theme.park/master/CSS/addons/sonarr/v3-desktop.png" alt="Screen Shot 2" width="33%" /></a>
+</p>
+<p>
+<a href="https://raw.githubusercontent.com/gilbN/theme.park/master/CSS/addons/sonarr/mobile.png" rel="noopener"><img src="https://raw.githubusercontent.com/gilbN/theme.park/master/CSS/addons/sonarr/mobile.png" alt="Screen Shot 1" width="33%" /></a>
+<a href="https://raw.githubusercontent.com/gilbN/theme.park/master/CSS/addons/sonarr/v3-mobile.png" rel="noopener"><img src="https://raw.githubusercontent.com/gilbN/theme.park/master/CSS/addons/sonarr/v3-mobile.png" alt="Screen Shot 2" width="33%" /></a>
+</p>
 
 ## Setup
 
