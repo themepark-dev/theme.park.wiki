@@ -1,3 +1,12 @@
+<h1 align="center">Organizr Glass</h1>
+
+<p align="center">
+    <a href="https://raw.githubusercontent.com/gilbN/theme.park/master/CSS/addons/organizr/glass/screenshots/login.png" rel="noopener"><img src="https://raw.githubusercontent.com/gilbN/theme.park/master/CSS/addons/organizr/glass/screenshots/login.png" alt="Screen Shot 1" width="49.15%" /></a>
+    <a href="https://raw.githubusercontent.com/gilbN/theme.park/master/CSS/addons/organizr/glass/screenshots/lockscreen.png" rel="noopener"><img src="https://raw.githubusercontent.com/gilbN/theme.park/master/CSS/addons/organizr/glass/screenshots/lockscreen.png" alt="Screen Shot 2" width="49.15%" /></a>
+    <a href="https://raw.githubusercontent.com/gilbN/theme.park/master/CSS/addons/organizr/glass/screenshots/homepage.jpg" rel="noopener"><img src="https://raw.githubusercontent.com/gilbN/theme.park/master/CSS/addons/organizr/glass/screenshots/homepage.jpg" alt="Screen Shot 3" width="49.15%" /></a>
+    <a href="https://raw.githubusercontent.com/gilbN/theme.park/master/CSS/addons/organizr/glass/screenshots/settings.jpg" rel="noopener"><img src="https://raw.githubusercontent.com/gilbN/theme.park/master/CSS/addons/organizr/glass/screenshots/settings.jpg" alt="Screen Shot 4" width="49.15%" /></a>
+</p>
+
 ## Installation
 
 * [Full](https://github.com/gilbN/theme.park/tree/master/CSS/addons/organizr/glass#Full)
@@ -101,10 +110,3 @@ You can change the blur background color by adding the variables above. The defa
     --div-background-color-35: rgba(255, 255, 255, 0.35);
 }
 ```
-
-# Screenshots
-
-![](https://raw.githubusercontent.com/gilbN/theme.park/master/CSS/addons/organizr/glass/screenshots/login.png)
-![](https://raw.githubusercontent.com/gilbN/theme.park/master/CSS/addons/organizr/glass/screenshots/lockscreen.png)
-![](https://raw.githubusercontent.com/gilbN/theme.park/master/CSS/addons/organizr/glass/screenshots/homepage.jpg)
-![](https://raw.githubusercontent.com/gilbN/theme.park/master/CSS/addons/organizr/glass/screenshots/settings.jpg)
