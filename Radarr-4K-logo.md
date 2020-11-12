@@ -1,13 +1,12 @@
 Adds a 4K logo to your Radarr css. 
-
-### Desktop
-![](https://raw.githubusercontent.com/gilbN/theme.park/master/CSS/addons/radarr/desktop.png)
-![](https://raw.githubusercontent.com/gilbN/theme.park/master/CSS/addons/radarr/v3-desktop.png)
-
-### Mobile
-![](https://raw.githubusercontent.com/gilbN/theme.park/master/CSS/addons/radarr/mobile.png)
-![](https://raw.githubusercontent.com/gilbN/theme.park/master/CSS/addons/radarr/v3-mobile.png)
-
+<p>
+<a href="https://raw.githubusercontent.com/gilbN/theme.park/master/CSS/addons/radarr/desktop.png" rel="noopener"><img src="https://raw.githubusercontent.com/gilbN/theme.park/master/CSS/addons/radarr/desktop.png" alt="Screen Shot 1" width="33%" /></a>
+<a href="https://raw.githubusercontent.com/gilbN/theme.park/master/CSS/addons/radarr/v3-desktop.png" rel="noopener"><img src="https://raw.githubusercontent.com/gilbN/theme.park/master/CSS/addons/radarr/v3-desktop.png" alt="Screen Shot 2" width="33%" /></a>
+</p>
+<p>
+<a href="https://raw.githubusercontent.com/gilbN/theme.park/master/CSS/addons/radarr/mobile.png" rel="noopener"><img src="https://raw.githubusercontent.com/gilbN/theme.park/master/CSS/addons/radarr/mobile.png" alt="Screen Shot 1" width="33%" /></a>
+<a href="https://raw.githubusercontent.com/gilbN/theme.park/master/CSS/addons/radarr/v3-mobile.png" rel="noopener"><img src="https://raw.githubusercontent.com/gilbN/theme.park/master/CSS/addons/radarr/v3-mobile.png" alt="Screen Shot 2" width="33%" /></a>
+</p>
 
 ## Setup
 
