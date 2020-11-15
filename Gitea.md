@@ -37,18 +37,29 @@ Restart Gitea and you should now see the theme being loaded.
 
 ### Screenshots
 
-<p>
+
 <p align="center"> Dark Theme </p>
+
 <a href="https://raw.githubusercontent.com/gilbN/theme.park/master/Screenshots/gitea/dark.png"><img src="https://raw.githubusercontent.com/gilbN/theme.park/master/Screenshots/gitea/dark.png"></img>
+
 <p align="center"> Space Gray Theme </p>
+
 <a href="https://raw.githubusercontent.com/gilbN/theme.park/master/Screenshots/gitea/space-gray.png"><img src="https://raw.githubusercontent.com/gilbN/theme.park/master/Screenshots/gitea/space-gray.png"></img>
+
 <p align="center"> Plex Theme </p>
+
 <a href="https://raw.githubusercontent.com/gilbN/theme.park/master/Screenshots/gitea/plex.png"><img src="https://raw.githubusercontent.com/gilbN/theme.park/master/Screenshots/gitea/plex.png"></img>
+
 <p align="center"> Organizr Dark Theme </p>
+
 <a href="https://raw.githubusercontent.com/gilbN/theme.park/master/Screenshots/gitea/organizr-dark.png"><img src="https://raw.githubusercontent.com/gilbN/theme.park/master/Screenshots/gitea/organizr-dark.png"></img>
+
 <p align="center"> Hotline Theme </p>
+
 <a href="https://raw.githubusercontent.com/gilbN/theme.park/master/Screenshots/gitea/hotline.png"><img src="https://raw.githubusercontent.com/gilbN/theme.park/master/Screenshots/gitea/hotline.png"></img>
+
 <p align="center"> Aquamarine Theme </p>
+
 <a href="https://raw.githubusercontent.com/gilbN/theme.park/master/Screenshots/gitea/aquamarine.png"><img src="https://raw.githubusercontent.com/gilbN/theme.park/master/Screenshots/gitea/aquamarine.png"></img>
 
-</p>
+
