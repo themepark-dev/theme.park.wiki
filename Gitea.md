@@ -1,6 +1,7 @@
 <h1> <img src="https://raw.githubusercontent.com/go-gitea/gitea/master/public/img/gitea-192.png" alt="logo" width="30" height="30"> Gitea Themes</h1>
 
 Custom [Gitea](https://github.com/go-gitea/gitea) CSS.
+
 Tested on `Version: 1.13.0+rc2`
 
 ![](https://raw.githubusercontent.com/gilbN/theme.park/master/Screenshots/gitea/organizr-dark.png)
