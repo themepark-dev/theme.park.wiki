@@ -6,7 +6,7 @@ Tested on `Version: 1.13.0+rc2`
 
 <p align="center"> Organizr Dark Theme </p>
 
-![Organizr Dark Theme](https://raw.githubusercontent.com/gilbN/theme.park/master/Screenshots/gitea/organizr-dark.png)
+<a href="https://raw.githubusercontent.com/gilbN/theme.park/master/Screenshots/gitea/organizr-dark.png"><img src="https://raw.githubusercontent.com/gilbN/theme.park/master/Screenshots/gitea/organizr-dark.png"></img>
 
 
 ```
