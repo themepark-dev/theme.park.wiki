@@ -4,7 +4,10 @@ Custom [Gitea](https://github.com/go-gitea/gitea) CSS.
 
 Tested on `Version: 1.13.0+rc2`
 
-![](https://raw.githubusercontent.com/gilbN/theme.park/master/Screenshots/gitea/organizr-dark.png)
+<p align="center"> Organizr Dark Theme </p>
+
+![Organizr Dark Theme](https://raw.githubusercontent.com/gilbN/theme.park/master/Screenshots/gitea/organizr-dark.png)
+
 
 ```
 https://gilbn.github.io/theme.park/CSS/themes/gitea/XXX.css
@@ -35,11 +38,17 @@ Restart Gitea and you should now see the theme being loaded.
 ### Screenshots
 
 <p>
+<p align="center"> Dark Theme </p>
 <img src="https://raw.githubusercontent.com/gilbN/theme.park/master/Screenshots/gitea/dark.png"></img>
+<p align="center"> Space Gray Theme </p>
 <img src="https://raw.githubusercontent.com/gilbN/theme.park/master/Screenshots/gitea/space-gray.png"></img>
+<p align="center"> Plex Theme </p>
 <img src="https://raw.githubusercontent.com/gilbN/theme.park/master/Screenshots/gitea/plex.png"></img>
+<p align="center"> Organizr Dark Theme </p>
 <img src="https://raw.githubusercontent.com/gilbN/theme.park/master/Screenshots/gitea/organizr-dark.png"></img>
+<p align="center"> Hotline Theme </p>
 <img src="https://raw.githubusercontent.com/gilbN/theme.park/master/Screenshots/gitea/hotline.png"></img>
+<p align="center"> Aquamarine Theme </p>
 <img src="https://raw.githubusercontent.com/gilbN/theme.park/master/Screenshots/gitea/aquamarine.png"></img>
 
 </p>
