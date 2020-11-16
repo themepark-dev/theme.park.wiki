@@ -16,7 +16,7 @@
 | [Lidarr][lidarr]          | [ruTorrent][rutorrent]           | [Portainer][portainer]         | [Pi-hole][pihole] ⚠️          | [Kitana][kitana]             |
 | [Bazarr][bazarr]          | [Netdata][netdata]               | [Lazylibrarian][lazylibrarian] | [Adguard][adguard]           | [Webtools][webtools]         |
 | [Readarr][readarr]         | [Jackett][jackett]               | [Calibre-web][calibreweb]      | [Gaps][gaps]                 | [Resilio-Sync][resilio-sync] |
-| [Plex][plex]           | [html5speedtest][html5speedtest] | [Monitorr][monitorr] ⚙️         | [PLPP][plpp]                 | [NZBHydra 2][nzbhydra2]      |
+| [Plex][plex]           | [Librespee][html5speedtest] | [Monitorr][monitorr] ⚙️         | [PLPP][plpp]                 | [NZBHydra 2][nzbhydra2]      |
 | [Jellyfin/Emby][jelly] | [Filebrowser][filebrowser] ⚙️     | [Logarr][logarr] ⚙️             | [Synclounge][synclounge]     | [Deluge][deluge]             |
 | [Ombi][ombi] ⚙️         | [NZBGet][nzbget]                 | [SABnzbd][sabnzbd]             | [Grafana][grafana] ⚙️         | [Organizr][organizr] ⚙️       |
 | [Tautulli][tautulli]   |                                  |                                |                              |                              |
@@ -41,7 +41,7 @@
 [rutorrent]: https://github.com/gilbN/theme.park/wiki/ruTorrent
 [netdata]: https://github.com/gilbN/theme.park/wiki/Netdata
 [jackett]: https://github.com/gilbN/theme.park/wiki/Jackett
-[html5speedtest]: https://github.com/gilbN/theme.park/wiki/html5speedtest
+[html5speedtest]: https://github.com/gilbN/theme.park/wiki/Librespeed
 [filebrowser]: https://github.com/gilbN/theme.park/wiki/Filebrowser
 [monitorr]: https://github.com/gilbN/theme.park/wiki/Monitorr
 [logarr]: https://github.com/gilbN/theme.park/wiki/Logarr
