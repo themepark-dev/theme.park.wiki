@@ -1,4 +1,4 @@
-# HTML5 Speedtest Themes
+# Librespeed Themes
 
 Custom [HTML5 Speedtest](https://github.com/adolfintel/speedtest) CSS.
 
