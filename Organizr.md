@@ -1,6 +1,6 @@
 <h1 align="center"> <img src="https://raw.githubusercontent.com/causefx/Organizr/v2-master/plugins/images/organizr/logo.png" alt="logo" width="30" height="30"> Organizr</h1>
 
-### [Click here for the Glass Addon](https://github.com/gilbN/theme.park/tree/master/CSS/addons/organizr/glass)
+### [Click here for the Glass Addon](https://github.com/gilbN/theme.park/wiki/Organizr-glass-addon)
 Custom [Organizr](https://github.com/causefx/Organizr/) themes.
 <p align="center">
     <img src="https://raw.githubusercontent.com/gilbN/theme.park/master/Screenshots/organizr-themes/organizr-hotline-theme2.png" alt="Screen Shot 1" width="49.15%" />
