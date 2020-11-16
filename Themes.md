@@ -11,21 +11,21 @@
 ⚠️ = Applications that require special setup. 
 | | | |||
 |------------------------|----------------------------------|--------------------------------|------------------------------|------------------------------|
-| [Sonarr][arr]          | [qBittorrent][qbit] ⚠️            | [Gitea][gitea] ⚙️               | [Transmission][transmission] | [Bitwarden][bitwarden]      |
-| [Radarr][arr]          | [Guacamole][guacamole]           | [The Lounge][thelounge]        | [Requestrr][requestrr]       | [Duplicacy][duplicacy]       |
-| [Lidarr][arr]          | [ruTorrent][rutorrent]           | [Portainer][portainer]         | [Pi-hole][pihole] ⚠️          | [Kitana][kitana]             |
-| [Bazarr][arr]          | [Netdata][netdata]               | [Lazylibrarian][lazylibrarian] | [Adguard][adguard]           | [Webtools][webtools]         |
-| [Readarr][arr]         | [Jackett][jackett]               | [Calibre-web][calibreweb]      | [Gaps][gaps]                 | [Resilio-Sync][resilio-sync] |
+| [Sonarr][sonarr]          | [qBittorrent][qbit] ⚠️            | [Gitea][gitea] ⚙️               | [Transmission][transmission] | [Bitwarden][bitwarden]      |
+| [Radarr][radarr]          | [Guacamole][guacamole]           | [The Lounge][thelounge]        | [Requestrr][requestrr]       | [Duplicacy][duplicacy]       |
+| [Lidarr][lidarr]          | [ruTorrent][rutorrent]           | [Portainer][portainer]         | [Pi-hole][pihole] ⚠️          | [Kitana][kitana]             |
+| [Bazarr][bazarr]          | [Netdata][netdata]               | [Lazylibrarian][lazylibrarian] | [Adguard][adguard]           | [Webtools][webtools]         |
+| [Readarr][readarr]         | [Jackett][jackett]               | [Calibre-web][calibreweb]      | [Gaps][gaps]                 | [Resilio-Sync][resilio-sync] |
 | [Plex][plex]           | [html5speedtest][html5speedtest] | [Monitorr][monitorr] ⚙️         | [PLPP][plpp]                 | [NZBHydra 2][nzbhydra2]      |
 | [Jellyfin/Emby][jelly] | [Filebrowser][filebrowser] ⚙️     | [Logarr][logarr] ⚙️             | [Synclounge][synclounge]     | [Deluge][deluge]             |
 | [Ombi][ombi] ⚙️         | [NZBGet][nzbget]                 | [SABnzbd][sabnzbd]             | [Grafana][grafana] ⚙️         | [Organizr][organizr] ⚙️       |
 | [Tautulli][tautulli]   |                                  |                                |                              |                              |
 
-[arr]: https://github.com/gilbN/theme.park/wiki/Sonarr---Radarr---Lidarr---Bazarr-Readarr-Themes
-[arr]: https://github.com/gilbN/theme.park/wiki/Sonarr---Radarr---Lidarr---Bazarr-Readarr-Themes
-[arr]: https://github.com/gilbN/theme.park/wiki/Sonarr---Radarr---Lidarr---Bazarr-Readarr-Themes
-[arr]: https://github.com/gilbN/theme.park/wiki/Sonarr---Radarr---Lidarr---Bazarr-Readarr-Themes
-[arr]: https://github.com/gilbN/theme.park/wiki/Sonarr---Radarr---Lidarr---Bazarr-Readarr-Themes
+[sonarr]: https://github.com/gilbN/theme.park/wiki/Sonarr
+[radarr]: https://github.com/gilbN/theme.park/wiki/Radarr
+[lidarr]: https://github.com/gilbN/theme.park/wiki/Lidarr
+[readarr]: https://github.com/gilbN/theme.park/wiki/Readarr
+[bazarr]: https://github.com/gilbN/theme.park/wiki/Bazarr
 [plex]: https://github.com/gilbN/theme.park/wiki/Plex
 [jelly]: https://github.com/gilbN/theme.park/wiki/Jellyfin-Emby
 [ombi]: https://github.com/gilbN/theme.park/wiki/Ombi
