@@ -1,6 +1,6 @@
 <h1 align="center"> <img src="https://raw.githubusercontent.com/causefx/Organizr/v2-develop/plugins/images/tabs/lidarr.png" alt="logo" width="30" height="30"> Lidarr</h1>
 
-Custom [Lidarr](https://github.com/Lidarr/Lidarr)
+Custom [Lidarr](https://github.com/Lidarr/Lidarr) CSS
 
 <p align="center"> Organizr Dark Theme </p>
 
