@@ -1,4 +1,5 @@
-# Organizr themes
+<h1 align="center"> <img src="https://raw.githubusercontent.com/causefx/Organizr/v2-master/plugins/images/organizr/logo.png" alt="logo" width="30" height="30"> Organizr</h1>
+
 ### [Click here for the Glass Addon](https://github.com/gilbN/theme.park/tree/master/CSS/addons/organizr/glass)
 Custom [Organizr](https://github.com/causefx/Organizr/) themes.
 <p align="center">
@@ -30,7 +31,7 @@ Themes can be found in the "Theme Marketplace" in Organizr.
 
 ## Glass addon
 
-### [Glass](https://github.com/gilbN/theme.park/tree/master/CSS/addons/organizr/glass)
+### [Glass](https://github.com/gilbN/theme.park/wiki/Organizr-glass-addon)
 
 <p align="center">
     <img src="https://raw.githubusercontent.com/gilbN/theme.park/master/CSS/addons/organizr/glass/screenshots/login.png" alt="Screen Shot 1" width="49.15%" />
