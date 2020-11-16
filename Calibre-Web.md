@@ -12,7 +12,6 @@ https://gilbn.github.io/theme.park/CSS/themes/calibreweb/XXX.css
 aquamarine.css
 hotline.css
 dark.css
-plex.css
 space-gray.css
 organizr-dark.css
 ```
