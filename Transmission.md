@@ -32,7 +32,7 @@ organizr-dark.css
 
 <p align="center"> Plex Theme </p>
 
-<a href="https://raw.githubusercontent.com/gilbN/theme.park/master/Screenshots/transmission/plex.jpg"><img src="https://raw.githubusercontent.com/gilbN/theme.park/master/Screenshots/transmission/plex.jpg"></img>
+<a href="https://raw.githubusercontent.com/gilbN/theme.park/master/Screenshots/transmission/plex.png"><img src="https://raw.githubusercontent.com/gilbN/theme.park/master/Screenshots/transmission/plex.png"></img>
 
 <p align="center"> Organizr Dark Theme </p>
 
