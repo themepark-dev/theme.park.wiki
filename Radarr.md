@@ -20,6 +20,7 @@ organizr-dark.css
 
 ### [[Setup|Setup]]
 
+### [[Radarr 4k logo|Radarr 4k logo]]
 
 ## Screenshots
 
