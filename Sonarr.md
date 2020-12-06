@@ -20,6 +20,7 @@ organizr-dark.css
 
 ### [[Setup|Setup]]
 
+### [[Sonarr 4K logo|Sonarr 4K logo]]
 
 ## Screenshots
 
