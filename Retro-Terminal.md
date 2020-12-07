@@ -54,6 +54,7 @@ Set `ADD_JS`to `"true"` or false to omit the javascript.
 
 ![](https://raw.githubusercontent.com/gilbN/theme.park/master/CSS/addons/unraid/login-page/retro-terminal/screenshots/pre.png)
 
+## FAQ
 ### :rage4: I hate the flickering!! :rage4:
 
 To remove the background flickering you need to edit the css file. Now since you don't have any control over those, you'll need to fork it and setup Github pages or selfhost them.
@@ -63,6 +64,17 @@ The background flickering can be disabled by setting the `--body-animation` root
 ### :rage4: I hate the CRT lines!! :rage4:
 
 Set the `--body-before` and `--body-after` root variables to `none`
+
+### :rage4: I want my own logo!! :rage4:
+
+Fork it and change the `--logo` variable or if you're using stylus ect, just add a new `--logo` root variable below the import line. 
+
+```css
+@import url(https://gilbn.github.io/theme.park/CSS/addons/unraid/login-page/retro-terminal/red.css);
+:root {
+--logo: url(https://domain.com/your-snowflake-logo-here.png) center no-repeat;
+}
+```
 
 ***
 
