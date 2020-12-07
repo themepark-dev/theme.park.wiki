@@ -40,7 +40,7 @@ To uninstall the theme set `DISABLE_THEME` to `"true"`
 
 You can also  inject an animated `<pre>` tag with javascript for that ultimate alien feel 👽 
 
-Set `ADD_JS`to `"true"` or false to omit the javascript. 
+Set `ADD_JS`to `"true"` or `"false"` to omit the javascript. 
 
 ⚠️⚠️⚠️
 
