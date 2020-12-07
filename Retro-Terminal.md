@@ -49,6 +49,8 @@ Set `ADD_JS`to `"true"` or false to omit the javascript.
 
 ***You should probably have a look at the content of that file, and probably host it yourself 💀***
 
+[custom_text_header.js](https://github.com/gilbN/theme.park/blob/master/CSS/addons/unraid/login-page/retro-terminal/js/custom_text_header.js)
+
 ⚠️⚠️⚠️
 
 ![](https://raw.githubusercontent.com/gilbN/theme.park/master/CSS/addons/unraid/login-page/retro-terminal/screenshots/pre.png)
