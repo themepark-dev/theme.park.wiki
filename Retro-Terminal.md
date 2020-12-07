@@ -38,7 +38,7 @@ To uninstall the theme set `DISABLE_THEME` to `"true"`
 
 ### Javascript: 
 
-You can also  inject a `<pre>` tag with javascript for that ultimate alien feel 👽 
+You can also  inject an animated `<pre>` tag with javascript for that ultimate alien feel 👽 
 
 Set `ADD_JS`to `"true"` or false to omit the javascript. 
 
@@ -52,7 +52,7 @@ Set `ADD_JS`to `"true"` or false to omit the javascript.
 
 ⚠️⚠️⚠️
 
-![](https://raw.githubusercontent.com/gilbN/theme.park/master/CSS/addons/unraid/login-page/retro-terminal/screenshots/pre.png)
+![](https://raw.githubusercontent.com/gilbN/theme.park/master/CSS/addons/unraid/login-page/retro-terminal/screenshots/pre.png) ![](https://cdn.discordapp.com/emojis/393714046899322901.gif) 
 
 ## FAQ
 ### :rage4: I hate the flickering!! :rage4:
