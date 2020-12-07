@@ -80,7 +80,7 @@ Fork it and change the `--logo` variable or if you're using stylus ect, just add
 
 ## Can also be added using stylus or subfiltering. 
 
-#### [[Setup|Setup]]
+### [[Setup|Setup]]
 
 ## Screenshots
 <p align="center">
