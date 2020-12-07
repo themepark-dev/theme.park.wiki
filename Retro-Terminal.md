@@ -1,0 +1,69 @@
+<h1 align="center">Retro Terminal</h1>
+
+Animated custom css for the Unraid login page. 
+
+
+```
+https://gilbn.github.io/theme.park/CSS/addons/unraid/retro-terminal/XXX.css
+amber.css
+red.css
+green.css
+blue.css
+white.css
+custom.css
+```
+
+## 🛠️ Installation
+
+**Recommended:** Install with the bash script using the plugin "User Scripts"
+
+Create a new user script and add the content. 
+
+Select schedule `At Startup of Array`
+
+**Bash script:** [custom_login.sh](https://github.com/gilbN/theme.park/blob/master/CSS/addons/unraid/login-page/custom_login.sh)
+
+Set the variable `THEME` to the color you want. 
+
+```bash
+TYPE="retro-terminal"
+THEME="green.css"
+DOMAIN="gilbn.github.io"
+ADD_JS="true"
+JS="custom_text_header.js"
+DISABLE_THEME="false"
+```
+
+
+To uninstall the theme set `DISABLE_THEME` to `"true"`
+
+### Javascript: 
+
+You can also  inject a `<pre>` tag with javascript for that ultimate alien feel 👽 
+
+Set `ADD_JS`to `"true"` or false to omit the javascript. 
+
+⚠️⚠️⚠️
+
+***HEY! You are injecting javascript into the login page for your precious server!***
+
+***You should probably have a look at the content of that file, and probably host it yourself 💀***
+
+⚠️⚠️⚠️
+
+![](https://raw.githubusercontent.com/gilbN/theme.park/master/CSS/addons/unraid/login-page/retro-terminal/screenshots/pre.png)
+
+***
+
+### Can also be added using stylus or subfiltering. 
+
+#### [[Setup|Setup]]
+
+## Screenshots
+<p align="center">
+    <a href="https://raw.githubusercontent.com/gilbN/theme.park/master/CSS/addons/unraid/login-page/retro-terminal/screenshots/green.png" rel="noopener"><img src="https://raw.githubusercontent.com/gilbN/theme.park/master/CSS/addons/unraid/login-page/retro-terminal/screenshots/green.png" alt="Screen Shot 1" width="49.15%" /></a>
+    <a href="https://raw.githubusercontent.com/gilbN/theme.park/master/CSS/addons/unraid/login-page/retro-terminal/screenshots/green.png" rel="noopener"><img src="https://raw.githubusercontent.com/gilbN/theme.park/master/CSS/addons/unraid/login-page/retro-terminal/screenshots/red.png" alt="Screen Shot 1" width="49.15%" /></a>
+    <a href="https://raw.githubusercontent.com/gilbN/theme.park/master/CSS/addons/unraid/login-page/retro-terminal/screenshots/green.png" rel="noopener"><img src="https://raw.githubusercontent.com/gilbN/theme.park/master/CSS/addons/unraid/login-page/retro-terminal/screenshots/amber.png" alt="Screen Shot 1" width="49.15%" /></a>
+    <a href="https://raw.githubusercontent.com/gilbN/theme.park/master/CSS/addons/unraid/login-page/retro-terminal/screenshots/green.png" rel="noopener"><img src="https://raw.githubusercontent.com/gilbN/theme.park/master/CSS/addons/unraid/login-page/retro-terminal/screenshots/blue.png" alt="Screen Shot 1" width="49.15%" /></a>
+    <a href="https://raw.githubusercontent.com/gilbN/theme.park/master/CSS/addons/unraid/login-page/retro-terminal/screenshots/green.png" rel="noopener"><img src="https://raw.githubusercontent.com/gilbN/theme.park/master/CSS/addons/unraid/login-page/retro-terminal/screenshots/white.png" alt="Screen Shot 1" width="49.15%" /></a>
+</p>
