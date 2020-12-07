@@ -52,7 +52,7 @@ Set `ADD_JS`to `"true"` or false to omit the javascript.
 
 ⚠️⚠️⚠️
 
-![](https://raw.githubusercontent.com/gilbN/theme.park/master/CSS/addons/unraid/login-page/retro-terminal/screenshots/pre.png)
+![](https://i.imgur.com/i04UsMW.gif)
 
 ## FAQ
 ### :rage4: I hate the flickering!! :rage4:
