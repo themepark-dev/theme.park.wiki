@@ -60,6 +60,7 @@ Set `ADD_JS`to `"true"` or false to omit the javascript.
 To remove the background flickering you need to edit the css file. Now since you don't have any control over those files, you'll need to fork it and setup Github pages or selfhost them your self.
 
 The background flickering can be disabled by setting the `--body-animation` root variable to `none`
+
 The `<pre>` tag flicker can be disabled by setting `--custom-text-header-animation` to `none`. 
 
 ### :rage4: I hate the CRT lines!! :rage4:
