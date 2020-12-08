@@ -1,6 +1,6 @@
-<h1 align="center">Alien</h1>
+<h1 align="center"> <img src="https://cdn.discordapp.com/emojis/393714046899322901.gif" alt="logo" width="30" height="30"> Alien</h1>
 
-Custom css for the Unraid login page. 
+Custom Alien themed css for the Unraid login page. 
 
 
 ```
@@ -63,7 +63,7 @@ Set `ADD_JS`to `"true"` to enable or `"false"` to omit the javascript.
 To change the colors,background, logo ect you need to edit the css file. Now since you don't have any control over those files, you'll need to fork it and setup Github pages or selfhost the files. You can't use the raw link from Github, as they don't pass the mime types.
 
 
-If you use stylus you can just add replace a variable you want to change. 
+If you use stylus you can just replace a variable you want to change. 
 
 ```css
 @import url(https://gilbn.github.io/theme.park/CSS/addons/unraid/login-page/alien/isolation.css);
