@@ -30,10 +30,10 @@ Set the variable `THEME` to the color you want.
 
 ```bash
 TYPE="alien"
-THEME="hallway.css"
+THEME="hallway2.css"
 DOMAIN="gilbn.github.io"
 ADD_JS="false"
-JS="custom_text_header.js"
+JS="isolation.js"
 DISABLE_THEME="false"
 ```
 
@@ -41,7 +41,7 @@ To uninstall the theme set `DISABLE_THEME` to `"true"`
 
 ### Javascript: 
 
-You can also  inject an animated `<pre>` tag with javascript for that ultimate alien feel 👽 
+You can also  inject an animated video wallpaper of from the Isolation video game. 
 
 Set `ADD_JS`to `"true"` to enable or `"false"` to omit the javascript. 
 
@@ -51,11 +51,11 @@ Set `ADD_JS`to `"true"` to enable or `"false"` to omit the javascript.
 
 ***You should probably have a look at the content of that file, and probably host it yourself 💀***
 
-[custom_text_header.js](https://github.com/gilbN/theme.park/blob/master/CSS/addons/unraid/login-page/alien/js/custom_text_header.js)
+[isolation.js](https://github.com/gilbN/theme.park/blob/master/CSS/addons/unraid/login-page/alien/js/isolation.js)
 
 ⚠️⚠️⚠️
 
-![](https://i.imgur.com/i04UsMW.gif)
+![](https://i.imgur.com/mA1Iqzk.gif)
 
 ## FAQ
 ### :rage4: I hate the flickering!! :rage4:
