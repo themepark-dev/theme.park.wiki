@@ -58,21 +58,12 @@ Set `ADD_JS`to `"true"` to enable or `"false"` to omit the javascript.
 ![](https://i.imgur.com/FTbvJt5.gif)
 
 ## FAQ
-### :rage4: I hate the flickering!! :rage4:
+### :rage4: I don't like XYZ !! :rage4:
 
-To remove the background flickering you need to edit the css file. Now since you don't have any control over those files, you'll need to fork it and setup Github pages or selfhost them your self.
+To change the colors,background, logo ect you need to edit the css file. Now since you don't have any control over those files, you'll need to fork it and setup Github pages or selfhost the files. You can't use the raw link from Github, as they don't pass the mime types.
 
-The background flickering can be disabled by setting the `--body-animation` root variable to `none`
 
-The `<pre>` tag flicker can be disabled by setting `--custom-text-header-animation` to `none`. 
-
-### :rage4: I hate the CRT lines!! :rage4:
-
-Set the `--body-before` and `--body-after` root variables to `none`
-
-### :rage4: I want my own logo!! :rage4:
-
-Fork it and change the `--logo` variable or if you're using stylus ect, just add a new `--logo` root variable below the import line. 
+If you use stylus you can just add replace a variable you want to change. 
 
 ```css
 @import url(https://gilbn.github.io/theme.park/CSS/addons/unraid/login-page/alien/isolation.css);
