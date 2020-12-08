@@ -159,9 +159,8 @@ Now when you change the variable in the http block and restart nginx, it will up
 
 # Apache
 ```apache
-AddOutputFilterByType SUBSTITUTE text/html
-   Substitute 's|</head> '<link rel="stylesheet" type="text/css" href="https://gilbn.github.io/theme.park/CSS/themes/<APP_NAME>/THEME.css">
-</head>';|'
+ AddOutputFilterByType SUBSTITUTE text/html
+  Substitute 's|</head>|<link rel="stylesheet" type="text/css" href="https://gilbn.github.io/theme.park/CSS/themes/<APP_NAME>/THEME.css"></head>|ni'
   ```
 
 #### Example:
@@ -169,9 +168,8 @@ AddOutputFilterByType SUBSTITUTE text/html
 <Location /sonarr>
     ProxyPass http://localhost:8989/sonarr
     ProxyPassReverse http://localhost:8989/sonarr
-AddOutputFilterByType SUBSTITUTE text/html
-   Substitute 's|</head> '<link rel="stylesheet" type="text/css" href="https://gilbn.github.io/theme.park/CSS/themes/sonarr/plex.css">
-</head>';|'
+    AddOutputFilterByType SUBSTITUTE text/html
+     Substitute 's|</head>|<link rel="stylesheet" type="text/css" href="https://gilbn.github.io/theme.park/CSS/themes/sonarr/organizr-dark.css"></head>|ni'
   </Location>
   ```
 
