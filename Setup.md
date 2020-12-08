@@ -159,6 +159,7 @@ Now when you change the variable in the http block and restart nginx, it will up
 
 # Apache
 ```apache
+ RequestHeader unset Accept-Encoding
  AddOutputFilterByType SUBSTITUTE text/html
   Substitute 's|</head>|<link rel="stylesheet" type="text/css" href="https://gilbn.github.io/theme.park/CSS/themes/<APP_NAME>/THEME.css"></head>|ni'
   ```
@@ -168,6 +169,7 @@ Now when you change the variable in the http block and restart nginx, it will up
 <Location /sonarr>
     ProxyPass http://localhost:8989/sonarr
     ProxyPassReverse http://localhost:8989/sonarr
+    RequestHeader unset Accept-Encoding
     AddOutputFilterByType SUBSTITUTE text/html
      Substitute 's|</head>|<link rel="stylesheet" type="text/css" href="https://gilbn.github.io/theme.park/CSS/themes/sonarr/organizr-dark.css"></head>|ni'
   </Location>
