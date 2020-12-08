@@ -41,7 +41,7 @@ To uninstall the theme set `DISABLE_THEME` to `"true"`
 
 ### Javascript: 
 
-You can also  inject an animated video wallpaper of from the Isolation video game.
+You can also  inject an animated video wallpaper from the Isolation video game.
 
 1. Set `THEME` to `isolation_video.css`
 2. Set `ADD_JS`to `"true"` to enable.
