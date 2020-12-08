@@ -9,6 +9,7 @@
   - [[Organizr Glass|Organizr-glass-addon]]
   - [[Radarr 4K logo|Radarr-4K-logo]]
   - [[Sonarr 4K logo|Sonarr-4K-logo]]
+  - [[Unraid login page|Unraid login page]]
 * [[Themes|Themes]]
   - [[Sonarr|Sonarr]]
   - [[Radarr|Radarr]]
