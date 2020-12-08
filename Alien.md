@@ -55,7 +55,7 @@ Set `ADD_JS`to `"true"` to enable or `"false"` to omit the javascript.
 
 ⚠️⚠️⚠️
 
-![](https://i.imgur.com/S1OFRgS.gif)
+![](https://i.imgur.com/FTbvJt5.gif)
 
 ## FAQ
 ### :rage4: I hate the flickering!! :rage4:
