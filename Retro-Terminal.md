@@ -26,6 +26,8 @@ Paste the contents of the bash script: [custom_login.sh](https://github.com/gilb
 
 Below the shebang(`#!/bin/bash`) are the variables you need to change for the different themes.
 
+![](https://selfhosted.app/f3c10/coWesuVI87.png/raw)
+
 The default values are the ones below
 
 ```bash
