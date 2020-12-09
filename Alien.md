@@ -42,6 +42,8 @@ DISABLE_THEME="false"
 #### Available theme colors.
  
 See [screenshots](#screenshots) at the bottom. 
+
+Available wallpapers [Wallpapers](https://github.com/gilbN/theme.park/tree/master/CSS/addons/unraid/login-page/alien/wallpaper)
 ```
 hallway.css
 hallway2.css
