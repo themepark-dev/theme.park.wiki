@@ -26,6 +26,8 @@ Paste the contents of the bash script: [custom_login.sh](https://github.com/gilb
 
 Below the shebang(`#!/bin/bash`) are the variables you need to change for the different themes.
 
+![](https://selfhosted.app/f3c10/coWesuVI87.png/raw)
+
 The values are the ones below. For the Alien themes, remember to change the `TYPE` variable to `alien`. The default value in the bash script is `retro-terminal`
 
 Remember to also set `ADD_JS` to `false` if you are not using the `isolation_video.css` theme. 
