@@ -6,7 +6,7 @@ Custom Fallout themed css for the Unraid login page.
 
 **Recommended way:** 
 
-Install using the bash script and the plugin [CA User Scripts](https://forums.unraid.net/topic/48286-plugin-ca-user-scripts/)
+Install using the [bash script](https://github.com/gilbN/theme.park/blob/master/CSS/addons/unraid/login-page/custom_login.sh) and the plugin [CA User Scripts](https://forums.unraid.net/topic/48286-plugin-ca-user-scripts/)
 
 Add a new user script by clicking `Add new script`
 
