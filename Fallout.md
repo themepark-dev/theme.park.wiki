@@ -2,28 +2,32 @@
 
 Custom Fallout themed css for the Unraid login page. 
 
+# 🛠️ Installation
 
-```
-https://gilbn.github.io/theme.park/CSS/addons/unraid/fallout/XXX.css
-terminal.css
-terminal2.css
-dirty_terminal.css
-dirty_terminal2.css
-fallout_video.css
-custom.css /* Make it your own */
-```
+**Recommended way:** 
 
-## 🛠️ Installation
+Install using the bash script and the plugin [CA User Scripts](https://forums.unraid.net/topic/48286-plugin-ca-user-scripts/)
 
-**Recommended:** Install with the bash script using the plugin "User Scripts"
+Add a new user script by clicking `Add new script`
 
-Create a new user script and add the content. 
+![](https://selfhosted.app/f3c10/saFuNeZI22.png/raw)
 
-Select schedule `At Startup of Array`
+Give it a name and click OK
 
-**Bash script:** [custom_login.sh](https://github.com/gilbN/theme.park/blob/master/CSS/addons/unraid/login-page/custom_login.sh)
+![](https://selfhosted.app/f3c10/HoZIgUcO88.png/raw)
 
-Set the variable `THEME` to the color you want. 
+
+Click or hover over the gear icon and click `Edit Script`
+
+![](https://selfhosted.app/f3c10/wotaYiFU38.png/raw)
+
+Paste the contents of the bash script: [custom_login.sh](https://github.com/gilbN/theme.park/blob/master/CSS/addons/unraid/login-page/custom_login.sh)
+
+Below the shebang(`#!/bin/bash`) are the variables you need to change for the different themes.
+
+The values are the ones below. For the Fallout themes, remember to change the `TYPE` variable to `fallout`. The default value in the bash script is `retro-terminal`
+
+Remember to also set `ADD_JS` to `false` if you are not using the `fallout_video.css` theme. 
 
 ```bash
 TYPE="fallout"
@@ -34,9 +38,32 @@ JS="please_stand_by.js"
 DISABLE_THEME="false"
 ```
 
-To uninstall the theme set `DISABLE_THEME` to `"true"`
+#### Available theme colors.
+ 
+See [screenshots](#screenshots) at the bottom. 
 
-### Javascript: 
+Available wallpapers [Wallpapers](https://github.com/gilbN/theme.park/tree/master/CSS/addons/unraid/login-page/fallout/wallpaper)
+```
+terminal.css
+terminal2.css
+dirty_terminal.css
+dirty_terminal2.css
+fallout_video.css
+custom.css /* Make it your own */
+```
+
+Set the values to what you like, and click `Save Changes`
+
+To have the script applied at every boot, set the schedule to `At Startup of Array`
+
+Now just click `Run Script` and it will print some text in the window. 
+
+![](https://selfhosted.app/f3c10/YEsIPizO13.png/raw)
+
+Thats it.. logout and have a look at your new theme :)
+
+
+## Javascript: 
 
 You can also  inject an animated video wallpaper.
 
@@ -63,6 +90,24 @@ You can also  inject an animated video wallpaper.
 ![](https://i.imgur.com/xsGm3TM.gif)
 
 ## FAQ
+### Backups
+
+The script will create a backup of the login.php file if one does not exist. 
+
+### Uninstall/Restore the original
+
+To uninstall the theme set the variable `DISABLE_THEME` to `"true"`
+
+### Can I selfhost this? 
+
+Of course!  Just clone the repo into your webserver. Remember to change the `DOMAIN` variable in the bash script.
+
+### My server is not connected to the internet! How can I add this?
+
+With the current version of the bash script, that is not possible as it injects the stylesheet using the a URL and not a file path.
+However, nothing is stopping you from just doing some small changes to the script and replace the `href` urls to the path you stored the files. 
+I will try and create a version of the script that is made for local hosting in the future.
+
 ### :rage4: I don't like XYZ !! :rage4:
 
 To change the colors,background, logo ect you need to edit the css file. Now since you don't have any control over those files, you'll need to fork it and setup Github pages or selfhost the files. You can't use the raw link from Github, as they don't pass the mime types.
@@ -77,7 +122,7 @@ If you use stylus you can just replace a variable you want to change.
 }
 ```
 
-Available variables:
+#### Available CSS variables:
 
 ```css
 :root {
@@ -101,11 +146,11 @@ Available variables:
 
 ***
 
-## Can also be added using stylus or subfiltering. 
+## The themes can also be added using the Stylus plugin or subfiltering with a webserver. 
 
-### [[Setup|Setup]]
+Link to wiki: [[Setup|Setup]]
 
-## Screenshots
+# Screenshots
 <p align="center">
     <a href="https://raw.githubusercontent.com/gilbN/theme.park/master/CSS/addons/unraid/login-page/fallout/screenshots/dirty_terminal.png" rel="noopener"><img src="https://raw.githubusercontent.com/gilbN/theme.park/master/CSS/addons/unraid/login-page/fallout/screenshots/dirty_terminal.png" alt="Screen Shot 1" width="49.15%" /></a>
     <a href="https://raw.githubusercontent.com/gilbN/theme.park/master/CSS/addons/unraid/login-page/fallout/screenshots/dirty_terminal2.png" rel="noopener"><img src="https://raw.githubusercontent.com/gilbN/theme.park/master/CSS/addons/unraid/login-page/fallout/screenshots/dirty_terminal2.png" alt="Screen Shot 1" width="49.15%" /></a>
