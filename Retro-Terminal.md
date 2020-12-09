@@ -15,15 +15,28 @@ custom.css
 
 ## 🛠️ Installation
 
-**Recommended:** Install with the bash script using the plugin "User Scripts"
+**Recommended way:** 
 
-Create a new user script and add the content. 
+Install using the bash script and the plugin [CA User Scripts](https://forums.unraid.net/topic/48286-plugin-ca-user-scripts/)
 
-Select schedule `At Startup of Array`
+Add a new user script by clicking `Add new script`
 
-**Bash script:** [custom_login.sh](https://github.com/gilbN/theme.park/blob/master/CSS/addons/unraid/login-page/custom_login.sh)
+![](https://selfhosted.app/f3c10/saFuNeZI22.png/raw)
 
-Set the variable `THEME` to the color you want. 
+Give it a name and click OK
+
+![](https://selfhosted.app/f3c10/HoZIgUcO88.png/raw)
+
+
+Click or hover over the gear icon and click `Edit Script`
+
+![](https://selfhosted.app/f3c10/wotaYiFU38.png/raw)
+
+Paste the contents of the bash script: [custom_login.sh](https://github.com/gilbN/theme.park/blob/master/CSS/addons/unraid/login-page/custom_login.sh)
+
+Below the shebang(`#!/bin/bash`) are the variables you need to change for the different themes.
+
+The default values are the ones below
 
 ```bash
 TYPE="retro-terminal"
@@ -34,7 +47,15 @@ JS="custom_text_header.js"
 DISABLE_THEME="false"
 ```
 
-To uninstall the theme set `DISABLE_THEME` to `"true"`
+Set the values to what you like, and click `Save Changes`
+
+To have the script applied at every boot, set the schedule to `At Startup of Array`
+
+Now just click `Run Script` and it will print some text in the window. 
+
+![](https://selfhosted.app/f3c10/YEsIPizO13.png/raw)
+
+Thats it.. logout and have a look at your new theme :)
 
 ### Javascript: 
 
@@ -55,6 +76,14 @@ Set `ADD_JS`to `"true"` to enable or `"false"` to omit the javascript.
 ![](https://i.imgur.com/i04UsMW.gif)
 
 ## FAQ
+### Backups
+
+The script will create a backup of the login.php file if one does not exist. 
+
+### Uninstall/Restore the original
+
+To uninstall the theme set the variable `DISABLE_THEME` to `"true"`
+
 ### :rage4: I hate the flickering!! :rage4:
 
 To remove the background flickering you need to edit the css file. Now since you don't have any control over those files, you'll need to fork it and setup Github pages or selfhost them. You can't use the raw link from Github, as they don't pass the mime types.
@@ -78,7 +107,7 @@ Fork it and change the `--logo` variable or if you're using stylus ect, just add
 }
 ```
 
-Available variables: 
+Available CSS variables: 
 
 ```css
 :root {
