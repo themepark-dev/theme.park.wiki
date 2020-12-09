@@ -3,16 +3,6 @@
 Animated custom css for the Unraid login page. 
 
 
-```
-https://gilbn.github.io/theme.park/CSS/addons/unraid/retro-terminal/XXX.css
-amber.css
-red.css
-green.css
-blue.css
-white.css
-custom.css
-```
-
 ## 🛠️ Installation
 
 **Recommended way:** 
@@ -45,6 +35,18 @@ DOMAIN="gilbn.github.io"
 ADD_JS="true"
 JS="custom_text_header.js"
 DISABLE_THEME="false"
+```
+
+#### Available theme colors.
+ 
+See [screenshots](#screenshots) at the bottom. 
+```
+amber.css
+red.css
+green.css
+blue.css
+white.css
+custom.css
 ```
 
 Set the values to what you like, and click `Save Changes`
@@ -84,6 +86,18 @@ The script will create a backup of the login.php file if one does not exist.
 
 To uninstall the theme set the variable `DISABLE_THEME` to `"true"`
 
+### Can I selfhost this? 
+
+Of course!  Just clone the repo into your webserver. Remember to change the `DOMAIN` variable in the bash script.
+
+### My server is not connected to the internet! How can I add this?
+
+With the current version of the bash script, that is not possible as it injects the stylesheet using the a URL and not a file path.
+However, nothing is stopping you from just doing some small changes to the script and replace the `href` urls to the path you stored the files. 
+I will try and create a version of the script that is made for local hosting in the future. 
+
+Of course!  Just clone the repo into your webserver. Remember to change the `DOMAIN` variable in the bash script. 
+
 ### :rage4: I hate the flickering!! :rage4:
 
 To remove the background flickering you need to edit the css file. Now since you don't have any control over those files, you'll need to fork it and setup Github pages or selfhost them. You can't use the raw link from Github, as they don't pass the mime types.
@@ -106,8 +120,7 @@ Fork it and change the `--logo` variable or if you're using stylus ect, just add
 --logo: url(https://domain.com/your-snowflake-logo-here.png) center no-repeat;
 }
 ```
-
-Available CSS variables: 
+#### Available CSS variables: 
 
 ```css
 :root {
@@ -138,11 +151,13 @@ Available CSS variables:
 }
 ```
 
+
+
 ***
 
-## Can also be added using stylus or subfiltering. 
+## The themes can also be added using the Stylus plugin or subfiltering with a webserver. 
 
-### [[Setup|Setup]]
+Link to wiki: [[Setup|Setup]]
 
 ## Screenshots
 <p align="center">
