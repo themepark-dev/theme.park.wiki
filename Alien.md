@@ -3,8 +3,46 @@
 Custom Alien themed css for the Unraid login page. 
 
 
+# 🛠️ Installation
+
+**Recommended way:** 
+
+Install using the bash script and the plugin [CA User Scripts](https://forums.unraid.net/topic/48286-plugin-ca-user-scripts/)
+
+Add a new user script by clicking `Add new script`
+
+![](https://selfhosted.app/f3c10/saFuNeZI22.png/raw)
+
+Give it a name and click OK
+
+![](https://selfhosted.app/f3c10/HoZIgUcO88.png/raw)
+
+
+Click or hover over the gear icon and click `Edit Script`
+
+![](https://selfhosted.app/f3c10/wotaYiFU38.png/raw)
+
+Paste the contents of the bash script: [custom_login.sh](https://github.com/gilbN/theme.park/blob/master/CSS/addons/unraid/login-page/custom_login.sh)
+
+Below the shebang(`#!/bin/bash`) are the variables you need to change for the different themes.
+
+The values are the ones below. For the Alien themes, remember to change the `TYPE` variable to `alien`. The default value in the bash script is `retro-terminal`
+
+Remember to also set `ADD_JS` to `false` if you are not using the `isolation_video.css` theme. 
+
+```bash
+TYPE="alien"
+THEME="hallway2.css"
+DOMAIN="gilbn.github.io"
+ADD_JS="false"
+JS="isolation.js"
+DISABLE_THEME="false"
 ```
-https://gilbn.github.io/theme.park/CSS/addons/unraid/alien/XXX.css
+
+#### Available theme colors.
+ 
+See [screenshots](#screenshots) at the bottom. 
+```
 hallway.css
 hallway2.css
 hallway3.css
@@ -16,30 +54,18 @@ nightmare.css
 custom.css /* Make it your own */
 ```
 
-## 🛠️ Installation
+Set the values to what you like, and click `Save Changes`
 
-**Recommended:** Install with the bash script using the plugin "User Scripts"
+To have the script applied at every boot, set the schedule to `At Startup of Array`
 
-Create a new user script and add the content. 
+Now just click `Run Script` and it will print some text in the window. 
 
-Select schedule `At Startup of Array`
+![](https://selfhosted.app/f3c10/YEsIPizO13.png/raw)
 
-**Bash script:** [custom_login.sh](https://github.com/gilbN/theme.park/blob/master/CSS/addons/unraid/login-page/custom_login.sh)
+Thats it.. logout and have a look at your new theme :)
 
-Set the variable `THEME` to the color you want. 
 
-```bash
-TYPE="alien"
-THEME="hallway2.css"
-DOMAIN="gilbn.github.io"
-ADD_JS="false"
-JS="isolation.js"
-DISABLE_THEME="false"
-```
-
-To uninstall the theme set `DISABLE_THEME` to `"true"`
-
-### Javascript: 
+## Javascript: 
 
 You can also  inject an animated video wallpaper from the Isolation video game.
 
@@ -59,6 +85,23 @@ You can also  inject an animated video wallpaper from the Isolation video game.
 ![](https://i.imgur.com/FTbvJt5.gif)
 
 ## FAQ
+### Backups
+
+The script will create a backup of the login.php file if one does not exist. 
+
+### Uninstall/Restore the original
+
+To uninstall the theme set the variable `DISABLE_THEME` to `"true"`
+
+### Can I selfhost this? 
+
+Of course!  Just clone the repo into your webserver. Remember to change the `DOMAIN` variable in the bash script.
+
+### My server is not connected to the internet! How can I add this?
+
+With the current version of the bash script, that is not possible as it injects the stylesheet using the a URL and not a file path.
+However, nothing is stopping you from just doing some small changes to the script and replace the `href` urls to the path you stored the files. 
+I will try and create a version of the script that is made for local hosting in the future. 
 ### :rage4: I don't like XYZ !! :rage4:
 
 To change the colors,background, logo ect you need to edit the css file. Now since you don't have any control over those files, you'll need to fork it and setup Github pages or selfhost the files. You can't use the raw link from Github, as they don't pass the mime types.
@@ -73,7 +116,7 @@ If you use stylus you can just replace a variable you want to change.
 }
 ```
 
-Available variables: 
+#### Available CSS variables: 
 
 ```css
 :root {
@@ -101,11 +144,11 @@ Available variables:
 
 ***
 
-## Can also be added using stylus or subfiltering. 
+## The themes can also be added using the Stylus plugin or subfiltering with a webserver. 
 
-### [[Setup|Setup]]
+Link to wiki: [[Setup|Setup]]
 
-## Screenshots
+# Screenshots
 <p align="center">
     <a href="https://raw.githubusercontent.com/gilbN/theme.park/master/CSS/addons/unraid/login-page/alien/screenshots/hallway.png" rel="noopener"><img src="https://raw.githubusercontent.com/gilbN/theme.park/master/CSS/addons/unraid/login-page/alien/screenshots/hallway.png" alt="Screen Shot 1" width="49.15%" /></a>
     <a href="https://raw.githubusercontent.com/gilbN/theme.park/master/CSS/addons/unraid/login-page/alien/screenshots/hallway2.png" rel="noopener"><img src="https://raw.githubusercontent.com/gilbN/theme.park/master/CSS/addons/unraid/login-page/alien/screenshots/hallway2.png" alt="Screen Shot 1" width="49.15%" /></a>
