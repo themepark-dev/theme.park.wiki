@@ -3,7 +3,7 @@
 Animated custom css for the Unraid login page. 
 
 
-## 🛠️ Installation
+# 🛠️ Installation
 
 **Recommended way:** 
 
@@ -59,7 +59,7 @@ Now just click `Run Script` and it will print some text in the window.
 
 Thats it.. logout and have a look at your new theme :)
 
-### Javascript: 
+## Javascript: 
 
 You can also  inject an animated `<pre>` tag with javascript for that ultimate alien feel 👽 
 
@@ -77,7 +77,7 @@ Set `ADD_JS`to `"true"` to enable or `"false"` to omit the javascript.
 
 ![](https://i.imgur.com/i04UsMW.gif)
 
-## FAQ
+# FAQ
 ### Backups
 
 The script will create a backup of the login.php file if one does not exist. 
@@ -157,7 +157,7 @@ Fork it and change the `--logo` variable or if you're using stylus ect, just add
 
 Link to wiki: [[Setup|Setup]]
 
-## Screenshots
+# Screenshots
 <p align="center">
     <a href="https://raw.githubusercontent.com/gilbN/theme.park/master/CSS/addons/unraid/login-page/retro-terminal/screenshots/green.png" rel="noopener"><img src="https://raw.githubusercontent.com/gilbN/theme.park/master/CSS/addons/unraid/login-page/retro-terminal/screenshots/green.png" alt="Screen Shot 1" width="49.15%" /></a>
     <a href="https://raw.githubusercontent.com/gilbN/theme.park/master/CSS/addons/unraid/login-page/retro-terminal/screenshots/red.png" rel="noopener"><img src="https://raw.githubusercontent.com/gilbN/theme.park/master/CSS/addons/unraid/login-page/retro-terminal/screenshots/red.png" alt="Screen Shot 1" width="49.15%" /></a>
