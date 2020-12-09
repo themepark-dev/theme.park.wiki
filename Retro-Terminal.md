@@ -96,8 +96,6 @@ With the current version of the bash script, that is not possible as it injects 
 However, nothing is stopping you from just doing some small changes to the script and replace the `href` urls to the path you stored the files. 
 I will try and create a version of the script that is made for local hosting in the future. 
 
-Of course!  Just clone the repo into your webserver. Remember to change the `DOMAIN` variable in the bash script. 
-
 ### :rage4: I hate the flickering!! :rage4:
 
 To remove the background flickering you need to edit the css file. Now since you don't have any control over those files, you'll need to fork it and setup Github pages or selfhost them. You can't use the raw link from Github, as they don't pass the mime types.
