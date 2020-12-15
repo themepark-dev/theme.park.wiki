@@ -1,7 +1,7 @@
 # Setup
 
 ### Methods:
-<ul>
+<li><a href="#docker-mods">Docker Mods 🐳</a>
 <li><a href="#subfilter-method">Subfilter Method</a>
 <ul>
 <li><a href="#nginx">Nginx</a></li>
@@ -37,6 +37,32 @@ space-gray.css
 organizr-dark.css
 ```
 Example: `https://gilbn.github.io/theme.park/CSS/themes/sonarr/dark.css`
+
+# Docker Mods
+
+## Docker mods for linuxserver.io containers to inject theme.park stylesheets.
+
+This will inject the stylesheet directly into the app. This means that you don't need to use nginx or stylus. Since it's injected into the HTML in the app, it will work locally too.
+
+Add -e `DOCKER_MODS=gilbn/theme.park:<app>` e.g. `gilbn/theme.park:sonarr`
+
+These are the **default** values for all envs. 
+
+| Environment Variable | Example Value | Description |
+| -------------------- | ------------- | ----------- |
+| `DOCKER_MODS` | `gilbn/theme.park:<app>` | Replace \<app> |
+| `TP_DOMAIN` | `gilbn.github.io` | Defaults to the example. |
+| `TP_THEME` | `organizr-dark` | Defaults to the example. |
+
+***
+
+### Hotio containers
+
+The scripts in `root\etc\cont-init.d` will also work with containers made by Hotio.
+
+[https://hotio.dev/containers/sonarr/#executing-your-own-scripts](https://hotio.dev/containers/sonarr/#executing-your-own-scripts)
+
+***
 
 # Subfilter method
 
