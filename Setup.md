@@ -1,26 +1,26 @@
 # Setup
 
 ### Methods:
-<li><a href="#docker-mods">Docker Mods 🐳</a>
-<li><a href="#subfilter-method">Subfilter Method</a>
 <ul>
-<li><a href="#nginx">Nginx</a></li>
-<ul>
-<li><a href="#nginx-variable">Nginx Variable (Recommended for easy switching) ⭐</a></li>
-<li><a href="#nginx-proxy-manager">Nginx Proxy Manager</a></li>
-</ul>
-<li><a href="#apache">Apache</a></li>
-<li><a href="#caddy">Caddy</a></li>
-<li><a href="#caddy-v2">Caddy V2</a></li>
-<li><a href="https://github.com/traefik/plugin-rewritebody">Traefik:</a> <a href="https://github.com/gilbN/theme.park/issues/42">See this issue</a></li>
-
-
-</ul>
-</li>
-<li><a href="#stylus-method">Stylus Method</a></li>
-<li><a href="#blackberry-theme-installer-method">Blackberry Theme Installer</a></li>
-<li><a href="#qbittorrent">Qbittorrent CSP workaround</a></li>
-<li><a href="#pi-hole">Pi-hole CSP workaround</a></li>
+    <li><a href="#docker-mods">Docker Mods 🐳</a></li>
+    <li><a href="#subfilter-method">Subfilter Method</a></li>
+    <ul>
+        <li><a href="#nginx">Nginx</a></li>
+        <ul>
+            <li><a href="#nginx-variable">Nginx Variable (Recommended for easy switching) ⭐</a></li>
+            <li><a href="#nginx-proxy-manager">Nginx Proxy Manager</a></li>
+        </ul>
+        <li><a href="#apache">Apache</a></li>
+        <li><a href="#caddy">Caddy</a></li>
+        <li><a href="#caddy-v2">Caddy V2</a></li>
+        <li><a href="https://github.com/traefik/plugin-rewritebody">Traefik:</a> <a
+                href="https://github.com/gilbN/theme.park/issues/42">See this issue</a></li>
+    </ul>
+    <li><a href="#stylus-method">Stylus Method</a></li>
+    <li><a href="#blackberry-theme-installer-method">Blackberry Theme Installer</a></li>
+<br>
+    <li><a href="#qbittorrent">Qbittorrent CSP workaround</a></li>
+    <li><a href="#pi-hole">Pi-hole CSP workaround</a></li>
 
 </ul>
 
