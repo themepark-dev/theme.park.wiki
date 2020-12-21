@@ -8,18 +8,20 @@
 
 ### Current themes available
 ⚙️ = Applications that support custom css.\
-⚠️ = Applications that require special setup. 
+⚠️ = Applications that require special setup. \
+🐳 = Applications that support **Docker Mod** installation.
+ 
 | | | |||
 |------------------------|----------------------------------|--------------------------------|------------------------------|------------------------------|
-| [Sonarr][sonarr]          | [qBittorrent][qbit] ⚠️            | [Gitea][gitea] ⚙️               | [Transmission][transmission] | [Bitwarden][bitwarden]      |
-| [Radarr][radarr]          | [Guacamole][guacamole]           | [The Lounge][thelounge]        | [Requestrr][requestrr]       | [Duplicacy][duplicacy]       |
-| [Lidarr][lidarr]          | [ruTorrent][rutorrent]           | [Portainer][portainer]         | [Pi-hole][pihole] ⚠️          | [Kitana][kitana]             |
-| [Bazarr][bazarr]          | [Netdata][netdata]               | [Lazylibrarian][lazylibrarian] | [Adguard][adguard]           | [Webtools][webtools]         |
-| [Readarr][readarr]         | [Jackett][jackett]               | [Calibre-web][calibreweb]      | [Gaps][gaps]                 | [Resilio-Sync][resilio-sync] |
-| [Plex][plex]           | [Librespeed][html5speedtest] | [Monitorr][monitorr] ⚙️         | [PLPP][plpp]                 | [NZBHydra 2][nzbhydra2]      |
-| [Jellyfin/Emby][jelly] | [Filebrowser][filebrowser] ⚙️     | [Logarr][logarr] ⚙️             | [Synclounge][synclounge]     | [Deluge][deluge]             |
-| [Ombi][ombi] ⚙️         | [NZBGet][nzbget]                 | [SABnzbd][sabnzbd]             | [Grafana][grafana] ⚙️         | [Organizr][organizr] ⚙️       |
-| [Tautulli][tautulli]   |                                  |                                |                              |                              |
+| [Sonarr][sonarr] 🐳         | [qBittorrent][qbit] ⚠️            | [Gitea][gitea] ⚙️               | [Transmission][transmission] 🐳 | [Bitwarden][bitwarden]      |
+| [Radarr][radarr] 🐳         | [Guacamole][guacamole]           | [The Lounge][thelounge]        | [Requestrr][requestrr]       | [Duplicacy][duplicacy]       |
+| [Lidarr][lidarr] 🐳        | [ruTorrent][rutorrent] 🐳         | [Portainer][portainer]         | [Pi-hole][pihole] ⚠️          | [Kitana][kitana]             |
+| [Bazarr][bazarr] 🐳        | [Netdata][netdata]               | [Lazylibrarian][lazylibrarian] 🐳 | [Adguard][adguard]           | [Webtools][webtools]         |
+| [Readarr][readarr] 🐳       | [Jackett][jackett] 🐳             | [Calibre-web][calibreweb] 🐳    | [Gaps][gaps]                 | [Resilio-Sync][resilio-sync] |
+| [Plex][plex] 🐳         | [Librespeed][html5speedtest] 🐳 | [Monitorr][monitorr] ⚙️         | [PLPP][plpp]                 | [NZBHydra 2][nzbhydra2]      |
+| [Jellyfin/Emby][jelly] 🐳 | [Filebrowser][filebrowser] ⚙️     | [Logarr][logarr] ⚙️             | [Synclounge][synclounge] 🐳   | [Deluge][deluge] 🐳           |
+| [Ombi][ombi] ⚙️         | [NZBGet][nzbget] 🐳               | [SABnzbd][sabnzbd] 🐳           | [Grafana][grafana] ⚙️         | [Organizr][organizr] ⚙️       |
+| [Tautulli][tautulli] 🐳 |                                  |                                |                              |                              |
 
 [sonarr]: https://github.com/gilbN/theme.park/wiki/Sonarr
 [radarr]: https://github.com/gilbN/theme.park/wiki/Radarr
