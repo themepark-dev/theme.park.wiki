@@ -3,7 +3,7 @@
 
 ⚠️ = Applications that require special setup.
 
-🐳 = Applications that support **Docker Mod** installation.
+🐳 = Applications that support **[Docker Mod](https://github.com/gilbN/theme.park/wiki/Setup#docker-mods)** installation.
 * [[Home|Home]]
 * [[Setup|Setup]]
 * [[Create your own themes|Creating your own themes]]
