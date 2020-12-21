@@ -16,37 +16,37 @@
     - [[Alien|Alien]]
     - [[Fallout|Fallout]]
 * [[Themes|Themes]]
-  - [[Sonarr|Sonarr]]
-  - [[Radarr|Radarr]]
-  - [[Lidarr|Lidarr]]
-  - [[Bazarr|Bazarr]]
-  - [[Readarr|Readarr]]
-  - [[Plex|Plex]]
-  - [[Jellyfin/Emby|Jellyfin-Emby]]
+  - [[Sonarr|Sonarr]] 🐳
+  - [[Radarr|Radarr]] 🐳
+  - [[Lidarr|Lidarr]] 🐳
+  - [[Bazarr|Bazarr]] 🐳
+  - [[Readarr|Readarr]] 🐳
+  - [[Plex|Plex]] 🐳
+  - [[Jellyfin/Emby|Jellyfin-Emby]] 🐳
   - [[Ombi|Ombi]] ⚙️
-  - [[Tautulli|Tautulli]]
+  - [[Tautulli|Tautulli]] 🐳
   - [[Organizr|Organizr]] ⚙️
   - [[Grafana|Grafana]] ⚙️
-  - [[SABnzbd|SABnzbd]]
-  - [[NZBGet|NZBGet]]
+  - [[SABnzbd|SABnzbd]] 🐳
+  - [[NZBGet|NZBGet]] 🐳
   - [[NZBHydra 2|NZBHydra 2]]
-  - [[Deluge|Deluge]]
+  - [[Deluge|Deluge]] 🐳
   - [[qBittorrent|qBittorrent]] ⚠️
   - [[Guacamole|Guacamole]]
-  - [[ruTorrent|ruTorrent]]
+  - [[ruTorrent|ruTorrent]] 🐳
   - [[Netdata|Netdata]]
-  - [[Jackett|Jackett]]
-  - [[Librespeed|Librespeed]]
+  - [[Jackett|Jackett]] 🐳
+  - [[Librespeed|Librespeed]] 🐳
   - [[Filebrowser|Filebrowser]] ⚙️
   - [[Monitorr|Monitorr]] ⚙️
   - [[Logarr|Logarr]] ⚙️
   - [[PLPP|PLPP]]
-  - [[Synclounge|Synclounge]]
+  - [[Synclounge|Synclounge]] 🐳
   - [[The Lounge|The Lounge]]
   - [[Portainer|Portainer]]
-  - [[Lazylibrarian|Lazylibrarian]]
-  - [[Calibre-web|Calibre-web]]
-  - [[Transmission|Transmission]]
+  - [[Lazylibrarian|Lazylibrarian]] 🐳
+  - [[Calibre-web|Calibre-web]] 🐳
+  - [[Transmission|Transmission]] 🐳
   - [[Requestrr|Requestrr]]
   - [[Pi-hole|Pi-hole]] ⚠️
   - [[Adguard|Adguard]]
