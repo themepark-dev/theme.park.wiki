@@ -14,7 +14,7 @@
 | | | |||
 |------------------------|----------------------------------|--------------------------------|------------------------------|------------------------------|
 | [Sonarr][sonarr] 🐳         | [qBittorrent][qbit] ⚠️            | [Gitea][gitea] ⚙️               | [Transmission][transmission] 🐳 | [Bitwarden][bitwarden]      |
-| [Radarr][radarr] 🐳         | [Guacamole][guacamole]           | [The Lounge][thelounge]        | [Requestrr][requestrr]       | [Duplicacy][duplicacy]       |
+| [Radarr][radarr] 🐳         | [Guacamole][guacamole]           | [The Lounge][thelounge] 🐳      | [Requestrr][requestrr]       | [Duplicacy][duplicacy]       |
 | [Lidarr][lidarr] 🐳        | [ruTorrent][rutorrent] 🐳         | [Portainer][portainer]         | [Pi-hole][pihole] ⚠️          | [Kitana][kitana]             |
 | [Bazarr][bazarr] 🐳        | [Netdata][netdata]               | [Lazylibrarian][lazylibrarian] 🐳 | [Adguard][adguard]           | [Webtools][webtools]         |
 | [Readarr][readarr] 🐳       | [Jackett][jackett] 🐳             | [Calibre-web][calibreweb] 🐳    | [Gaps][gaps]                 | [Resilio-Sync][resilio-sync] |
