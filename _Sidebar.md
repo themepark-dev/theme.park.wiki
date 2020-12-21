@@ -42,7 +42,7 @@
   - [[Logarr|Logarr]] ⚙️
   - [[PLPP|PLPP]]
   - [[Synclounge|Synclounge]] 🐳
-  - [[The Lounge|The Lounge]]
+  - [[The Lounge|The Lounge]] 🐳
   - [[Portainer|Portainer]]
   - [[Lazylibrarian|Lazylibrarian]] 🐳
   - [[Calibre-web|Calibre-web]] 🐳
