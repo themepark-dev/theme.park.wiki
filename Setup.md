@@ -372,6 +372,8 @@ Add this in the style page:
 ```
 Example:  `@import "https://gilbn.github.io/theme.park/CSS/themes/sonarr/dark.css";`
 
+![](https://selfhosted.app/f3c10/LalOfIxo48.png/raw)
+
 Link to Chrome extention: https://chrome.google.com/webstore/detail/stylus/clngdbkpkpeebahjckkjfobafhncgmne?hl=en
 Link to Firefox extention: https://addons.mozilla.org/en-US/firefox/addon/styl-us/
 
