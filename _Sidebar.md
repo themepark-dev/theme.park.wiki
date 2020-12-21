@@ -2,6 +2,8 @@
 ⚙️ = Applications that support custom css.
 
 ⚠️ = Applications that require special setup.
+
+🐳 = Applications that support **Docker Mod** installation.
 * [[Home|Home]]
 * [[Setup|Setup]]
 * [[Create your own themes|Creating your own themes]]
