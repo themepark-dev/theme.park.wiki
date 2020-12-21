@@ -1,7 +1,7 @@
 # Setup
 
 ### Methods:
-<li><a href="#docker-mods">Docker Mods (Beta) 🐳</a>
+<li><a href="#docker-mods">Docker Mods 🐳</a>
 <li><a href="#subfilter-method">Subfilter Method</a>
 <ul>
 <li><a href="#nginx">Nginx</a></li>
