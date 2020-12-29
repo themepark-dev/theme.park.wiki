@@ -50,7 +50,7 @@ location /qbt/ {
 
 ## ⚠️ Issues
 
-If you get errors in the console, and the RSS tab stop working (See https://github.com/gilbN/theme.park/issues/132)
+If you get errors in the browser console, and the RSS tab stop working (See https://github.com/gilbN/theme.park/issues/132)
 You need to subfilter the `<noscript>` tag instead of the `</head>` tag. 
 
 #### example
