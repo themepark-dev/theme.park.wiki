@@ -1,4 +1,4 @@
-<h1> <img src="https://raw.githubusercontent.com/go-gitea/gitea/master/public/img/gitea-192.png" alt="logo" width="30" height="30"> Gitea Themes</h1>
+<h1> <img src="https://raw.githubusercontent.com/go-gitea/gitea/master/public/img/gitea.svg" alt="logo" width="30" height="30"> Gitea Themes</h1>
 
 Custom [Gitea](https://github.com/go-gitea/gitea) CSS.
 
