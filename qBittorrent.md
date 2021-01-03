@@ -24,8 +24,8 @@ As Qbittorrent will block the theme with its content security policy you need to
 Add this in your reverse proxy to remove the headers:
 
 ```nginx
-proxy_hide_header   "x-webkit-csp";
-proxy_hide_header   "content-security-policy";
+proxy_hide_header "x-webkit-csp";
+proxy_hide_header "content-security-policy";
 proxy_hide_header "X-Frame-Options";
 ```
 
