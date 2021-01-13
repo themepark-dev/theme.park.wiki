@@ -10,6 +10,9 @@ Adds a 4K logo to your Radarr css.
 
 ## Setup
 
+#### Docker mod
+`-e TP_ADDON=radarr-4k-logo`
+
 #### Nginx
 Examples of how to add it:
 
