@@ -48,7 +48,7 @@ Example: `https://gilbn.github.io/theme.park/CSS/themes/sonarr/dark.css`
 
 This will inject the stylesheet directly into the app. This means that you don't need to use nginx or stylus. Since it's injected into the HTML in the app, it will work locally too.
 
-Add -e `DOCKER_MODS=gilbn/theme.park:<app>` e.g. `gilbn/theme.park:sonarr`
+Add the variable `DOCKER_MODS=gilbn/theme.park:<app>` e.g. `gilbn/theme.park:sonarr`
 
 These are the **default** values for all envs. So if you want to use the `organizr-dark` theme, you only need to add the `DOCKER_MODS` variable. 
 
@@ -59,6 +59,40 @@ These are the **default** values for all envs. So if you want to use the `organi
 | `TP_THEME` | `organizr-dark` | Defaults to the example. |
 | `TP_ADDON` | `radarr-4k-logo` | See addon wiki for available addons |
 
+Example:
+
+```yaml
+version: "2.1"
+services:
+  sonarr:
+    image: ghcr.io/linuxserver/sonarr
+    container_name: sonarr
+    environment:
+      - PUID=1000
+      - PGID=1000
+      - TZ=Europe/London
+      - DOCKER_MODS=gilbn/theme.park:sonarr
+    volumes:
+      - /path/to/data:/config
+      - /path/to/media:/media
+    ports:
+      - 8989:8989
+    restart: unless-stopped
+```
+
+```bash
+docker run -d \
+  --name=sonarr \
+  -e PUID=1000 \
+  -e PGID=1000 \
+  -e TZ=Europe/London \
+  -e DOCKER_MODS=gilbn/theme.park:sonarr \
+  -p 8989:8989 \
+  -v /path/to/data:/config \
+  -v /path/to/media:/media \
+  --restart unless-stopped \
+  ghcr.io/linuxserver/sonarr
+```
 ***
 
 ### Hotio containers
