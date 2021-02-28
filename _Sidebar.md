@@ -31,7 +31,7 @@
   - [[NZBGet|NZBGet]] 🐳
   - [[NZBHydra 2|NZBHydra 2]]
   - [[Deluge|Deluge]] 🐳
-  - [[qBittorrent|qBittorrent]] ⚠️
+  - [[qBittorrent|qBittorrent]] ⚠️🐳
   - [[Guacamole|Guacamole]]
   - [[ruTorrent|ruTorrent]] 🐳
   - [[Netdata|Netdata]]
