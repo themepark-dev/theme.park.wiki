@@ -96,7 +96,7 @@ docker run -d \
 ```
 ***
 
-## Hotio containers
+## Hotio containers <img src="https://hotio.dev/img/favicon.ico" width="32px"></img>
 
 The scripts in `<app>\root\etc\cont-init.d` will also work with containers made by Hotio. But you may need to change the path for the HTML file. 
 
