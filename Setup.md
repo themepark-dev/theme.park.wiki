@@ -99,7 +99,7 @@ docker run -d \
 
 The scripts in `root\etc\cont-init.d` will also work with containers made by Hotio. But you may need to change the path for the HTML file. 
 
-[https://hotio.dev/containers/sonarr/#executing-your-own-scripts](https://hotio.dev/containers/sonarr/#executing-your-own-scripts)
+[https://hotio.dev/faq/#guides](https://hotio.dev/faq/#guides)
 
 ***
 
