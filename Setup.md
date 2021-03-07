@@ -97,7 +97,7 @@ docker run -d \
 
 ### Hotio containers
 
-The scripts in `root\etc\cont-init.d` will also work with containers made by Hotio. But you may need to change the path for the HTML file. 
+The scripts in `<app>\root\etc\cont-init.d` will also work with containers made by Hotio. But you may need to change the path for the HTML file. 
 
 [https://hotio.dev/faq/#guides](https://hotio.dev/faq/#guides)
 
