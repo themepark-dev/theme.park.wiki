@@ -3,7 +3,7 @@
 ### Methods:
 <ul>
     <li><a href="#docker-mods">Docker Mods 🐳</a></li>
-        <ul><li><a href="#hotio-containers">Hotio containers <img src="https://hotio.dev/img/favicon.ico" width="20px"></img></a></li></ul>
+        <ul><li><a href="#hotio-containers-">Hotio containers <img src="https://hotio.dev/img/favicon.ico" width="20px"></img></a></li></ul>
     <li><a href="#subfilter-method">Subfilter Method</a></li>
     <ul>
         <li><a href="#nginx">Nginx</a></li>
