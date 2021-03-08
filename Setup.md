@@ -39,7 +39,7 @@ organizr-dark.css
 ```
 Example: `https://gilbn.github.io/theme.park/CSS/themes/sonarr/dark.css`
 
-# Docker Mods <img src="https://avatars.githubusercontent.com/u/12324908?s=36&v=4"></img>
+<h1><img src="https://avatars.githubusercontent.com/u/12324908?s=36&v=4"></img> Docker Mods</h1>
 
 ## Docker mods for linuxserver.io containers to inject theme.park stylesheets.
 
@@ -96,7 +96,7 @@ docker run -d \
 ```
 ***
 
-## Hotio containers <img src="https://hotio.dev/img/favicon.ico" width="32px"></img>
+<h2><img src="https://hotio.dev/img/favicon.ico" width="32px"></img> Hotio containers</h2>
 
 The scripts in `<app>\root\etc\cont-init.d` will also work with containers made by Hotio. But you may need to change the path for the HTML file. 
 
