@@ -2,8 +2,8 @@
 
 ### Methods:
 <ul>
-    <li><a href="#docker-mods">Docker Mods <img src="https://avatars.githubusercontent.com/u/12324908?s=20&v=4"></a></li>
-        <ul><li><a href="#hotio-containers-">Hotio containers <img src="https://hotio.dev/img/favicon.ico" width="20px"></a></li></ul>
+    <li><a href="#docker-mods"><img src="https://avatars.githubusercontent.com/u/12324908?s=20&v=4"> Docker Mods</a></li>
+        <ul><li><a href="#hotio-containers-"><img src="https://hotio.dev/img/favicon.ico" width="20px"> Hotio containers</a></li></ul>
     <li><a href="#subfilter-method">Subfilter Method</a></li>
     <ul>
         <li><a href="#nginx">Nginx</a></li>
