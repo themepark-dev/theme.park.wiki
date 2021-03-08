@@ -39,7 +39,7 @@ organizr-dark.css
 ```
 Example: `https://gilbn.github.io/theme.park/CSS/themes/sonarr/dark.css`
 
-# Docker Mods
+# Docker Mods <img src="https://avatars.githubusercontent.com/u/12324908?s=36&v=4"></img>
 
 ## Docker mods for linuxserver.io containers to inject theme.park stylesheets.
 
