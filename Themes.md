@@ -9,7 +9,7 @@
 ### Current themes available
 ⚙️ = Applications that support custom css.\
 ⚠️ = Applications that require special setup. \
-🐳 = Applications that support **[[Docker Mods|Setup#docker-mods]]** installation.
+🐳 = Applications that support **[[Docker Mods|Setup#-docker-mods]]** installation.
  
 | | | |||
 |------------------------|----------------------------------|--------------------------------|------------------------------|------------------------------|
