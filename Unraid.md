@@ -28,13 +28,13 @@ organizr-dark.css
 4. Add the HTML below in the `Custom styling (advanced):` textarea. Remember to change `<THEME>` to the theme you want.
 
 ```html
-</style><link type="text/css" rel="Stylesheet" href="https://gflix.app/theme.park/CSS/themes/unraid/<THEME>.css" />
+</style><link type="text/css" rel="Stylesheet" href="https://gilbn.github.io/theme.park/CSS/themes/unraid/<THEME>.css" />
 ```
 
 #### Example: 
 
 ```html
-</style><link type="text/css" rel="Stylesheet" href="https://gflix.app/theme.park/CSS/themes/unraid/plex.css" />
+</style><link type="text/css" rel="Stylesheet" href="https://gilbn.github.io/theme.park/CSS/themes/unraid/plex.css" />
 ```
 
 ![](https://selfhosted.app/f3c10/SukIbEBE71.png/raw)
