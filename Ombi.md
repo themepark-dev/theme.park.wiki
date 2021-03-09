@@ -11,7 +11,7 @@ Custom [Ombi](https://github.com/tidusjar/Ombi) CSS.
 https://gilbn.github.io/theme.park/CSS/themes/ombi/XXX.css
 aquamarine.css
 hotline.css
-ombi.css
+plex.css
 dark.css
 space-gray.css
 organizr-dark.css
