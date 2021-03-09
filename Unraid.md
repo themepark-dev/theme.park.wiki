@@ -22,7 +22,7 @@ organizr-dark.css
 
 ### Theme Engine
 
-1. Install the `Theme Engine`plugin from the CA appstore. 
+1. Install the `Theme Engine`plugin from the CA appstore and open it. 
 2. Set `Base Theme` to black
 3. Scroll down and set `Enable custom styling (below):` to `Yes`
 4. Add the HTML below in the `Custom styling (advanced):` textarea. Remember to change `<THEME>` to the theme you want.
