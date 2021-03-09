@@ -21,7 +21,7 @@
 | [Plex][plex] 🐳         | [Librespeed][html5speedtest] 🐳 | [Monitorr][monitorr] ⚙️         | [PLPP][plpp]                 | [NZBHydra 2][nzbhydra2]      |
 | [Jellyfin/Emby][jelly] 🐳 | [Filebrowser][filebrowser] ⚙️     | [Logarr][logarr] ⚙️             | [Synclounge][synclounge] 🐳   | [Deluge][deluge] 🐳           |
 | [Ombi][ombi] ⚙️         | [NZBGet][nzbget] 🐳               | [SABnzbd][sabnzbd] 🐳           | [Grafana][grafana] ⚙️         | [Organizr][organizr] ⚙️       |
-| [Tautulli][tautulli] 🐳 |                                  |                                |                              |                              |
+| [Tautulli][tautulli] 🐳 |  [Unraid][unraid] ⚙️                                |                                |                              |                              |
 
 [sonarr]: https://github.com/gilbN/theme.park/wiki/Sonarr
 [radarr]: https://github.com/gilbN/theme.park/wiki/Radarr
@@ -64,3 +64,4 @@
 [webtools]: https://github.com/gilbN/theme.park/wiki/Webtools
 [resilio-sync]: https://github.com/gilbN/theme.park/wiki/Resilio-Sync
 [gitea]: https://github.com/gilbN/theme.park/wiki/Gitea
+[unraid]: https://github.com/gilbN/theme.park/wiki/Unraid
