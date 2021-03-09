@@ -57,3 +57,4 @@
   - [[Webtools|Webtools]]
   - [[Resilio-Sync|Resilio-Sync]]
   - [[Gitea|Gitea]] ⚙️
+  - [[Unraid|Unraid]] ⚙️
