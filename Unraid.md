@@ -2,7 +2,7 @@
 
 Custom [Unraid](https://unraid.net) CSS.
 
-## [[Custom Unraid Login Page|Unraid login page]]
+## Addon [[Custom Unraid Login Page|Unraid login page]]
 
 <p align="center"> Organizr Dark Theme </p>
 
