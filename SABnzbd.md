@@ -17,7 +17,7 @@ organizr-dark.css
 ```
 
 ## 🛠️ Installation
-**Note: SABnzbd theme must be set to `Glitter Default`!**
+**Note: SABnzbd theme must be set to `Glitter Light`!**
 
 ![](https://raw.githubusercontent.com/gilbN/theme.park/master/Screenshots/sabnzbd/glitter.png)
 
