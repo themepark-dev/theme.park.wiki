@@ -3,7 +3,7 @@
 
 ⚠️ = Applications that require special setup.
 
-🐳 = Applications that support **[[Docker Mods|Setup#-docker-mods]]** installation.
+<img src="https://avatars.githubusercontent.com/u/12324908?s=20&v=4"> = Applications that support **[[Docker Mods|Setup#-docker-mods]]** installation.
 * [[Home|Home]]
 * [[Setup|Setup]]
 * [[Create your own themes|Creating your own themes]]
@@ -16,37 +16,37 @@
     - [[Alien|Alien]]
     - [[Fallout|Fallout]]
 * [[Themes|Themes]]
-  - [[Sonarr|Sonarr]] 🐳
-  - [[Radarr|Radarr]] 🐳
-  - [[Lidarr|Lidarr]] 🐳
-  - [[Bazarr|Bazarr]] 🐳
-  - [[Readarr|Readarr]] 🐳
-  - [[Plex|Plex]] 🐳
-  - [[Jellyfin/Emby|Jellyfin-Emby]] 🐳
+  - [[Sonarr|Sonarr]] <img src="https://avatars.githubusercontent.com/u/12324908?s=20&v=4">
+  - [[Radarr|Radarr]] <img src="https://avatars.githubusercontent.com/u/12324908?s=20&v=4">
+  - [[Lidarr|Lidarr]] <img src="https://avatars.githubusercontent.com/u/12324908?s=20&v=4">
+  - [[Bazarr|Bazarr]] <img src="https://avatars.githubusercontent.com/u/12324908?s=20&v=4">
+  - [[Readarr|Readarr]] <img src="https://avatars.githubusercontent.com/u/12324908?s=20&v=4">
+  - [[Plex|Plex]] <img src="https://avatars.githubusercontent.com/u/12324908?s=20&v=4">
+  - [[Jellyfin/Emby|Jellyfin-Emby]] <img src="https://avatars.githubusercontent.com/u/12324908?s=20&v=4">
   - [[Ombi|Ombi]] ⚙️
-  - [[Tautulli|Tautulli]] 🐳
+  - [[Tautulli|Tautulli]] <img src="https://avatars.githubusercontent.com/u/12324908?s=20&v=4">
   - [[Organizr|Organizr]] ⚙️
   - [[Grafana|Grafana]] ⚙️
-  - [[SABnzbd|SABnzbd]] 🐳
-  - [[NZBGet|NZBGet]] 🐳
+  - [[SABnzbd|SABnzbd]] <img src="https://avatars.githubusercontent.com/u/12324908?s=20&v=4">
+  - [[NZBGet|NZBGet]] <img src="https://avatars.githubusercontent.com/u/12324908?s=20&v=4">
   - [[NZBHydra 2|NZBHydra 2]]
-  - [[Deluge|Deluge]] 🐳
-  - [[qBittorrent|qBittorrent]] ⚠️🐳
+  - [[Deluge|Deluge]] <img src="https://avatars.githubusercontent.com/u/12324908?s=20&v=4">
+  - [[qBittorrent|qBittorrent]] ⚠️ <img src="https://avatars.githubusercontent.com/u/12324908?s=20&v=4">
   - [[Guacamole|Guacamole]]
-  - [[ruTorrent|ruTorrent]] 🐳
+  - [[ruTorrent|ruTorrent]] <img src="https://avatars.githubusercontent.com/u/12324908?s=20&v=4">
   - [[Netdata|Netdata]]
-  - [[Jackett|Jackett]] 🐳
-  - [[Librespeed|Librespeed]] 🐳
+  - [[Jackett|Jackett]] <img src="https://avatars.githubusercontent.com/u/12324908?s=20&v=4">
+  - [[Librespeed|Librespeed]] <img src="https://avatars.githubusercontent.com/u/12324908?s=20&v=4">
   - [[Filebrowser|Filebrowser]] ⚙️
   - [[Monitorr|Monitorr]] ⚙️
   - [[Logarr|Logarr]] ⚙️
   - [[PLPP|PLPP]]
-  - [[Synclounge|Synclounge]] 🐳
-  - [[The Lounge|The Lounge]] 🐳
+  - [[Synclounge|Synclounge]] <img src="https://avatars.githubusercontent.com/u/12324908?s=20&v=4">
+  - [[The Lounge|The Lounge]] <img src="https://avatars.githubusercontent.com/u/12324908?s=20&v=4">
   - [[Portainer|Portainer]]
   - [[Lazylibrarian|Lazylibrarian]] 🐳
-  - [[Calibre-web|Calibre-web]] 🐳
-  - [[Transmission|Transmission]] 🐳
+  - [[Calibre-web|Calibre-web]] <img src="https://avatars.githubusercontent.com/u/12324908?s=20&v=4">
+  - [[Transmission|Transmission]] <img src="https://avatars.githubusercontent.com/u/12324908?s=20&v=4">
   - [[Requestrr|Requestrr]]
   - [[Pi-hole|Pi-hole]] ⚠️
   - [[Adguard|Adguard]]
