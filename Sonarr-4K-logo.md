@@ -10,7 +10,7 @@ Add a 4K logo to your Sonarr css.
 
 ## Setup
 
-#### Docker mod 🐳
+#### Docker mod <img src="https://avatars.githubusercontent.com/u/12324908?s=20&v=4">
 `-e TP_ADDON=sonarr-4k-logo`
 
 #### Nginx
