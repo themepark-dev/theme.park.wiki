@@ -9,19 +9,19 @@
 ### Current themes available
 ⚙️ = Applications that support custom css.\
 ⚠️ = Applications that require special setup. \
-🐳 = Applications that support **[[Docker Mods|Setup#-docker-mods]]** installation.
+<img src="https://avatars.githubusercontent.com/u/12324908?s=20&v=4"> = Applications that support **[[Docker Mods|Setup#-docker-mods]]** installation.
  
 | | | |||
 |------------------------|----------------------------------|--------------------------------|------------------------------|------------------------------|
-| [Sonarr][sonarr] 🐳         | [qBittorrent][qbit] ⚠️🐳            | [Gitea][gitea] ⚙️               | [Transmission][transmission] 🐳 | [Bitwarden][bitwarden]      |
-| [Radarr][radarr] 🐳         | [Guacamole][guacamole]           | [The Lounge][thelounge] 🐳      | [Requestrr][requestrr]       | [Duplicacy][duplicacy]       |
-| [Lidarr][lidarr] 🐳        | [ruTorrent][rutorrent] 🐳         | [Portainer][portainer]         | [Pi-hole][pihole] ⚠️          | [Kitana][kitana]             |
-| [Bazarr][bazarr] 🐳        | [Netdata][netdata]               | [Lazylibrarian][lazylibrarian] 🐳 | [Adguard][adguard]           | [Webtools][webtools]         |
-| [Readarr][readarr] 🐳       | [Jackett][jackett] 🐳             | [Calibre-web][calibreweb] 🐳    | [Gaps][gaps]                 | [Resilio-Sync][resilio-sync] |
-| [Plex][plex] 🐳         | [Librespeed][html5speedtest] 🐳 | [Monitorr][monitorr] ⚙️         | [PLPP][plpp]                 | [NZBHydra 2][nzbhydra2]      |
-| [Jellyfin/Emby][jelly] 🐳 | [Filebrowser][filebrowser] ⚙️     | [Logarr][logarr] ⚙️             | [Synclounge][synclounge] 🐳   | [Deluge][deluge] 🐳           |
-| [Ombi][ombi] ⚙️         | [NZBGet][nzbget] 🐳               | [SABnzbd][sabnzbd] 🐳           | [Grafana][grafana] ⚙️         | [Organizr][organizr] ⚙️       |
-| [Tautulli][tautulli] 🐳 |  [Unraid][unraid] ⚙️                                |                                |                              |                              |
+| [Sonarr][sonarr] <img src="https://avatars.githubusercontent.com/u/12324908?s=20&v=4">         | [qBittorrent][qbit] ⚠️ <img src="https://avatars.githubusercontent.com/u/12324908?s=20&v=4">           | [Gitea][gitea] ⚙️               | [Transmission][transmission] <img src="https://avatars.githubusercontent.com/u/12324908?s=20&v=4"> | [Bitwarden][bitwarden]      |
+| [Radarr][radarr] <img src="https://avatars.githubusercontent.com/u/12324908?s=20&v=4">         | [Guacamole][guacamole]           | [The Lounge][thelounge] <img src="https://avatars.githubusercontent.com/u/12324908?s=20&v=4">     | [Requestrr][requestrr]       | [Duplicacy][duplicacy]       |
+| [Lidarr][lidarr] <img src="https://avatars.githubusercontent.com/u/12324908?s=20&v=4">        | [ruTorrent][rutorrent] <img src="https://avatars.githubusercontent.com/u/12324908?s=20&v=4">         | [Portainer][portainer]         | [Pi-hole][pihole] ⚠️          | [Kitana][kitana]             |
+| [Bazarr][bazarr] <img src="https://avatars.githubusercontent.com/u/12324908?s=20&v=4">        | [Netdata][netdata]               | [Lazylibrarian][lazylibrarian] <img src="https://avatars.githubusercontent.com/u/12324908?s=20&v=4"> | [Adguard][adguard]           | [Webtools][webtools]         |
+| [Readarr][readarr] <img src="https://avatars.githubusercontent.com/u/12324908?s=20&v=4">       | [Jackett][jackett] <img src="https://avatars.githubusercontent.com/u/12324908?s=20&v=4">            | [Calibre-web][calibreweb] <img src="https://avatars.githubusercontent.com/u/12324908?s=20&v=4">    | [Gaps][gaps]                 | [Resilio-Sync][resilio-sync] |
+| [Plex][plex] <img src="https://avatars.githubusercontent.com/u/12324908?s=20&v=4">         | [Librespeed][html5speedtest] <img src="https://avatars.githubusercontent.com/u/12324908?s=20&v=4"> | [Monitorr][monitorr] ⚙️         | [PLPP][plpp]                 | [NZBHydra 2][nzbhydra2]      |
+| [Jellyfin/Emby][jelly] <img src="https://avatars.githubusercontent.com/u/12324908?s=20&v=4"> | [Filebrowser][filebrowser] ⚙️     | [Logarr][logarr] ⚙️             | [Synclounge][synclounge] <img src="https://avatars.githubusercontent.com/u/12324908?s=20&v=4">   | [Deluge][deluge] <img src="https://avatars.githubusercontent.com/u/12324908?s=20&v=4">           |
+| [Ombi][ombi] ⚙️         | [NZBGet][nzbget] <img src="https://avatars.githubusercontent.com/u/12324908?s=20&v=4">              | [SABnzbd][sabnzbd] <img src="https://avatars.githubusercontent.com/u/12324908?s=20&v=4">          | [Grafana][grafana] ⚙️         | [Organizr][organizr] ⚙️       |
+| [Tautulli][tautulli] <img src="https://avatars.githubusercontent.com/u/12324908?s=20&v=4"> |  [Unraid][unraid] ⚙️                                |                                |                              |                              |
 
 [sonarr]: https://github.com/gilbN/theme.park/wiki/Sonarr
 [radarr]: https://github.com/gilbN/theme.park/wiki/Radarr
