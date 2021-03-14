@@ -44,7 +44,7 @@
   - [[Synclounge|Synclounge]] <img src="https://avatars.githubusercontent.com/u/12324908?s=20&v=4">
   - [[The Lounge|The Lounge]] <img src="https://avatars.githubusercontent.com/u/12324908?s=20&v=4">
   - [[Portainer|Portainer]]
-  - [[Lazylibrarian|Lazylibrarian]] 🐳
+  - [[Lazylibrarian|Lazylibrarian]] <img src="https://avatars.githubusercontent.com/u/12324908?s=20&v=4">
   - [[Calibre-web|Calibre-web]] <img src="https://avatars.githubusercontent.com/u/12324908?s=20&v=4">
   - [[Transmission|Transmission]] <img src="https://avatars.githubusercontent.com/u/12324908?s=20&v=4">
   - [[Requestrr|Requestrr]]
