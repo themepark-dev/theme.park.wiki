@@ -63,7 +63,8 @@ Thats it.. logout and have a look at your new theme :)
 
 ## Javascript: 
 
-You can also  inject an animated `<pre>` tag with javascript for that ultimate alien feel 👽 
+You can also  inject an animated `<pre>` tag with javascript for that ultimate alien feel 👽
+ It’s inspired by a blog post by [Stephen Brennan](https://brennan.io/2017/06/14/alien-computer-card/). If you want something else, there are a ton of ACSII generators out there.
 
 Set `ADD_JS`to `"true"` to enable or `"false"` to omit the javascript. 
 
