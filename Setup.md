@@ -41,7 +41,7 @@ Example: `https://gilbn.github.io/theme.park/CSS/themes/sonarr/dark.css`
 
 <h1><img src="https://avatars.githubusercontent.com/u/12324908?s=36&v=4"></img> Docker Mods</h1>
 
-## Docker mods for linuxserver.io containers to inject theme.park stylesheets.
+## [Docker mods](https://blog.linuxserver.io/2019/09/14/customizing-our-containers/) for linuxserver.io containers to inject theme.park stylesheets.
 
 ⚠️ Not all apps support this installation method. See the link below. 
 
