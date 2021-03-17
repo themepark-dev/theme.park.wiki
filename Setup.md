@@ -2,13 +2,13 @@
 
 ### Methods:
 <ul>
-    <li><a href="#-docker-mods"><img src="https://avatars.githubusercontent.com/u/12324908?s=20&v=4"> Docker Mods</a></li>
+    <li><a href="#-docker-mods"><img src="https://avatars.githubusercontent.com/u/12324908?s=20&v=4"> Docker Mods</a> Adds the theme locally!</li>
         <ul><li><a href="#-hotio-containers"><img src="https://hotio.dev/img/favicon.ico" width="20px"> Hotio containers</a></li></ul>
     <li><a href="#subfilter-method">Subfilter Method</a></li>
     <ul>
         <li><a href="#nginx">Nginx</a></li>
         <ul>
-            <li><a href="#nginx-variable">Nginx Variable (Recommended for easy switching) ⭐</a></li>
+            <li><a href="#nginx-variable">Nginx Variable</a> Enables easy switching in nginx</li>
             <li><a href="#nginx-proxy-manager">Nginx Proxy Manager</a></li>
         </ul>
         <li><a href="#apache">Apache</a></li>
