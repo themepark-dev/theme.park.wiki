@@ -21,6 +21,8 @@ organizr-dark.css
 ### [[Setup|Setup]]
 Can be installed with reverse-proxy/ Stylus ect. (See wiki)
 
+#### Grafana Plugin
+
 Or use the theme plugin: [https://grafana.com/grafana/plugins/yesoreyeram-boomtheme-panel](https://grafana.com/grafana/plugins/yesoreyeram-boomtheme-panel)
 
 ### Organizr
