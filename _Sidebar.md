@@ -58,3 +58,5 @@
   - [[Resilio-Sync|Resilio-Sync]]
   - [[Gitea|Gitea]] ⚙️
   - [[Unraid|Unraid]] ⚙️
+  - [[Moviematch|Moviematch]]
+  - [[Petio|Petio]]
