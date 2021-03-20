@@ -1,4 +1,4 @@
-<h1 align="center"> <img src="https://avatars.githubusercontent.com/u/75477127?s=30&v=4" alt="logo" width="30" height="30"> Moviematch</h1>
+<h1 align="center"> <img src="https://avatars.githubusercontent.com/u/75477127?s=30&v=4" alt="logo" width="30" height="30"> Petio</h1>
 
 Custom [Petio](https://github.com/petio-team/petio) CSS
 
