@@ -10,7 +10,6 @@ Custom [Petio](https://github.com/petio-team/petio) CSS
 https://gilbn.github.io/theme.park/CSS/themes/petio/XXX.css
 aquamarine.css
 hotline.css
-plex.css
 dark.css
 space-gray.css
 organizr-dark.css
@@ -29,10 +28,6 @@ organizr-dark.css
 <p align="center"> Space Gray Theme </p>
 
 <a href="https://raw.githubusercontent.com/gilbN/theme.park/master/Screenshots/petio/space-gray.jpg"><img src="https://raw.githubusercontent.com/gilbN/theme.park/master/Screenshots/petio/space-gray.jpg"></img>
-
-<p align="center"> Plex Theme </p>
-
-<a href="https://raw.githubusercontent.com/gilbN/theme.park/master/Screenshots/petio/plex.jpg"><img src="https://raw.githubusercontent.com/gilbN/theme.park/master/Screenshots/petio/plex.jpg"></img>
 
 <p align="center"> Organizr Dark Theme </p>
 
