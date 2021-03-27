@@ -60,7 +60,7 @@ These are the **default** values for all envs. So if you want to use the `organi
 | `TP_THEME` | `organizr-dark` | Defaults to the example. |
 | `TP_ADDON` | `radarr-4k-logo` | See addon [wiki](https://github.com/gilbN/theme.park/wiki/Addons) for available addons |
 
-Example:
+### Example:
 
 ```yaml
 version: "2.1"
