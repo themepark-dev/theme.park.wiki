@@ -1,6 +1,6 @@
 <h1 align="center"> <img src="https://raw.githubusercontent.com/tidusjar/Ombi/feature/v4/src/Ombi/wwwroot/images/favicon/android-chrome-192x192.png" alt="logo" width="30" height="30"> Ombi</h1>
 
-Custom [Ombi](https://github.com/tidusjar/Ombi) CSS.
+Custom [Ombi](https://github.com/tidusjar/Ombi) V3 CSS.
 
 
 <p align="center"> Organizr Dark Theme </p>
