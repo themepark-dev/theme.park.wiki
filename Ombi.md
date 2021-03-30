@@ -19,6 +19,8 @@ organizr-dark.css
 
 ## 🛠️ Installation
 
+**Ombi v3.x Supported**
+
 Add
 ```css
 @import "https://gilbn.github.io/theme.park/CSS/themes/ombi/THEME_NAME.css";
