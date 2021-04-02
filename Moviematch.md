@@ -1,4 +1,4 @@
-<h1 align="center"> <img src="https://raw.githubusercontent.com/LukeChannings/moviematch/main/web/static/icons/icon-180.png" alt="logo" width="30" height="30"> Moviematch</h1>
+<h1 align="center"> <img src="https://raw.githubusercontent.com/LukeChannings/moviematch/main/web/app/static/icons/icon-180.png" alt="logo" width="30" height="30"> Moviematch</h1>
 
 Custom [Moviematch](https://github.com/LukeChannings/moviematch) CSS
 
