@@ -21,7 +21,7 @@
 | [Plex][plex] <img src="https://avatars.githubusercontent.com/u/12324908?s=20&v=4">         | [Librespeed][html5speedtest] <img src="https://avatars.githubusercontent.com/u/12324908?s=20&v=4"> | [Monitorr][monitorr] ⚙️         | [PLPP][plpp]                 | [NZBHydra 2][nzbhydra2]      |
 | [Jellyfin/Emby][jelly] <img src="https://avatars.githubusercontent.com/u/12324908?s=20&v=4"> | [Filebrowser][filebrowser] ⚙️     | [Logarr][logarr] ⚙️             | [Synclounge][synclounge] <img src="https://avatars.githubusercontent.com/u/12324908?s=20&v=4">   | [Deluge][deluge] <img src="https://avatars.githubusercontent.com/u/12324908?s=20&v=4">           |
 | [Ombi][ombi] ⚙️         | [NZBGet][nzbget] <img src="https://avatars.githubusercontent.com/u/12324908?s=20&v=4">              | [SABnzbd][sabnzbd] <img src="https://avatars.githubusercontent.com/u/12324908?s=20&v=4">          | [Grafana][grafana] ⚙️         | [Organizr][organizr] ⚙️       |
-| [Tautulli][tautulli] <img src="https://avatars.githubusercontent.com/u/12324908?s=20&v=4"> |  [Unraid][unraid] ⚙️                                |                                |                              |                              |
+| [Tautulli][tautulli] <img src="https://avatars.githubusercontent.com/u/12324908?s=20&v=4"> |  [Unraid][unraid] ⚙️                                | [Petio][petio]     |    [Flood][flood]       |                              |
 
 [sonarr]: https://github.com/gilbN/theme.park/wiki/Sonarr
 [radarr]: https://github.com/gilbN/theme.park/wiki/Radarr
@@ -65,3 +65,5 @@
 [resilio-sync]: https://github.com/gilbN/theme.park/wiki/Resilio-Sync
 [gitea]: https://github.com/gilbN/theme.park/wiki/Gitea
 [unraid]: https://github.com/gilbN/theme.park/wiki/Unraid
+[petio]: https://github.com/gilbN/theme.park/wiki/Petio
+[flood]: https://github.com/gilbN/theme.park/wiki/Flood
