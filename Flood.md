@@ -2,6 +2,8 @@
 
 Custom [Flood](https://github.com/jesec/flood) CSS
 
+Tested on qBittorrent v4.1+
+
 <p align="center"> Organizr Dark Theme </p>
 
 ![](https://raw.githubusercontent.com/gilbN/theme.park/master/Screenshots/flood/organizr-dark.png)
