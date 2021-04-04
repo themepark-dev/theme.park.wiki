@@ -1,4 +1,4 @@
-<h1 align="center"> <img src="https://raw.githubusercontent.com/jesec/flood/master/flood.svg" alt="logo" width="30" height="30"> flood</h1>
+<h1 align="center"> <img src="https://raw.githubusercontent.com/jesec/flood/master/flood.svg" alt="logo" width="30" height="30"> Flood</h1>
 
 Custom [Flood](https://github.com/jesec/flood) CSS
 
