@@ -5,6 +5,8 @@ Animated custom css for the Unraid login page.
 
 # 🛠️ Installation
 
+## Note: Looks best on a Chromium browser. Firefox does some wierd rendering. 
+
 **Recommended way:** 
 
 Install using the [bash script](https://github.com/gilbN/theme.park/blob/master/CSS/addons/unraid/login-page/custom_login.sh) and the plugin [CA User Scripts](https://forums.unraid.net/topic/48286-plugin-ca-user-scripts/)
