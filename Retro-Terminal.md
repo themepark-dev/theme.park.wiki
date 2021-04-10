@@ -5,7 +5,7 @@ Animated custom css for the Unraid login page.
 
 # 🛠️ Installation
 
-## Note: Looks best on a Chromium browser. Firefox does some wierd rendering. 
+## Note: Looks best on a Chromium browser. Firefox does some wierd rendering on the animated cursor.
 
 **Recommended way:** 
 
