@@ -49,13 +49,13 @@ Example: `https://gilbn.github.io/theme.park/CSS/themes/sonarr/dark.css`
 
 This will inject the stylesheet directly into the app. This means that you don't need to use nginx or stylus. Since it's injected into the HTML in the app, it will work locally too.
 
-Add the variable `DOCKER_MODS=gilbn/theme.park:<app>` e.g. `gilbn/theme.park:sonarr`
+Add the variable `DOCKER_MODS=ghcr.io/gilbn/theme.park:<app>` e.g. `ghcr.io/gilbn/theme.park:sonarr`
 
 These are the **default** values for all envs. So if you want to use the `organizr-dark` theme, you only need to add the `DOCKER_MODS` variable. 
 
 | Environment Variable | Example Value | Description |
 | -------------------- | ------------- | ----------- |
-| `DOCKER_MODS` | `gilbn/theme.park:<app>` | Replace \<app> |
+| `DOCKER_MODS` | `ghcr.io/gilbn/theme.park:<app>` | Replace \<app> |
 | `TP_DOMAIN` | `gilbn.github.io` | Defaults to the example. |
 | `TP_THEME` | `organizr-dark` | Defaults to the example. |
 | `TP_ADDON` | `radarr-4k-logo` | See addon [wiki](https://github.com/gilbN/theme.park/wiki/Addons) for available addons |
@@ -72,7 +72,7 @@ services:
       - PUID=1000
       - PGID=1000
       - TZ=Europe/London
-      - DOCKER_MODS=gilbn/theme.park:sonarr
+      - DOCKER_MODS=ghcr.io/gilbn/theme.park:sonarr
     volumes:
       - /path/to/data:/config
       - /path/to/media:/media
@@ -87,7 +87,7 @@ docker run -d \
   -e PUID=1000 \
   -e PGID=1000 \
   -e TZ=Europe/London \
-  -e DOCKER_MODS=gilbn/theme.park:sonarr \
+  -e DOCKER_MODS=ghcr.io/gilbn/theme.park:sonarr \
   -p 8989:8989 \
   -v /path/to/data:/config \
   -v /path/to/media:/media \
