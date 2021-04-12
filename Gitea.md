@@ -2,7 +2,7 @@
 
 Custom [Gitea](https://github.com/go-gitea/gitea) CSS.
 
-Tested on `Version: 1.13.0+rc2`
+Tested on `Version: 1.14.0`
 
 <p align="center"> Organizr Dark Theme </p>
 
