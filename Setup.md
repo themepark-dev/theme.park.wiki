@@ -53,13 +53,14 @@ Add the variable `DOCKER_MODS=ghcr.io/gilbn/theme.park:<app>` e.g. `ghcr.io/gilb
 
 These are the **default** values for all envs. So if you want to use the `organizr-dark` theme, you only need to add the `DOCKER_MODS` variable. 
 
+#### Enviroment variables
 | Environment Variable | Example Value | Description |
 | -------------------- | ------------- | ----------- |
 | `DOCKER_MODS` | `ghcr.io/gilbn/theme.park:<app>` | Replace \<app> |
 | `TP_DOMAIN` | `gilbn.github.io` | Defaults to the example. |
 | `TP_THEME` | `organizr-dark` | Defaults to the example. |
 | `TP_ADDON` | `radarr-4k-logo` | See addon [wiki](https://github.com/gilbN/theme.park/wiki/Addons) for available addons |
-
+| `TP_HOTIO` | `true` | See [Hotio Containers](Setup#-hotio-containers) |
 ### Example:
 
 ```yaml
@@ -98,7 +99,54 @@ docker run -d \
 
 <h2><img src="https://hotio.dev/img/favicon.ico" width="32px"></img> Hotio containers</h2>
 
-The scripts in https://github.com/GilbN/theme.park/tree/docker-mods/ `<app>/root/etc/cont-init.d` will also work with containers made by Hotio. But you may need to change the path for the HTML file. 
+Mount your script with the volume `/docker/host/98-themepark:/etc/cont-init.d/99-themepark` to execute your script on container start 
+
+Add the variable `TP_HOTIO` and set it to `true`. 
+The script will then use the correct file path inside the Hotio container.
+
+Use the different [[Environment variables|Setup#-enviroment-variables]] above.  
+#### NOTE: `DOCKER_MODS` does not work on Hotio Containers.
+
+The scripts are located in the `docker-mods` branch. https://github.com/GilbN/theme.park/tree/docker-mods/ 
+Go to `<app>/root/etc/cont-init.d/` to find the different scripts.
+
+ ### Example:
+
+```yaml
+version: "3.7"
+
+services:
+  sonarr:
+    container_name: sonarr
+    image: hotio/sonarr
+    ports:
+      - "8989:8989"
+    environment:
+      - PUID=1000
+      - PGID=1000
+      - UMASK=002
+      - TZ=Etc/UTC
+      - TP_HOTIO=true
+      - TP_THEME=plex
+    volumes:
+      - /<host_folder_config>:/config
+      - /docker/host/98-themepark:/etc/cont-init.d/99-themepark
+```
+
+```bash
+docker run --rm \
+    --name sonarr \
+    -p 8989:8989 \
+    -e PUID=1000 \
+    -e PGID=1000 \
+    -e UMASK=002 \
+    -e TZ="Etc/UTC" \
+    -e TP_HOTIO=true \
+    -e TP_THEME=plex \
+    -v /<host_folder_config>:/config \
+    -v /docker/host/98-themepark:/etc/cont-init.d/99-themepark \
+    hotio/sonarr
+```
 
 [https://hotio.dev/faq/#guides](https://hotio.dev/faq/#guides)
 
