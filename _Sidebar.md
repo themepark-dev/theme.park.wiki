@@ -3,7 +3,7 @@
 
 ⚠️ = Applications that require special setup.
 
-<img src="https://avatars.githubusercontent.com/u/12324908?s=20&v=4"> = Applications that support **[[Docker Mods|Setup#-docker-mods]]** installation.
+<img src="https://avatars.githubusercontent.com/u/12324908?s=20&v=4"> <img src="https://hotio.dev/img/favicon.ico" width="20px"> = Applications that support **[[Docker Mods|Setup#-docker-mods]]/[[Custom scripts|Setup#-hotio-containers]]** installation.
 * [[Home|Home]]
 * [[Setup|Setup]]
 * [[Create your own themes|Creating your own themes]]
@@ -16,26 +16,26 @@
     - [[Alien|Alien]]
     - [[Fallout|Fallout]]
 * [[Themes|Themes]]
-  - [[Sonarr|Sonarr]] <img src="https://avatars.githubusercontent.com/u/12324908?s=20&v=4">
-  - [[Radarr|Radarr]] <img src="https://avatars.githubusercontent.com/u/12324908?s=20&v=4">
-  - [[Lidarr|Lidarr]] <img src="https://avatars.githubusercontent.com/u/12324908?s=20&v=4">
-  - [[Bazarr|Bazarr]] <img src="https://avatars.githubusercontent.com/u/12324908?s=20&v=4">
-  - [[Readarr|Readarr]] <img src="https://avatars.githubusercontent.com/u/12324908?s=20&v=4">
-  - [[Plex|Plex]] <img src="https://avatars.githubusercontent.com/u/12324908?s=20&v=4">
-  - [[Jellyfin/Emby|Jellyfin-Emby]] <img src="https://avatars.githubusercontent.com/u/12324908?s=20&v=4">
+  - [[Sonarr|Sonarr]] <img src="https://avatars.githubusercontent.com/u/12324908?s=20&v=4"> <img src="https://hotio.dev/img/favicon.ico" width="20px">
+  - [[Radarr|Radarr]] <img src="https://avatars.githubusercontent.com/u/12324908?s=20&v=4"> <img src="https://hotio.dev/img/favicon.ico" width="20px">
+  - [[Lidarr|Lidarr]] <img src="https://avatars.githubusercontent.com/u/12324908?s=20&v=4"> <img src="https://hotio.dev/img/favicon.ico" width="20px">
+  - [[Bazarr|Bazarr]] <img src="https://avatars.githubusercontent.com/u/12324908?s=20&v=4"> <img src="https://hotio.dev/img/favicon.ico" width="20px">
+  - [[Readarr|Readarr]] <img src="https://avatars.githubusercontent.com/u/12324908?s=20&v=4"> <img src="https://hotio.dev/img/favicon.ico" width="20px">
+  - [[Plex|Plex]] <img src="https://avatars.githubusercontent.com/u/12324908?s=20&v=4"> <img src="https://hotio.dev/img/favicon.ico" width="20px">
+  - [[Jellyfin/Emby|Jellyfin-Emby]] <img src="https://avatars.githubusercontent.com/u/12324908?s=20&v=4"> <img src="https://hotio.dev/img/favicon.ico" width="20px">
   - [[Ombi|Ombi]] ⚙️
-  - [[Tautulli|Tautulli]] <img src="https://avatars.githubusercontent.com/u/12324908?s=20&v=4">
+  - [[Tautulli|Tautulli]] <img src="https://avatars.githubusercontent.com/u/12324908?s=20&v=4"> <img src="https://hotio.dev/img/favicon.ico" width="20px">
   - [[Organizr|Organizr]] ⚙️
   - [[Grafana|Grafana]] ⚙️
-  - [[SABnzbd|SABnzbd]] <img src="https://avatars.githubusercontent.com/u/12324908?s=20&v=4">
-  - [[NZBGet|NZBGet]] <img src="https://avatars.githubusercontent.com/u/12324908?s=20&v=4">
+  - [[SABnzbd|SABnzbd]] <img src="https://avatars.githubusercontent.com/u/12324908?s=20&v=4"> <img src="https://hotio.dev/img/favicon.ico" width="20px">
+  - [[NZBGet|NZBGet]] <img src="https://avatars.githubusercontent.com/u/12324908?s=20&v=4"> <img src="https://hotio.dev/img/favicon.ico" width="20px">
   - [[NZBHydra 2|NZBHydra 2]]
   - [[Deluge|Deluge]] <img src="https://avatars.githubusercontent.com/u/12324908?s=20&v=4">
-  - [[qBittorrent|qBittorrent]] ⚠️ <img src="https://avatars.githubusercontent.com/u/12324908?s=20&v=4">
+  - [[qBittorrent|qBittorrent]] ⚠️ <img src="https://avatars.githubusercontent.com/u/12324908?s=20&v=4"> <img src="https://hotio.dev/img/favicon.ico" width="20px">
   - [[Guacamole|Guacamole]]
   - [[ruTorrent|ruTorrent]] <img src="https://avatars.githubusercontent.com/u/12324908?s=20&v=4">
   - [[Netdata|Netdata]]
-  - [[Jackett|Jackett]] <img src="https://avatars.githubusercontent.com/u/12324908?s=20&v=4">
+  - [[Jackett|Jackett]] <img src="https://avatars.githubusercontent.com/u/12324908?s=20&v=4"> <img src="https://hotio.dev/img/favicon.ico" width="20px">
   - [[Librespeed|Librespeed]] <img src="https://avatars.githubusercontent.com/u/12324908?s=20&v=4">
   - [[Filebrowser|Filebrowser]] ⚙️
   - [[Monitorr|Monitorr]] ⚙️
