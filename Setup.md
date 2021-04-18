@@ -104,7 +104,7 @@ Mount your script with the volume `/docker/host/98-themepark:/etc/cont-init.d/99
 Add the variable `TP_HOTIO` and set it to `true`. 
 The script will then use the correct file path inside the Hotio container.
 
-Use the different [[Environment variables|Setup#-enviroment-variables]] above.  
+Use the different [[Environment variables|Setup#enviroment-variables]] above.  
 #### NOTE: `DOCKER_MODS` does not work on Hotio Containers.
 
 The scripts are located in the `docker-mods` branch. https://github.com/GilbN/theme.park/tree/docker-mods/ 
