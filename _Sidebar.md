@@ -19,7 +19,6 @@
   - [[Sonarr|Sonarr]] <img src="https://avatars.githubusercontent.com/u/12324908?s=20&v=4"> <img src="https://hotio.dev/img/favicon.ico" width="20px">
   - [[Radarr|Radarr]] <img src="https://avatars.githubusercontent.com/u/12324908?s=20&v=4"> <img src="https://hotio.dev/img/favicon.ico" width="20px">
   - [[Lidarr|Lidarr]] <img src="https://avatars.githubusercontent.com/u/12324908?s=20&v=4"> <img src="https://hotio.dev/img/favicon.ico" width="20px">
-  - [[Prowlarr|Prowlarr]]
   - [[Bazarr|Bazarr]] <img src="https://avatars.githubusercontent.com/u/12324908?s=20&v=4"> <img src="https://hotio.dev/img/favicon.ico" width="20px">
   - [[Readarr|Readarr]] <img src="https://avatars.githubusercontent.com/u/12324908?s=20&v=4"> <img src="https://hotio.dev/img/favicon.ico" width="20px">
   - [[Plex|Plex]] <img src="https://avatars.githubusercontent.com/u/12324908?s=20&v=4"> <img src="https://hotio.dev/img/favicon.ico" width="20px">
