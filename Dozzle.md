@@ -67,7 +67,7 @@ proxy_hide_header "content-security-policy";
 
 <p align="center"> Organizr Dark Theme </p>
 
-<a href="https://raw.githubusercontent.com/gilbN/theme.park/master/Screenshots/dozzle/organizr-dark.png"><img src="https://raw.githubusercontent.com/gilbN/theme.park/master/Screenshots/dozzle/organizr-dark.png"></img>
+<a href="https://raw.githubusercontent.com/gilbN/theme.park/master/Screenshots/dozzle/organizr-dark.PNG"><img src="https://raw.githubusercontent.com/gilbN/theme.park/master/Screenshots/dozzle/organizr-dark.PNG"></img>
 
 <p align="center"> Hotline Theme </p>
 
