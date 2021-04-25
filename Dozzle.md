@@ -63,7 +63,7 @@ proxy_hide_header "content-security-policy";
 
 <p align="center"> Plex Theme </p>
 
-<a href="https://raw.githubusercontent.com/gilbN/theme.park/master/Screenshots/dozzle/plex.jpg"><img src="https://raw.githubusercontent.com/gilbN/theme.park/master/Screenshots/dozzle/plex.jpg"></img>
+<a href="https://raw.githubusercontent.com/gilbN/theme.park/master/Screenshots/dozzle/plex.png"><img src="https://raw.githubusercontent.com/gilbN/theme.park/master/Screenshots/dozzle/plex.png"></img>
 
 <p align="center"> Organizr Dark Theme </p>
 
