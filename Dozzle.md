@@ -4,7 +4,7 @@ Custom [Dozzle](https://github.com/amir20/dozzle) CSS.
 
 <p align="center"> Organizr Dark Theme </p>
 
-![](https://raw.githubusercontent.com/gilbN/theme.park/master/Screenshots/dozzle/organizr-dark.png)
+![](https://raw.githubusercontent.com/gilbN/theme.park/master/Screenshots/dozzle/organizr-dark.PNG)
 
 ```
 https://gilbn.github.io/theme.park/CSS/themes/dozzle/XXX.css
