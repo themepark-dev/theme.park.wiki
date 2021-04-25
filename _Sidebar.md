@@ -27,7 +27,7 @@
   - [[Tautulli|Tautulli]] <img src="https://avatars.githubusercontent.com/u/12324908?s=20&v=4"> <img src="https://hotio.dev/img/favicon.ico" width="20px">
   - [[Organizr|Organizr]] ⚙️
   - [[Grafana|Grafana]] ⚙️
-  - [[SABnzbd|SABnzbd]] <img src="https://avatars.githubusercontent.com/u/12324908?s=20&v=4"> <img src="https://hotio.dev/img/favicon.ico" width="20px">
+  - [[SABnzbd|SABnzbd]] ⚠️ <img src="https://avatars.githubusercontent.com/u/12324908?s=20&v=4"> <img src="https://hotio.dev/img/favicon.ico" width="20px">
   - [[NZBGet|NZBGet]] <img src="https://avatars.githubusercontent.com/u/12324908?s=20&v=4"> <img src="https://hotio.dev/img/favicon.ico" width="20px">
   - [[NZBHydra 2|NZBHydra 2]]
   - [[Deluge|Deluge]] <img src="https://avatars.githubusercontent.com/u/12324908?s=20&v=4">
