@@ -1,4 +1,1 @@
-# [[Themes|Themes]]
-* ## [[Addons|Addons]]
-# [[Creating your own themes|Creating your own themes]]
-# [[Setup|Setup]]
+Click here for the [wiki](https://docs.theme-park.dev)
