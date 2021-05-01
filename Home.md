@@ -1,1 +1,1 @@
-Click here for the [wiki](https://docs.theme-park.dev)
+# Click here for the [wiki](https://docs.theme-park.dev)
